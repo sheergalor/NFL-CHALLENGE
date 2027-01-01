@@ -1,0 +1,946 @@
+{
+  "description": "Separation at release -> targeting and outcomes, conditional on route, coverage, depth, situation and QB. Stage 2 is conditional on the QB's decision to target; observational throughout.",
+  "sample": {
+    "route_plays": 37790,
+    "targets": 7838,
+    "receivers": 115,
+    "targets_with_cpoe": 7838,
+    "targets_with_time_to_throw": 7822
+  },
+  "bins": {
+    "separation": [
+      "<1.5",
+      "1.5-3",
+      "3-4.5",
+      "4.5-7",
+      "7+"
+    ],
+    "depth": [
+      "behind",
+      "short",
+      "intermediate",
+      "deep"
+    ]
+  },
+  "curves": {
+    "ALL": [
+      {
+        "separation_bin": "<1.5",
+        "routes": 10225,
+        "targets": 1535,
+        "target_rate": 0.15012224938875304,
+        "target_rate_ci": [
+          0.14329077800298642,
+          0.15685163470112054
+        ],
+        "completion": 0.34527687296416937,
+        "completion_ci": [
+          0.32090138588903827,
+          0.3675099433695706
+        ],
+        "epa_per_target": -0.19620270047506316,
+        "epa_per_target_ci": [
+          -0.2838329536849567,
+          -0.09647927143531486
+        ],
+        "cpoe": -18.007354774187753,
+        "cpoe_ci": [
+          -19.98448908767717,
+          -15.549254784036172
+        ],
+        "mean_pass_length": 15.515309446254072
+      },
+      {
+        "separation_bin": "1.5-3",
+        "routes": 10819,
+        "targets": 1968,
+        "target_rate": 0.18190220907662447,
+        "target_rate_ci": [
+          0.17413810738593802,
+          0.18929660455782069
+        ],
+        "completion": 0.5746951219512195,
+        "completion_ci": [
+          0.5528372175578505,
+          0.5970335307689317
+        ],
+        "epa_per_target": 0.2510602111950702,
+        "epa_per_target_ci": [
+          0.1679931939055014,
+          0.33937053655461663
+        ],
+        "cpoe": -1.1142008271583212,
+        "cpoe_ci": [
+          -3.391280906930815,
+          0.9801194336893849
+        ],
+        "mean_pass_length": 13.307418699186991
+      },
+      {
+        "separation_bin": "3-4.5",
+        "routes": 7929,
+        "targets": 1667,
+        "target_rate": 0.21024088787993442,
+        "target_rate_ci": [
+          0.20083342570296267,
+          0.21978195394688352
+        ],
+        "completion": 0.7156568686262748,
+        "completion_ci": [
+          0.6962912678782665,
+          0.736450430692952
+        ],
+        "epa_per_target": 0.3014619135736557,
+        "epa_per_target_ci": [
+          0.2300287847874473,
+          0.3738658732188061
+        ],
+        "cpoe": 4.530795684601635,
+        "cpoe_ci": [
+          2.4211150859641064,
+          6.274443513532787
+        ],
+        "mean_pass_length": 8.980203959208158
+      },
+      {
+        "separation_bin": "4.5-7",
+        "routes": 6659,
+        "targets": 1857,
+        "target_rate": 0.2788707013065025,
+        "target_rate_ci": [
+          0.2694642632285902,
+          0.2900669122123346
+        ],
+        "completion": 0.802907915993538,
+        "completion_ci": [
+          0.7860913741893292,
+          0.8186081335716285
+        ],
+        "epa_per_target": 0.2268691872330632,
+        "epa_per_target_ci": [
+          0.1569183116134933,
+          0.28857015133799885
+        ],
+        "cpoe": 8.150249094525266,
+        "cpoe_ci": [
+          6.357949102630491,
+          9.87936864695882
+        ],
+        "mean_pass_length": 5.99407646742057
+      },
+      {
+        "separation_bin": "7+",
+        "routes": 2158,
+        "targets": 811,
+        "target_rate": 0.3758109360518999,
+        "target_rate_ci": [
+          0.354580060101273,
+          0.39800835928288536
+        ],
+        "completion": 0.8532675709001233,
+        "completion_ci": [
+          0.8298541341878861,
+          0.8746155590465771
+        ],
+        "epa_per_target": 0.24741377410964505,
+        "epa_per_target_ci": [
+          0.15840028346683452,
+          0.33440112138315936
+        ],
+        "cpoe": 10.102631048782833,
+        "cpoe_ci": [
+          7.626136890453662,
+          12.201285860839386
+        ],
+        "mean_pass_length": 3.779284833538841
+      }
+    ],
+    "MAN": [
+      {
+        "separation_bin": "<1.5",
+        "routes": 4993,
+        "targets": 840,
+        "target_rate": 0.1682355297416383,
+        "target_rate_ci": [
+          0.15813263399555194,
+          0.17858569797652854
+        ],
+        "completion": 0.3738095238095238,
+        "completion_ci": [
+          0.3419453446191052,
+          0.4042750221848582
+        ],
+        "epa_per_target": -0.12491736618515753,
+        "epa_per_target_ci": [
+          -0.24730407442910657,
+          0.002179125089492133
+        ],
+        "cpoe": -14.370251354717073,
+        "cpoe_ci": [
+          -17.706642861734288,
+          -11.035565324161393
+        ],
+        "mean_pass_length": 14.326190476190476
+      },
+      {
+        "separation_bin": "1.5-3",
+        "routes": 3046,
+        "targets": 734,
+        "target_rate": 0.24097176625082076,
+        "target_rate_ci": [
+          0.2267525692145323,
+          0.2568814772941398
+        ],
+        "completion": 0.5803814713896458,
+        "completion_ci": [
+          0.5400823741386416,
+          0.6131528636947994
+        ],
+        "epa_per_target": 0.31861500185509894,
+        "epa_per_target_ci": [
+          0.17918772529921656,
+          0.4538090144019987
+        ],
+        "cpoe": -0.4171586532034081,
+        "cpoe_ci": [
+          -3.6775964625580384,
+          2.9765995306613457
+        ],
+        "mean_pass_length": 11.716621253405995
+      },
+      {
+        "separation_bin": "3-4.5",
+        "routes": 1262,
+        "targets": 361,
+        "target_rate": 0.286053882725832,
+        "target_rate_ci": [
+          0.2604361927782163,
+          0.3144465919735471
+        ],
+        "completion": 0.7479224376731302,
+        "completion_ci": [
+          0.6980435199754385,
+          0.7986285323926484
+        ],
+        "epa_per_target": 0.3598910344217503,
+        "epa_per_target_ci": [
+          0.1958095728347935,
+          0.5388365386300558
+        ],
+        "cpoe": 7.146494470309682,
+        "cpoe_ci": [
+          2.842883620043514,
+          11.53053712005946
+        ],
+        "mean_pass_length": 6.7091412742382275
+      },
+      {
+        "separation_bin": "4.5-7",
+        "routes": 824,
+        "targets": 278,
+        "target_rate": 0.33737864077669905,
+        "target_rate_ci": [
+          0.305690277464471,
+          0.3705817230273752
+        ],
+        "completion": 0.8057553956834532,
+        "completion_ci": [
+          0.7583491257327674,
+          0.8440930465618255
+        ],
+        "epa_per_target": 0.3387558322799561,
+        "epa_per_target_ci": [
+          0.11408840478930693,
+          0.5333723184536466
+        ],
+        "cpoe": 6.71570676265003,
+        "cpoe_ci": [
+          2.4096702218573776,
+          10.840268369453776
+        ],
+        "mean_pass_length": 3.402877697841727
+      },
+      {
+        "separation_bin": "7+",
+        "routes": 190,
+        "targets": 80,
+        "target_rate": 0.42105263157894735,
+        "target_rate_ci": [
+          0.3550511456628478,
+          0.4844642857142857
+        ],
+        "completion": 0.8625,
+        "completion_ci": [
+          0.7833617332035053,
+          0.9324175824175822
+        ],
+        "epa_per_target": 0.2640138686838326,
+        "epa_per_target_ci": [
+          -0.028812617257494774,
+          0.5948093451575399
+        ],
+        "cpoe": 8.735496290028095,
+        "cpoe_ci": [
+          0.5695744937296708,
+          16.324782863259312
+        ],
+        "mean_pass_length": 0.825
+      }
+    ],
+    "ZONE": [
+      {
+        "separation_bin": "<1.5",
+        "routes": 5227,
+        "targets": 695,
+        "target_rate": 0.13296345896307635,
+        "target_rate_ci": [
+          0.12322040108392951,
+          0.14142331717291914
+        ],
+        "completion": 0.3107913669064748,
+        "completion_ci": [
+          0.27427395173381053,
+          0.34234455424115146
+        ],
+        "epa_per_target": -0.2823605145808484,
+        "epa_per_target_ci": [
+          -0.40286550414186784,
+          -0.16695128886965954
+        ],
+        "cpoe": -22.40327833153361,
+        "cpoe_ci": [
+          -25.9804383848798,
+          -18.864890361429705
+        ],
+        "mean_pass_length": 16.95251798561151
+      },
+      {
+        "separation_bin": "1.5-3",
+        "routes": 7770,
+        "targets": 1234,
+        "target_rate": 0.1588159588159588,
+        "target_rate_ci": [
+          0.15053740023054782,
+          0.16792712253929482
+        ],
+        "completion": 0.5713128038897893,
+        "completion_ci": [
+          0.5457415923129718,
+          0.6015759529973491
+        ],
+        "epa_per_target": 0.21087770200182782,
+        "epa_per_target_ci": [
+          0.09455526659123625,
+          0.3179064209561701
+        ],
+        "cpoe": -1.5288110019418757,
+        "cpoe_ci": [
+          -4.2972001814021885,
+          1.6129296762367635
+        ],
+        "mean_pass_length": 14.253646677471638
+      },
+      {
+        "separation_bin": "3-4.5",
+        "routes": 6664,
+        "targets": 1306,
+        "target_rate": 0.19597839135654263,
+        "target_rate_ci": [
+          0.18635340619935478,
+          0.2061797300289085
+        ],
+        "completion": 0.7067381316998469,
+        "completion_ci": [
+          0.6838165256163947,
+          0.7335176724013022
+        ],
+        "epa_per_target": 0.28531113820905984,
+        "epa_per_target_ci": [
+          0.20275985157528112,
+          0.35436156425863186
+        ],
+        "cpoe": 3.8077732790575274,
+        "cpoe_ci": [
+          1.7744134388353674,
+          5.976977985019894
+        ],
+        "mean_pass_length": 9.607963246554364
+      },
+      {
+        "separation_bin": "4.5-7",
+        "routes": 5831,
+        "targets": 1579,
+        "target_rate": 0.2707940318984737,
+        "target_rate_ci": [
+          0.26029303253793784,
+          0.28219021768834457
+        ],
+        "completion": 0.8024065864471184,
+        "completion_ci": [
+          0.7822545801654553,
+          0.8219880947219361
+        ],
+        "epa_per_target": 0.20717033522354056,
+        "epa_per_target_ci": [
+          0.14480890273298797,
+          0.277835639605925
+        ],
+        "cpoe": 8.402815762201845,
+        "cpoe_ci": [
+          6.533906948215681,
+          10.299947349096955
+        ],
+        "mean_pass_length": 6.450284990500316
+      },
+      {
+        "separation_bin": "7+",
+        "routes": 1967,
+        "targets": 731,
+        "target_rate": 0.37163192679206913,
+        "target_rate_ci": [
+          0.34829479861467416,
+          0.3946845940140709
+        ],
+        "completion": 0.8522571819425444,
+        "completion_ci": [
+          0.8259052924791086,
+          0.8761213397181858
+        ],
+        "epa_per_target": 0.24559707429304448,
+        "epa_per_target_ci": [
+          0.16286051786573852,
+          0.33626069751019194
+        ],
+        "cpoe": 10.252249079836703,
+        "cpoe_ci": [
+          8.212224392776314,
+          12.971753048716403
+        ],
+        "mean_pass_length": 4.102599179206567
+      }
+    ]
+  },
+  "route_depth_class": {
+    "ANGLE": "intermediate",
+    "CORNER": "deep",
+    "CROSS": "intermediate",
+    "FLAT": "short",
+    "GO": "deep",
+    "HITCH": "intermediate",
+    "IN": "intermediate",
+    "OUT": "intermediate",
+    "POST": "deep",
+    "SCREEN": "behind",
+    "SLANT": "intermediate",
+    "WHEEL": "deep"
+  },
+  "route_median_pass_length": {
+    "ANGLE": 5.0,
+    "CORNER": 19.5,
+    "CROSS": 5.0,
+    "FLAT": 1.0,
+    "GO": 24.0,
+    "HITCH": 6.0,
+    "IN": 12.0,
+    "OUT": 6.0,
+    "POST": 19.0,
+    "SCREEN": -3.0,
+    "SLANT": 6.0,
+    "WHEEL": 15.5
+  },
+  "curve_reliability": {
+    "all_targets": {
+      "bins": 5,
+      "odd_even_correlation": 0.9912577919115336,
+      "max_abs_gap_between_halves": 0.07521432815550466,
+      "curve_odd": {
+        "1.5-3": 0.584,
+        "3-4.5": 0.707,
+        "4.5-7": 0.795,
+        "7+": 0.862,
+        "<1.5": 0.308
+      },
+      "curve_even": {
+        "1.5-3": 0.565,
+        "3-4.5": 0.724,
+        "4.5-7": 0.811,
+        "7+": 0.845,
+        "<1.5": 0.383
+      }
+    },
+    "depth_behind": {
+      "bins": 4,
+      "odd_even_correlation": 0.9307334393882637,
+      "max_abs_gap_between_halves": 0.07826086956521738,
+      "curve_odd": {
+        "1.5-3": 0.685,
+        "3-4.5": 0.843,
+        "4.5-7": 0.897,
+        "7+": 0.891
+      },
+      "curve_even": {
+        "1.5-3": 0.673,
+        "3-4.5": 0.765,
+        "4.5-7": 0.898,
+        "7+": 0.907
+      }
+    },
+    "depth_short": {
+      "bins": 5,
+      "odd_even_correlation": 0.9871962510660323,
+      "max_abs_gap_between_halves": 0.08072916666666669,
+      "curve_odd": {
+        "1.5-3": 0.674,
+        "3-4.5": 0.783,
+        "4.5-7": 0.88,
+        "7+": 0.893,
+        "<1.5": 0.458
+      },
+      "curve_even": {
+        "1.5-3": 0.726,
+        "3-4.5": 0.822,
+        "4.5-7": 0.84,
+        "7+": 0.871,
+        "<1.5": 0.539
+      }
+    },
+    "depth_intermediate": {
+      "bins": 5,
+      "odd_even_correlation": 0.9043346113950547,
+      "max_abs_gap_between_halves": 0.089877016706285,
+      "curve_odd": {
+        "1.5-3": 0.654,
+        "3-4.5": 0.705,
+        "4.5-7": 0.688,
+        "7+": 0.825,
+        "<1.5": 0.333
+      },
+      "curve_even": {
+        "1.5-3": 0.564,
+        "3-4.5": 0.769,
+        "4.5-7": 0.777,
+        "7+": 0.807,
+        "<1.5": 0.421
+      }
+    },
+    "depth_deep": {
+      "bins": 5,
+      "odd_even_correlation": 0.9072871375863816,
+      "max_abs_gap_between_halves": 0.1175889328063241,
+      "curve_odd": {
+        "1.5-3": 0.422,
+        "3-4.5": 0.5,
+        "4.5-7": 0.562,
+        "7+": 0.705,
+        "<1.5": 0.225
+      },
+      "curve_even": {
+        "1.5-3": 0.44,
+        "3-4.5": 0.447,
+        "4.5-7": 0.626,
+        "7+": 0.587,
+        "<1.5": 0.29
+      }
+    },
+    "completion_by_season": {
+      "2023": {
+        "1.5-3": 0.583,
+        "3-4.5": 0.714,
+        "4.5-7": 0.816,
+        "7+": 0.844,
+        "<1.5": 0.309
+      },
+      "2024": {
+        "1.5-3": 0.572,
+        "3-4.5": 0.718,
+        "4.5-7": 0.817,
+        "7+": 0.853,
+        "<1.5": 0.335
+      },
+      "2025": {
+        "1.5-3": 0.574,
+        "3-4.5": 0.715,
+        "4.5-7": 0.786,
+        "7+": 0.858,
+        "<1.5": 0.369
+      }
+    }
+  },
+  "models": {
+    "target_model": {
+      "routes": 37790,
+      "auc_without_separation": 0.635612075859608,
+      "auc_with_separation": 0.6597122526262315
+    },
+    "completion_model": {
+      "targets": 7838,
+      "auc_context_depth_qb": 0.7232631685116004,
+      "auc_plus_separation": 0.7603314905614199
+    },
+    "epa_model": {
+      "rmse_context_depth_qb": 1.6469818121397621,
+      "rmse_plus_separation": 1.6306703809442633
+    },
+    "partial_effect_by_depth": [
+      {
+        "depth": "behind",
+        "separation": 1.0,
+        "targets_in_depth": 1191,
+        "completion_prob": 0.6383236725610948,
+        "epa_per_target": -0.6618921785275593
+      },
+      {
+        "depth": "behind",
+        "separation": 2.0,
+        "targets_in_depth": 1191,
+        "completion_prob": 0.758139282455391,
+        "epa_per_target": -0.3597498609217527
+      },
+      {
+        "depth": "behind",
+        "separation": 3.0,
+        "targets_in_depth": 1191,
+        "completion_prob": 0.8483760006971854,
+        "epa_per_target": -0.05760754331594597
+      },
+      {
+        "depth": "behind",
+        "separation": 4.0,
+        "targets_in_depth": 1191,
+        "completion_prob": 0.8629194546577881,
+        "epa_per_target": -0.029014485850890042
+      },
+      {
+        "depth": "behind",
+        "separation": 5.0,
+        "targets_in_depth": 1191,
+        "completion_prob": 0.8763007289416326,
+        "epa_per_target": -0.0004214283858341106
+      },
+      {
+        "depth": "behind",
+        "separation": 7.0,
+        "targets_in_depth": 1191,
+        "completion_prob": 0.899787135828166,
+        "epa_per_target": 0.05676468654427775
+      },
+      {
+        "depth": "short",
+        "separation": 1.0,
+        "targets_in_depth": 2187,
+        "completion_prob": 0.49479043949545853,
+        "epa_per_target": -0.38774186918548714
+      },
+      {
+        "depth": "short",
+        "separation": 2.0,
+        "targets_in_depth": 2187,
+        "completion_prob": 0.6377823005807532,
+        "epa_per_target": -0.08559955157968054
+      },
+      {
+        "depth": "short",
+        "separation": 3.0,
+        "targets_in_depth": 2187,
+        "completion_prob": 0.7602144453315686,
+        "epa_per_target": 0.21654276602612618
+      },
+      {
+        "depth": "short",
+        "separation": 4.0,
+        "targets_in_depth": 2187,
+        "completion_prob": 0.7812605664726349,
+        "epa_per_target": 0.2451358234911821
+      },
+      {
+        "depth": "short",
+        "separation": 5.0,
+        "targets_in_depth": 2187,
+        "completion_prob": 0.8009661574106033,
+        "epa_per_target": 0.273728880956238
+      },
+      {
+        "depth": "short",
+        "separation": 7.0,
+        "targets_in_depth": 2187,
+        "completion_prob": 0.8363651501088489,
+        "epa_per_target": 0.33091499588634987
+      },
+      {
+        "depth": "intermediate",
+        "separation": 1.0,
+        "targets_in_depth": 2515,
+        "completion_prob": 0.42101449611256625,
+        "epa_per_target": -0.2859699061502117
+      },
+      {
+        "depth": "intermediate",
+        "separation": 2.0,
+        "targets_in_depth": 2515,
+        "completion_prob": 0.5652886169938728,
+        "epa_per_target": 0.016172411455594976
+      },
+      {
+        "depth": "intermediate",
+        "separation": 3.0,
+        "targets_in_depth": 2515,
+        "completion_prob": 0.6992772483100697,
+        "epa_per_target": 0.3183147290614017
+      },
+      {
+        "depth": "intermediate",
+        "separation": 4.0,
+        "targets_in_depth": 2515,
+        "completion_prob": 0.723429309268059,
+        "epa_per_target": 0.3469077865264576
+      },
+      {
+        "depth": "intermediate",
+        "separation": 5.0,
+        "targets_in_depth": 2515,
+        "completion_prob": 0.7463707291559141,
+        "epa_per_target": 0.37550084399151357
+      },
+      {
+        "depth": "intermediate",
+        "separation": 7.0,
+        "targets_in_depth": 2515,
+        "completion_prob": 0.7884215438319555,
+        "epa_per_target": 0.4326869589216254
+      },
+      {
+        "depth": "deep",
+        "separation": 1.0,
+        "targets_in_depth": 1945,
+        "completion_prob": 0.25704212867710924,
+        "epa_per_target": -0.012192272378816845
+      },
+      {
+        "depth": "deep",
+        "separation": 2.0,
+        "targets_in_depth": 1945,
+        "completion_prob": 0.37985794553636815,
+        "epa_per_target": 0.28995004522698975
+      },
+      {
+        "depth": "deep",
+        "separation": 3.0,
+        "targets_in_depth": 1945,
+        "completion_prob": 0.518902850663224,
+        "epa_per_target": 0.5920923628327965
+      },
+      {
+        "depth": "deep",
+        "separation": 4.0,
+        "targets_in_depth": 1945,
+        "completion_prob": 0.54727726217686,
+        "epa_per_target": 0.6206854202978525
+      },
+      {
+        "depth": "deep",
+        "separation": 5.0,
+        "targets_in_depth": 1945,
+        "completion_prob": 0.575349011391596,
+        "epa_per_target": 0.6492784777629084
+      },
+      {
+        "depth": "deep",
+        "separation": 7.0,
+        "targets_in_depth": 1945,
+        "completion_prob": 0.6299411534682876,
+        "epa_per_target": 0.7064645926930203
+      }
+    ],
+    "partial_effect_by_depth_gbdt": [
+      {
+        "depth": "behind",
+        "separation": 1.0,
+        "completion_prob": 0.5020585048564692
+      },
+      {
+        "depth": "behind",
+        "separation": 2.0,
+        "completion_prob": 0.7086350458887606
+      },
+      {
+        "depth": "behind",
+        "separation": 3.0,
+        "completion_prob": 0.7644117662928039
+      },
+      {
+        "depth": "behind",
+        "separation": 4.0,
+        "completion_prob": 0.8014464755867199
+      },
+      {
+        "depth": "behind",
+        "separation": 5.0,
+        "completion_prob": 0.8451004295267172
+      },
+      {
+        "depth": "behind",
+        "separation": 7.0,
+        "completion_prob": 0.8619573079180234
+      },
+      {
+        "depth": "short",
+        "separation": 1.0,
+        "completion_prob": 0.46938970768574406
+      },
+      {
+        "depth": "short",
+        "separation": 2.0,
+        "completion_prob": 0.677825483986723
+      },
+      {
+        "depth": "short",
+        "separation": 3.0,
+        "completion_prob": 0.7439767693839666
+      },
+      {
+        "depth": "short",
+        "separation": 4.0,
+        "completion_prob": 0.7879832635989077
+      },
+      {
+        "depth": "short",
+        "separation": 5.0,
+        "completion_prob": 0.8274479427873476
+      },
+      {
+        "depth": "short",
+        "separation": 7.0,
+        "completion_prob": 0.8499845631505787
+      },
+      {
+        "depth": "intermediate",
+        "separation": 1.0,
+        "completion_prob": 0.41839190062226406
+      },
+      {
+        "depth": "intermediate",
+        "separation": 2.0,
+        "completion_prob": 0.6165166879447134
+      },
+      {
+        "depth": "intermediate",
+        "separation": 3.0,
+        "completion_prob": 0.6565357216206812
+      },
+      {
+        "depth": "intermediate",
+        "separation": 4.0,
+        "completion_prob": 0.6804509309591321
+      },
+      {
+        "depth": "intermediate",
+        "separation": 5.0,
+        "completion_prob": 0.7156306000203889
+      },
+      {
+        "depth": "intermediate",
+        "separation": 7.0,
+        "completion_prob": 0.7475724669919966
+      },
+      {
+        "depth": "deep",
+        "separation": 1.0,
+        "completion_prob": 0.3148194585780291
+      },
+      {
+        "depth": "deep",
+        "separation": 2.0,
+        "completion_prob": 0.44235708396941414
+      },
+      {
+        "depth": "deep",
+        "separation": 3.0,
+        "completion_prob": 0.49985859839948854
+      },
+      {
+        "depth": "deep",
+        "separation": 4.0,
+        "completion_prob": 0.5196897265008943
+      },
+      {
+        "depth": "deep",
+        "separation": 5.0,
+        "completion_prob": 0.5712867924727709
+      },
+      {
+        "depth": "deep",
+        "separation": 7.0,
+        "completion_prob": 0.6121191205473605
+      }
+    ],
+    "stage2_model_in_card": "calibrated monotonic GBDT (promoted after model_gate_comparison.py); logistic retained for comparison",
+    "cpoe_vs_separation": {
+      "targets": 7838,
+      "slope_points_per_yard": 3.3704833109867147,
+      "se": 0.20502276969657937,
+      "r": 0.18259120174494908
+    }
+  },
+  "bridge_route_pairs_to_outcomes": {
+    "focal_rows_in_replicated_cells": 3378,
+    "targeted_focal_rows": 712,
+    "by_sign": {
+      "positive": {
+        "routes": 1770,
+        "targets": 396,
+        "separation": 3.876727854498362,
+        "target_rate": 0.22372881355932203,
+        "completion": 0.7070707070707071,
+        "epa_per_target": 0.10522188967885515,
+        "cpoe": 3.085924383967814
+      },
+      "negative": {
+        "routes": 1608,
+        "targets": 316,
+        "separation": 2.9874737663796886,
+        "target_rate": 0.19651741293532338,
+        "completion": 0.5949367088607594,
+        "epa_per_target": 0.20905396198839846,
+        "cpoe": -4.1876645122147815
+      }
+    },
+    "positive_minus_negative": {
+      "separation": {
+        "difference": 0.8892540881186735,
+        "game_bootstrap_95_percent_interval": [
+          0.7079016022042007,
+          1.0733988959413256
+        ]
+      },
+      "target_rate": {
+        "difference": 0.027211400623998655,
+        "game_bootstrap_95_percent_interval": [
+          0.001691059274050482,
+          0.053521365725637406
+        ]
+      },
+      "completion": {
+        "difference": 0.11213399820994763,
+        "game_bootstrap_95_percent_interval": [
+          0.04742722067479236,
+          0.18598574814254082
+        ]
+      },
+      "epa_per_target": {
+        "difference": -0.1038320723095433,
+        "game_bootstrap_95_percent_interval": [
+          -0.305155781086033,
+          0.12097877343488435
+        ]
+      },
+      "cpoe": {
+        "difference": 7.273588896182595,
+        "game_bootstrap_95_percent_interval": [
+          0.499605642630089,
+          14.15597928870436
+        ]
+      }
+    },
+    "note": "Raw contrasts; cells differ in route mix and depth, so compare with the separation contrast and the completion-per-yard slope rather than reading them as causal."
+  }
+}

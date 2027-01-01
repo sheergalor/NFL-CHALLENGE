@@ -1,0 +1,1051 @@
+{
+  "description": "Exploratory comparison; 2025 was previously inspected and is not an untouched holdout. Not a causal or deployment-ready lineup recommender.",
+  "join_counts": {
+    "candidate_plays": 72822,
+    "unmatched_play": 0,
+    "possession_mismatch": 0,
+    "invalid_lineup": 12,
+    "cohort_players_missing_from_lineup": 51,
+    "incomplete_player_tracking": 538,
+    "valid_plays": 72221
+  },
+  "tracking_quality": {
+    "coverage": {
+      "WR": {
+        "cohort_players": 106,
+        "players_with_valid_attempt": 106,
+        "drill_type": "SKILL_DRILLS_WR",
+        "drill_name": "SLANT_ROUTE_LEFT"
+      },
+      "TE": {
+        "cohort_players": 42,
+        "players_with_valid_attempt": 41,
+        "drill_type": "SKILL_DRILLS_TE",
+        "drill_name": "FLAT_ROUTE_LEFT"
+      },
+      "G": {
+        "cohort_players": 51,
+        "players_with_valid_attempt": 50,
+        "drill_type": "SKILL_DRILLS_OL",
+        "drill_name": "FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE"
+      },
+      "T": {
+        "cohort_players": 50,
+        "players_with_valid_attempt": 50,
+        "drill_type": "SKILL_DRILLS_OL",
+        "drill_name": "FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE"
+      },
+      "C": {
+        "cohort_players": 20,
+        "players_with_valid_attempt": 20,
+        "drill_type": "SKILL_DRILLS_OL",
+        "drill_name": "FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE"
+      }
+    },
+    "valid_attempts": 270,
+    "skipped_attempts": 0
+  },
+  "sample_plays_by_season": {
+    "2023": 18273,
+    "2024": 24217,
+    "2025": 29731
+  },
+  "split": {
+    "train_for_tuning": 2023,
+    "tune": 2024,
+    "refit": [
+      2023,
+      2024
+    ],
+    "test": 2025
+  },
+  "tree_and_bootstrap_seed": 2027,
+  "network_seeds": [
+    11,
+    42,
+    2027
+  ],
+  "models": {
+    "context": {
+      "selected": {
+        "config": {
+          "alpha": 1000.0
+        },
+        "validation_rmse": 1.4654439269445925
+      },
+      "validation_candidates": [
+        {
+          "config": {
+            "alpha": 1.0
+          },
+          "validation_rmse": 1.4689225848162506
+        },
+        {
+          "config": {
+            "alpha": 10.0
+          },
+          "validation_rmse": 1.4684122038934395
+        },
+        {
+          "config": {
+            "alpha": 100.0
+          },
+          "validation_rmse": 1.4667178489472608
+        },
+        {
+          "config": {
+            "alpha": 1000.0
+          },
+          "validation_rmse": 1.4654439269445925
+        }
+      ],
+      "train_features": 77,
+      "refit_features": 79,
+      "test": {
+        "plays": 29731,
+        "rmse": 1.454649485199356,
+        "mae": 1.006698731965163,
+        "mean_prediction": -0.06721039861440659,
+        "mean_outcome": -0.03827805154628327
+      }
+    },
+    "ridge_no_traits": {
+      "selected": {
+        "config": {
+          "alpha": 1000.0
+        },
+        "validation_rmse": 1.4658777858088416
+      },
+      "validation_candidates": [
+        {
+          "config": {
+            "alpha": 1.0
+          },
+          "validation_rmse": 1.6739387643655463
+        },
+        {
+          "config": {
+            "alpha": 10.0
+          },
+          "validation_rmse": 1.5356842094111753
+        },
+        {
+          "config": {
+            "alpha": 100.0
+          },
+          "validation_rmse": 1.4776868579160387
+        },
+        {
+          "config": {
+            "alpha": 1000.0
+          },
+          "validation_rmse": 1.4658777858088416
+        }
+      ],
+      "train_features": 911,
+      "refit_features": 1210,
+      "test": {
+        "plays": 29731,
+        "rmse": 1.4553737983804869,
+        "mae": 1.0087697522737742,
+        "mean_prediction": -0.05497901886701584,
+        "mean_outcome": -0.03827805154628327
+      }
+    },
+    "trees_no_traits": {
+      "selected": {
+        "config": {
+          "n_estimators": 60,
+          "max_depth": 6,
+          "min_samples_leaf": 40
+        },
+        "validation_rmse": 1.4663689020740924
+      },
+      "validation_candidates": [
+        {
+          "config": {
+            "n_estimators": 60,
+            "max_depth": 6,
+            "min_samples_leaf": 40
+          },
+          "validation_rmse": 1.4663689020740924
+        },
+        {
+          "config": {
+            "n_estimators": 60,
+            "max_depth": 10,
+            "min_samples_leaf": 80
+          },
+          "validation_rmse": 1.4670001068915317
+        }
+      ],
+      "train_features": 911,
+      "refit_features": 1210,
+      "test": {
+        "plays": 29731,
+        "rmse": 1.4562979349736136,
+        "mae": 1.0126254800216161,
+        "mean_prediction": -0.05873220373716822,
+        "mean_outcome": -0.03827805154628327
+      }
+    },
+    "network_no_traits_seed_11": {
+      "selected": {
+        "config": {
+          "hidden_layer_sizes": [
+            16
+          ],
+          "alpha": 50.0
+        },
+        "best_epoch": 8,
+        "validation_rmse": 1.4649518751311257,
+        "epochs_evaluated": 13
+      },
+      "validation_candidates": [
+        {
+          "config": {
+            "hidden_layer_sizes": [
+              16
+            ],
+            "alpha": 50.0
+          },
+          "best_epoch": 8,
+          "validation_rmse": 1.4649518751311257,
+          "epochs_evaluated": 13
+        },
+        {
+          "config": {
+            "hidden_layer_sizes": [
+              32
+            ],
+            "alpha": 500.0
+          },
+          "best_epoch": 3,
+          "validation_rmse": 1.4666680078300374,
+          "epochs_evaluated": 8
+        }
+      ],
+      "train_features": 911,
+      "refit_features": 1210,
+      "test": {
+        "plays": 29731,
+        "rmse": 1.4547008045536791,
+        "mae": 1.0136108257125447,
+        "mean_prediction": -0.032741378992795944,
+        "mean_outcome": -0.03827805154628327
+      }
+    },
+    "network_no_traits_seed_42": {
+      "selected": {
+        "config": {
+          "hidden_layer_sizes": [
+            16
+          ],
+          "alpha": 50.0
+        },
+        "best_epoch": 4,
+        "validation_rmse": 1.4651561935909108,
+        "epochs_evaluated": 9
+      },
+      "validation_candidates": [
+        {
+          "config": {
+            "hidden_layer_sizes": [
+              16
+            ],
+            "alpha": 50.0
+          },
+          "best_epoch": 4,
+          "validation_rmse": 1.4651561935909108,
+          "epochs_evaluated": 9
+        },
+        {
+          "config": {
+            "hidden_layer_sizes": [
+              32
+            ],
+            "alpha": 500.0
+          },
+          "best_epoch": 2,
+          "validation_rmse": 1.4666128501373434,
+          "epochs_evaluated": 7
+        }
+      ],
+      "train_features": 911,
+      "refit_features": 1210,
+      "test": {
+        "plays": 29731,
+        "rmse": 1.4564536016846565,
+        "mae": 1.0055464346536997,
+        "mean_prediction": -0.11328008025884628,
+        "mean_outcome": -0.03827805154628327
+      }
+    },
+    "network_no_traits_seed_2027": {
+      "selected": {
+        "config": {
+          "hidden_layer_sizes": [
+            16
+          ],
+          "alpha": 50.0
+        },
+        "best_epoch": 12,
+        "validation_rmse": 1.4649771642647582,
+        "epochs_evaluated": 17
+      },
+      "validation_candidates": [
+        {
+          "config": {
+            "hidden_layer_sizes": [
+              16
+            ],
+            "alpha": 50.0
+          },
+          "best_epoch": 12,
+          "validation_rmse": 1.4649771642647582,
+          "epochs_evaluated": 17
+        },
+        {
+          "config": {
+            "hidden_layer_sizes": [
+              32
+            ],
+            "alpha": 500.0
+          },
+          "best_epoch": 4,
+          "validation_rmse": 1.4672191856234906,
+          "epochs_evaluated": 9
+        }
+      ],
+      "train_features": 911,
+      "refit_features": 1210,
+      "test": {
+        "plays": 29731,
+        "rmse": 1.4558757489236793,
+        "mae": 1.0123530320728176,
+        "mean_prediction": -0.06833063066005707,
+        "mean_outcome": -0.03827805154628327
+      }
+    },
+    "ridge_with_traits": {
+      "selected": {
+        "config": {
+          "alpha": 1000.0
+        },
+        "validation_rmse": 1.4733817471926174
+      },
+      "validation_candidates": [
+        {
+          "config": {
+            "alpha": 1.0
+          },
+          "validation_rmse": 1.7357313950761777
+        },
+        {
+          "config": {
+            "alpha": 10.0
+          },
+          "validation_rmse": 1.5716796662269292
+        },
+        {
+          "config": {
+            "alpha": 100.0
+          },
+          "validation_rmse": 1.4998584555337253
+        },
+        {
+          "config": {
+            "alpha": 1000.0
+          },
+          "validation_rmse": 1.4733817471926174
+        }
+      ],
+      "train_features": 959,
+      "refit_features": 1258,
+      "test": {
+        "plays": 29731,
+        "rmse": 1.4556548996167216,
+        "mae": 1.0082143135252217,
+        "mean_prediction": -0.06184578314423561,
+        "mean_outcome": -0.03827805154628327
+      }
+    },
+    "trees_with_traits": {
+      "selected": {
+        "config": {
+          "n_estimators": 60,
+          "max_depth": 6,
+          "min_samples_leaf": 40
+        },
+        "validation_rmse": 1.4662024537602052
+      },
+      "validation_candidates": [
+        {
+          "config": {
+            "n_estimators": 60,
+            "max_depth": 6,
+            "min_samples_leaf": 40
+          },
+          "validation_rmse": 1.4662024537602052
+        },
+        {
+          "config": {
+            "n_estimators": 60,
+            "max_depth": 10,
+            "min_samples_leaf": 80
+          },
+          "validation_rmse": 1.4670008553013807
+        }
+      ],
+      "train_features": 959,
+      "refit_features": 1258,
+      "test": {
+        "plays": 29731,
+        "rmse": 1.4558334701695863,
+        "mae": 1.0120619268930324,
+        "mean_prediction": -0.059765039635765335,
+        "mean_outcome": -0.03827805154628327
+      }
+    },
+    "network_with_traits_seed_11": {
+      "selected": {
+        "config": {
+          "hidden_layer_sizes": [
+            16
+          ],
+          "alpha": 50.0
+        },
+        "best_epoch": 14,
+        "validation_rmse": 1.465359289670211,
+        "epochs_evaluated": 19
+      },
+      "validation_candidates": [
+        {
+          "config": {
+            "hidden_layer_sizes": [
+              16
+            ],
+            "alpha": 50.0
+          },
+          "best_epoch": 14,
+          "validation_rmse": 1.465359289670211,
+          "epochs_evaluated": 19
+        },
+        {
+          "config": {
+            "hidden_layer_sizes": [
+              32
+            ],
+            "alpha": 500.0
+          },
+          "best_epoch": 2,
+          "validation_rmse": 1.4663408277611598,
+          "epochs_evaluated": 7
+        }
+      ],
+      "train_features": 959,
+      "refit_features": 1258,
+      "test": {
+        "plays": 29731,
+        "rmse": 1.4553969467747787,
+        "mae": 1.0128929156201893,
+        "mean_prediction": -0.05467253923416138,
+        "mean_outcome": -0.03827805154628327
+      }
+    },
+    "network_with_traits_seed_42": {
+      "selected": {
+        "config": {
+          "hidden_layer_sizes": [
+            16
+          ],
+          "alpha": 50.0
+        },
+        "best_epoch": 14,
+        "validation_rmse": 1.4649892294248663,
+        "epochs_evaluated": 19
+      },
+      "validation_candidates": [
+        {
+          "config": {
+            "hidden_layer_sizes": [
+              16
+            ],
+            "alpha": 50.0
+          },
+          "best_epoch": 14,
+          "validation_rmse": 1.4649892294248663,
+          "epochs_evaluated": 19
+        },
+        {
+          "config": {
+            "hidden_layer_sizes": [
+              32
+            ],
+            "alpha": 500.0
+          },
+          "best_epoch": 8,
+          "validation_rmse": 1.4668801896989192,
+          "epochs_evaluated": 13
+        }
+      ],
+      "train_features": 959,
+      "refit_features": 1258,
+      "test": {
+        "plays": 29731,
+        "rmse": 1.455953097856381,
+        "mae": 1.012742167984779,
+        "mean_prediction": -0.0672755166888237,
+        "mean_outcome": -0.03827805154628327
+      }
+    },
+    "network_with_traits_seed_2027": {
+      "selected": {
+        "config": {
+          "hidden_layer_sizes": [
+            16
+          ],
+          "alpha": 50.0
+        },
+        "best_epoch": 7,
+        "validation_rmse": 1.466881520150381,
+        "epochs_evaluated": 12
+      },
+      "validation_candidates": [
+        {
+          "config": {
+            "hidden_layer_sizes": [
+              16
+            ],
+            "alpha": 50.0
+          },
+          "best_epoch": 7,
+          "validation_rmse": 1.466881520150381,
+          "epochs_evaluated": 12
+        },
+        {
+          "config": {
+            "hidden_layer_sizes": [
+              32
+            ],
+            "alpha": 500.0
+          },
+          "best_epoch": 6,
+          "validation_rmse": 1.4678441987437547,
+          "epochs_evaluated": 11
+        }
+      ],
+      "train_features": 959,
+      "refit_features": 1258,
+      "test": {
+        "plays": 29731,
+        "rmse": 1.4550426222889299,
+        "mae": 1.0103012355319039,
+        "mean_prediction": -0.06941927224397659,
+        "mean_outcome": -0.03827805154628327
+      }
+    }
+  },
+  "comparisons": {
+    "ridge_traits_vs_no_traits": {
+      "baseline": "ridge_no_traits",
+      "candidate": "ridge_with_traits",
+      "rmse_improvement": -0.0002811012362347043,
+      "game_bootstrap_95_percent_interval": [
+        -0.001153256217380516,
+        0.0006202115249315961
+      ],
+      "positive_favors": "ridge_with_traits"
+    },
+    "trees_traits_vs_no_traits": {
+      "baseline": "trees_no_traits",
+      "candidate": "trees_with_traits",
+      "rmse_improvement": 0.00046446480402728696,
+      "game_bootstrap_95_percent_interval": [
+        0.00018360083135187665,
+        0.0007704141087971571
+      ],
+      "positive_favors": "trees_with_traits"
+    },
+    "trees_vs_ridge_no_traits": {
+      "baseline": "ridge_no_traits",
+      "candidate": "trees_no_traits",
+      "rmse_improvement": -0.0009241365931267342,
+      "game_bootstrap_95_percent_interval": [
+        -0.002375076998690262,
+        0.0005854596292540424
+      ],
+      "positive_favors": "trees_no_traits"
+    },
+    "trees_vs_ridge_with_traits": {
+      "baseline": "ridge_with_traits",
+      "candidate": "trees_with_traits",
+      "rmse_improvement": -0.000178570552864743,
+      "game_bootstrap_95_percent_interval": [
+        -0.00161679013170693,
+        0.0013108611334504798
+      ],
+      "positive_favors": "trees_with_traits"
+    },
+    "network_traits_vs_no_traits_seed_11": {
+      "baseline": "network_no_traits_seed_11",
+      "candidate": "network_with_traits_seed_11",
+      "rmse_improvement": -0.0006961422210995938,
+      "game_bootstrap_95_percent_interval": [
+        -0.0010957705371335224,
+        -0.00029608693503045984
+      ],
+      "positive_favors": "network_with_traits_seed_11"
+    },
+    "network_traits_vs_no_traits_seed_42": {
+      "baseline": "network_no_traits_seed_42",
+      "candidate": "network_with_traits_seed_42",
+      "rmse_improvement": 0.0005005038282754892,
+      "game_bootstrap_95_percent_interval": [
+        -0.0004355419695455387,
+        0.0013477261365894702
+      ],
+      "positive_favors": "network_with_traits_seed_42"
+    },
+    "network_traits_vs_no_traits_seed_2027": {
+      "baseline": "network_no_traits_seed_2027",
+      "candidate": "network_with_traits_seed_2027",
+      "rmse_improvement": 0.000833126634749437,
+      "game_bootstrap_95_percent_interval": [
+        0.0003911914546793682,
+        0.0012767589305564151
+      ],
+      "positive_favors": "network_with_traits_seed_2027"
+    },
+    "network_vs_ridge_no_traits_seed_11": {
+      "baseline": "ridge_no_traits",
+      "candidate": "network_no_traits_seed_11",
+      "rmse_improvement": 0.000672993826807744,
+      "game_bootstrap_95_percent_interval": [
+        -0.0004169936550125541,
+        0.0017352292782597247
+      ],
+      "positive_favors": "network_no_traits_seed_11"
+    },
+    "network_vs_ridge_with_traits_seed_11": {
+      "baseline": "ridge_with_traits",
+      "candidate": "network_with_traits_seed_11",
+      "rmse_improvement": 0.0002579528419428545,
+      "game_bootstrap_95_percent_interval": [
+        -0.001232360661300036,
+        0.0017165311593111674
+      ],
+      "positive_favors": "network_with_traits_seed_11"
+    },
+    "network_vs_ridge_no_traits_seed_42": {
+      "baseline": "ridge_no_traits",
+      "candidate": "network_no_traits_seed_42",
+      "rmse_improvement": -0.0010798033041696797,
+      "game_bootstrap_95_percent_interval": [
+        -0.0023434916497169778,
+        0.00027578720756220006
+      ],
+      "positive_favors": "network_no_traits_seed_42"
+    },
+    "network_vs_ridge_with_traits_seed_42": {
+      "baseline": "ridge_with_traits",
+      "candidate": "network_with_traits_seed_42",
+      "rmse_improvement": -0.0002981982396594862,
+      "game_bootstrap_95_percent_interval": [
+        -0.0019340659082413448,
+        0.001324502731106369
+      ],
+      "positive_favors": "network_with_traits_seed_42"
+    },
+    "network_vs_ridge_no_traits_seed_2027": {
+      "baseline": "ridge_no_traits",
+      "candidate": "network_no_traits_seed_2027",
+      "rmse_improvement": -0.0005019505431924642,
+      "game_bootstrap_95_percent_interval": [
+        -0.001845132997415233,
+        0.0007953500818757727
+      ],
+      "positive_favors": "network_no_traits_seed_2027"
+    },
+    "network_vs_ridge_with_traits_seed_2027": {
+      "baseline": "ridge_with_traits",
+      "candidate": "network_with_traits_seed_2027",
+      "rmse_improvement": 0.0006122773277916771,
+      "game_bootstrap_95_percent_interval": [
+        -0.0007746878417789482,
+        0.002021818411837195
+      ],
+      "positive_favors": "network_with_traits_seed_2027"
+    },
+    "network_with_traits_vs_context_seed_11": {
+      "baseline": "context",
+      "candidate": "network_with_traits_seed_11",
+      "rmse_improvement": -0.0007474615754226033,
+      "game_bootstrap_95_percent_interval": [
+        -0.0017356911633578664,
+        0.00022222964553502626
+      ],
+      "positive_favors": "network_with_traits_seed_11"
+    },
+    "network_with_traits_vs_context_seed_42": {
+      "baseline": "context",
+      "candidate": "network_with_traits_seed_42",
+      "rmse_improvement": -0.001303612657024944,
+      "game_bootstrap_95_percent_interval": [
+        -0.0023892030647998273,
+        -0.00020859203712019796
+      ],
+      "positive_favors": "network_with_traits_seed_42"
+    },
+    "network_with_traits_vs_context_seed_2027": {
+      "baseline": "context",
+      "candidate": "network_with_traits_seed_2027",
+      "rmse_improvement": -0.0003931370895737807,
+      "game_bootstrap_95_percent_interval": [
+        -0.0012612772638498138,
+        0.0004406476806429024
+      ],
+      "positive_favors": "network_with_traits_seed_2027"
+    }
+  },
+  "test_by_lineup_group": {
+    "known_lineup_formation": {
+      "plays": 194,
+      "lineups": 26,
+      "models": {
+        "context": {
+          "plays": 194,
+          "rmse": 1.3994093677680428,
+          "mae": 0.9688013634997297,
+          "mean_prediction": -0.017964191734790802,
+          "mean_outcome": -0.03782079123217392
+        },
+        "ridge_no_traits": {
+          "plays": 194,
+          "rmse": 1.3994901156794193,
+          "mae": 0.9728506624725044,
+          "mean_prediction": 0.040338288992643356,
+          "mean_outcome": -0.03782079123217392
+        },
+        "trees_no_traits": {
+          "plays": 194,
+          "rmse": 1.3932823990753356,
+          "mae": 0.9627860795742439,
+          "mean_prediction": 0.0007325016918795158,
+          "mean_outcome": -0.03782079123217392
+        },
+        "network_no_traits_seed_11": {
+          "plays": 194,
+          "rmse": 1.3963654844821654,
+          "mae": 0.9713705434456719,
+          "mean_prediction": -0.011738549917936325,
+          "mean_outcome": -0.03782079123217392
+        },
+        "network_no_traits_seed_42": {
+          "plays": 194,
+          "rmse": 1.3971970534775386,
+          "mae": 0.9642656399093129,
+          "mean_prediction": -0.07237356156110764,
+          "mean_outcome": -0.03782079123217392
+        },
+        "network_no_traits_seed_2027": {
+          "plays": 194,
+          "rmse": 1.3945492863052242,
+          "mae": 0.9661781468690309,
+          "mean_prediction": -0.06613504141569138,
+          "mean_outcome": -0.03782079123217392
+        },
+        "ridge_with_traits": {
+          "plays": 194,
+          "rmse": 1.4011046047101237,
+          "mae": 0.9744705798772895,
+          "mean_prediction": 0.0585840605199337,
+          "mean_outcome": -0.03782079123217392
+        },
+        "trees_with_traits": {
+          "plays": 194,
+          "rmse": 1.390462523043608,
+          "mae": 0.9615125677865686,
+          "mean_prediction": 0.0029537785733638093,
+          "mean_outcome": -0.03782079123217392
+        },
+        "network_with_traits_seed_11": {
+          "plays": 194,
+          "rmse": 1.3951708211685874,
+          "mae": 0.9689783820385577,
+          "mean_prediction": -0.036258745938539505,
+          "mean_outcome": -0.03782079123217392
+        },
+        "network_with_traits_seed_42": {
+          "plays": 194,
+          "rmse": 1.3944256240165356,
+          "mae": 0.9671585534653658,
+          "mean_prediction": -0.06014051288366318,
+          "mean_outcome": -0.03782079123217392
+        },
+        "network_with_traits_seed_2027": {
+          "plays": 194,
+          "rmse": 1.394403099968513,
+          "mae": 0.9648215609768255,
+          "mean_prediction": -0.04732761159539223,
+          "mean_outcome": -0.03782079123217392
+        }
+      }
+    },
+    "known_lineup_new_formation": {
+      "plays": 58,
+      "lineups": 23,
+      "models": {
+        "context": {
+          "plays": 58,
+          "rmse": 1.6741487527964958,
+          "mae": 1.1395766226926514,
+          "mean_prediction": 0.03284661844372749,
+          "mean_outcome": 0.19166960620400808
+        },
+        "ridge_no_traits": {
+          "plays": 58,
+          "rmse": 1.6715474446987182,
+          "mae": 1.148077609200392,
+          "mean_prediction": 0.10510441660881042,
+          "mean_outcome": 0.19166960620400808
+        },
+        "trees_no_traits": {
+          "plays": 58,
+          "rmse": 1.674102076348873,
+          "mae": 1.141340945750217,
+          "mean_prediction": 0.10569429608242943,
+          "mean_outcome": 0.19166960620400808
+        },
+        "network_no_traits_seed_11": {
+          "plays": 58,
+          "rmse": 1.6802235263396146,
+          "mae": 1.144733664088184,
+          "mean_prediction": 0.01673356629908085,
+          "mean_outcome": 0.19166960620400808
+        },
+        "network_no_traits_seed_42": {
+          "plays": 58,
+          "rmse": 1.690938704122321,
+          "mae": 1.1426999096355706,
+          "mean_prediction": -0.05349094048142433,
+          "mean_outcome": 0.19166960620400808
+        },
+        "network_no_traits_seed_2027": {
+          "plays": 58,
+          "rmse": 1.690216540656345,
+          "mae": 1.1421916049502163,
+          "mean_prediction": -0.06111656501889229,
+          "mean_outcome": 0.19166960620400808
+        },
+        "ridge_with_traits": {
+          "plays": 58,
+          "rmse": 1.6712639786980645,
+          "mae": 1.1497175159669915,
+          "mean_prediction": 0.11902943253517151,
+          "mean_outcome": 0.19166960620400808
+        },
+        "trees_with_traits": {
+          "plays": 58,
+          "rmse": 1.6737448164106874,
+          "mae": 1.1369006351324193,
+          "mean_prediction": 0.10290551204282308,
+          "mean_outcome": 0.19166960620400808
+        },
+        "network_with_traits_seed_11": {
+          "plays": 58,
+          "rmse": 1.6870129805756513,
+          "mae": 1.1442776935655254,
+          "mean_prediction": -0.03271126002073288,
+          "mean_outcome": 0.19166960620400808
+        },
+        "network_with_traits_seed_42": {
+          "plays": 58,
+          "rmse": 1.6892065719071803,
+          "mae": 1.1416999106277825,
+          "mean_prediction": -0.05825766175985336,
+          "mean_outcome": 0.19166960620400808
+        },
+        "network_with_traits_seed_2027": {
+          "plays": 58,
+          "rmse": 1.6847624418138747,
+          "mae": 1.140531657382308,
+          "mean_prediction": -0.03199271112680435,
+          "mean_outcome": 0.19166960620400808
+        }
+      }
+    },
+    "new_lineup_known_players": {
+      "plays": 5346,
+      "lineups": 1591,
+      "models": {
+        "context": {
+          "plays": 5346,
+          "rmse": 1.4270715174003992,
+          "mae": 1.012705873051606,
+          "mean_prediction": -0.029219496995210648,
+          "mean_outcome": 0.044507606376915324
+        },
+        "ridge_no_traits": {
+          "plays": 5346,
+          "rmse": 1.4277005202487842,
+          "mae": 1.019192275532434,
+          "mean_prediction": 0.020462432876229286,
+          "mean_outcome": 0.044507606376915324
+        },
+        "trees_no_traits": {
+          "plays": 5346,
+          "rmse": 1.4373659958347795,
+          "mae": 1.0290880117930883,
+          "mean_prediction": 0.020542048873885308,
+          "mean_outcome": 0.044507606376915324
+        },
+        "network_no_traits_seed_11": {
+          "plays": 5346,
+          "rmse": 1.4254259634166162,
+          "mae": 1.0154371698482219,
+          "mean_prediction": -0.016425324603915215,
+          "mean_outcome": 0.044507606376915324
+        },
+        "network_no_traits_seed_42": {
+          "plays": 5346,
+          "rmse": 1.4299127978262336,
+          "mae": 1.0109301017523151,
+          "mean_prediction": -0.08523795753717422,
+          "mean_outcome": 0.044507606376915324
+        },
+        "network_no_traits_seed_2027": {
+          "plays": 5346,
+          "rmse": 1.428260464494706,
+          "mae": 1.0134838556279206,
+          "mean_prediction": -0.06559380888938904,
+          "mean_outcome": 0.044507606376915324
+        },
+        "ridge_with_traits": {
+          "plays": 5346,
+          "rmse": 1.428042701063723,
+          "mae": 1.021386402347667,
+          "mean_prediction": 0.03668544068932533,
+          "mean_outcome": 0.044507606376915324
+        },
+        "trees_with_traits": {
+          "plays": 5346,
+          "rmse": 1.435631178117556,
+          "mae": 1.0275580467107783,
+          "mean_prediction": 0.015257379503074674,
+          "mean_outcome": 0.044507606376915324
+        },
+        "network_with_traits_seed_11": {
+          "plays": 5346,
+          "rmse": 1.4265740523997579,
+          "mae": 1.0137707383141719,
+          "mean_prediction": -0.04715661332011223,
+          "mean_outcome": 0.044507606376915324
+        },
+        "network_with_traits_seed_42": {
+          "plays": 5346,
+          "rmse": 1.4281444416120468,
+          "mae": 1.0136557095138752,
+          "mean_prediction": -0.06354697048664093,
+          "mean_outcome": 0.044507606376915324
+        },
+        "network_with_traits_seed_2027": {
+          "plays": 5346,
+          "rmse": 1.426802417999342,
+          "mae": 1.0125854152461418,
+          "mean_prediction": -0.055016059428453445,
+          "mean_outcome": 0.044507606376915324
+        }
+      }
+    },
+    "new_lineup_new_player": {
+      "plays": 24133,
+      "lineups": 8186,
+      "models": {
+        "context": {
+          "plays": 24133,
+          "rmse": 1.4605570146607731,
+          "mae": 1.0053533126460552,
+          "mean_prediction": -0.07626257836818695,
+          "mean_outcome": -0.0571732489899444
+        },
+        "ridge_no_traits": {
+          "plays": 24133,
+          "rmse": 1.4613161225040763,
+          "mae": 1.0064148705093399,
+          "mean_prediction": -0.07284195721149445,
+          "mean_outcome": -0.0571732489899444
+        },
+        "trees_no_traits": {
+          "plays": 24133,
+          "rmse": 1.4603917742321935,
+          "mae": 1.0090699606839557,
+          "mean_prediction": -0.07716642427756784,
+          "mean_outcome": -0.0571732489899444
+        },
+        "network_no_traits_seed_11": {
+          "plays": 24133,
+          "rmse": 1.460982540033321,
+          "mae": 1.0132306763065304,
+          "mean_prediction": -0.03664349019527435,
+          "mean_outcome": -0.0571732489899444
+        },
+        "network_no_traits_seed_42": {
+          "plays": 24133,
+          "rmse": 1.4621261140691404,
+          "mae": 1.0043560517059629,
+          "mean_prediction": -0.11996457725763321,
+          "mean_outcome": -0.0571732489899444
+        },
+        "network_no_traits_seed_2027": {
+          "plays": 24133,
+          "rmse": 1.4617971704058552,
+          "mae": 1.0121616720171702,
+          "mean_prediction": -0.06897188723087311,
+          "mean_outcome": -0.0571732489899444
+        },
+        "ridge_with_traits": {
+          "plays": 24133,
+          "rmse": 1.4615753080680265,
+          "mae": 1.0052275780071047,
+          "mean_prediction": -0.08507547527551651,
+          "mean_outcome": -0.0571732489899444
+        },
+        "trees_with_traits": {
+          "plays": 24133,
+          "rmse": 1.4602218576857031,
+          "mae": 1.008735513850439,
+          "mean_prediction": -0.07727932279352309,
+          "mean_outcome": -0.0571732489899444
+        },
+        "network_with_traits_seed_11": {
+          "plays": 24133,
+          "rmse": 1.4615786910533968,
+          "mae": 1.0127357143717735,
+          "mean_prediction": -0.05653828755021095,
+          "mean_outcome": -0.0571732489899444
+        },
+        "network_with_traits_seed_42": {
+          "plays": 24133,
+          "rmse": 1.461920937899696,
+          "mae": 1.0125963046080302,
+          "mean_prediction": -0.06818049401044846,
+          "mean_outcome": -0.0571732489899444
+        },
+        "network_with_traits_seed_2027": {
+          "plays": 24133,
+          "rmse": 1.461106746781879,
+          "mae": 1.0098478508571451,
+          "mean_prediction": -0.072877436876297,
+          "mean_outcome": -0.0571732489899444
+        }
+      }
+    }
+  },
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 2027,
+    "unit": "game",
+    "caveat": "Models are kept fixed. Game resampling does not capture model-selection or training uncertainty, or all player and team dependence."
+  }
+}

@@ -1,0 +1,617 @@
+{
+  "description": "Corrected design: player-specific outcomes aggregated to player-seasons, role controlled, 40-yard-dash traits validated against official times. Grouped CV keeps each player in one fold. Observational; not causal.",
+  "trait_quality": {
+    "valid_attempts": 419,
+    "skipped_attempts": 0,
+    "players": 269,
+    "players_with_dash_tracking": 222,
+    "convergent_validity": {
+      "C": {
+        "players": 16,
+        "corr_max_speed_vs_forty": -0.8820886644956902
+      },
+      "G": {
+        "players": 40,
+        "corr_max_speed_vs_forty": -0.9060293330183092
+      },
+      "T": {
+        "players": 39,
+        "corr_max_speed_vs_forty": -0.9106841225722945
+      },
+      "TE": {
+        "players": 34,
+        "corr_max_speed_vs_forty": -0.9225625741298352
+      },
+      "WR": {
+        "players": 93,
+        "corr_max_speed_vs_forty": -0.8268699151279791
+      }
+    }
+  },
+  "outcomes": {
+    "receiver_separation": {
+      "description": "Mean separation (yards) at pass release on route plays",
+      "player_seasons": 164,
+      "players": 90,
+      "by_season": {
+        "2023": 31,
+        "2024": 60,
+        "2025": 73
+      },
+      "by_position": {
+        "WR": 121,
+        "TE": 43
+      },
+      "outcome_mean": 3.209222623692707,
+      "outcome_sd": 0.4436257175927702,
+      "split_half_reliability": {
+        "player_seasons": 164,
+        "odd_even_correlation": 0.620282842187194,
+        "spearman_brown_full_season": 0.7656476092160355
+      },
+      "grouped_cv": {
+        "role_only": {
+          "rmse": 0.43208906258827434,
+          "alphas_selected": [
+            10.0,
+            100.0
+          ]
+        },
+        "role_plus_traits": {
+          "rmse": 0.42204961716497486,
+          "alphas_selected": [
+            1.0,
+            10.0,
+            100.0,
+            1000.0,
+            10000.0
+          ]
+        },
+        "rmse_improvement_from_traits": 0.010039445423299487,
+        "player_bootstrap_95_percent_interval": [
+          -0.021662494397306477,
+          0.033883387143672436
+        ],
+        "predict_mean_rmse": 0.4422711320867823
+      },
+      "within_position_spearman": {
+        "TE": {
+          "dash_max_speed": {
+            "player_seasons": 39,
+            "spearman": -0.21468777940051076,
+            "p_value": 0.18936208471936072
+          },
+          "dash_speed_1s": {
+            "player_seasons": 39,
+            "spearman": 0.2823985615721543,
+            "p_value": 0.08153466606747908
+          },
+          "forty": {
+            "player_seasons": 39,
+            "spearman": 0.13432710786363064,
+            "p_value": 0.41490974237625955
+          },
+          "ten_yd_split": {
+            "player_seasons": 39,
+            "spearman": 0.07805307194847516,
+            "p_value": 0.6367099445308956
+          },
+          "combine_height": {
+            "player_seasons": 43,
+            "spearman": -0.19994840828276533,
+            "p_value": 0.19860331946159365
+          },
+          "combine_weight": {
+            "player_seasons": 43,
+            "spearman": 0.05647684297298195,
+            "p_value": 0.7190581660695798
+          },
+          "vertical": {
+            "player_seasons": 38,
+            "spearman": -0.058988749721745816,
+            "p_value": 0.7249953681122612
+          },
+          "broad_jump": {
+            "player_seasons": 37,
+            "spearman": -0.02200383945902352,
+            "p_value": 0.8971473613675586
+          },
+          "three_cone": {
+            "player_seasons": 16,
+            "spearman": -0.24221221065479834,
+            "p_value": 0.36608990442521405
+          },
+          "short_shuttle": {
+            "player_seasons": 19,
+            "spearman": 0.32509645770372947,
+            "p_value": 0.1744340956199312
+          }
+        },
+        "WR": {
+          "dash_max_speed": {
+            "player_seasons": 108,
+            "spearman": 0.19996570057476928,
+            "p_value": 0.037993111279468125
+          },
+          "dash_speed_1s": {
+            "player_seasons": 108,
+            "spearman": 0.07652358921000671,
+            "p_value": 0.4311894451385707
+          },
+          "forty": {
+            "player_seasons": 109,
+            "spearman": -0.15597024669294132,
+            "p_value": 0.10533290821426798
+          },
+          "ten_yd_split": {
+            "player_seasons": 109,
+            "spearman": -0.08325119794094457,
+            "p_value": 0.38943478444218615
+          },
+          "combine_height": {
+            "player_seasons": 121,
+            "spearman": -0.45394701120663844,
+            "p_value": 1.7001011644792775e-07
+          },
+          "combine_weight": {
+            "player_seasons": 121,
+            "spearman": -0.46428599547791266,
+            "p_value": 8.137855515783035e-08
+          },
+          "vertical": {
+            "player_seasons": 107,
+            "spearman": 0.14182408555041642,
+            "p_value": 0.14506525153044617
+          },
+          "broad_jump": {
+            "player_seasons": 109,
+            "spearman": 0.040123812583979665,
+            "p_value": 0.6786966696888763
+          },
+          "three_cone": {
+            "player_seasons": 40,
+            "spearman": -0.25543202823683814,
+            "p_value": 0.11165839419325795
+          },
+          "short_shuttle": {
+            "player_seasons": 51,
+            "spearman": 0.269397065817259,
+            "p_value": 0.05591553589641217
+          }
+        }
+      },
+      "temporal_2025": {
+        "role_only": {
+          "selected_alpha": 10.0,
+          "train_player_seasons": 91,
+          "test_player_seasons": 73,
+          "test_players_seen_in_training": 46,
+          "rmse": 0.3285373382364378,
+          "rmse_unseen_players_only": 0.3532495644003141,
+          "validation_rmse_by_alpha": {
+            "0.01": 0.4899471146492375,
+            "0.1": 0.4899117149605276,
+            "1.0": 0.48959616979363163,
+            "10.0": 0.4886664929982807,
+            "100.0": 0.4967168388479903,
+            "1000.0": 0.5074615049382197,
+            "10000.0": 0.5096215566515531
+          }
+        },
+        "role_plus_traits": {
+          "selected_alpha": 100.0,
+          "train_player_seasons": 91,
+          "test_player_seasons": 73,
+          "test_players_seen_in_training": 46,
+          "rmse": 0.3100415298741404,
+          "rmse_unseen_players_only": 0.29528793577041507,
+          "validation_rmse_by_alpha": {
+            "0.01": 0.5299592880791018,
+            "0.1": 0.5283888704383485,
+            "1.0": 0.5206408885822248,
+            "10.0": 0.5117581637093831,
+            "100.0": 0.50923796848023,
+            "1000.0": 0.5115537774051753,
+            "10000.0": 0.5101804242745024
+          }
+        },
+        "rmse_improvement_from_traits": 0.018495808362297417,
+        "player_bootstrap_95_percent_interval": [
+          -0.009717099130555821,
+          0.045444682478413045
+        ]
+      }
+    },
+    "receiver_yac_over_expected": {
+      "description": "Mean yards after catch minus expected, on receptions",
+      "player_seasons": 108,
+      "players": 62,
+      "by_season": {
+        "2023": 21,
+        "2024": 36,
+        "2025": 51
+      },
+      "by_position": {
+        "WR": 83,
+        "TE": 25
+      },
+      "outcome_mean": 0.23952838743243246,
+      "outcome_sd": 0.9924979853611365,
+      "split_half_reliability": {
+        "player_seasons": 108,
+        "odd_even_correlation": 0.20888251914292455,
+        "spearman_brown_full_season": 0.34557951800149844
+      },
+      "grouped_cv": {
+        "role_only": {
+          "rmse": 0.9944363305967429,
+          "alphas_selected": [
+            10.0,
+            100.0,
+            1000.0,
+            10000.0
+          ]
+        },
+        "role_plus_traits": {
+          "rmse": 1.011976867985196,
+          "alphas_selected": [
+            100.0,
+            1000.0,
+            10000.0
+          ]
+        },
+        "rmse_improvement_from_traits": -0.01754053738845307,
+        "player_bootstrap_95_percent_interval": [
+          -0.038745985123621686,
+          0.006122283330846621
+        ],
+        "predict_mean_rmse": 0.9878924014134787
+      },
+      "within_position_spearman": {
+        "TE": {
+          "dash_max_speed": {
+            "player_seasons": 21,
+            "spearman": 0.15710680802010588,
+            "p_value": 0.4964338959339842
+          },
+          "dash_speed_1s": {
+            "player_seasons": 21,
+            "spearman": 0.4204725774811962,
+            "p_value": 0.05770626402958
+          },
+          "forty": {
+            "player_seasons": 21,
+            "spearman": -0.2439304769280926,
+            "p_value": 0.2866119138650036
+          },
+          "ten_yd_split": {
+            "player_seasons": 21,
+            "spearman": 0.15402320489598842,
+            "p_value": 0.5050285186975795
+          },
+          "combine_height": {
+            "player_seasons": 25,
+            "spearman": -0.12608978022859713,
+            "p_value": 0.5481216174574782
+          },
+          "combine_weight": {
+            "player_seasons": 25,
+            "spearman": 0.08455661481589383,
+            "p_value": 0.687787672056941
+          },
+          "vertical": {
+            "player_seasons": 20,
+            "spearman": -0.18936593234565857,
+            "p_value": 0.42393380370214145
+          },
+          "broad_jump": {
+            "player_seasons": 19,
+            "spearman": 0.12395801651607431,
+            "p_value": 0.6131403020244223
+          }
+        },
+        "WR": {
+          "dash_max_speed": {
+            "player_seasons": 71,
+            "spearman": -0.34441809893631925,
+            "p_value": 0.0032698210172269018
+          },
+          "dash_speed_1s": {
+            "player_seasons": 71,
+            "spearman": -0.16252581506313588,
+            "p_value": 0.17567839129519233
+          },
+          "forty": {
+            "player_seasons": 72,
+            "spearman": 0.24783803804802354,
+            "p_value": 0.03581347450766046
+          },
+          "ten_yd_split": {
+            "player_seasons": 72,
+            "spearman": -0.020737671443958362,
+            "p_value": 0.8627269730231562
+          },
+          "combine_height": {
+            "player_seasons": 83,
+            "spearman": 0.11231416894483334,
+            "p_value": 0.3120567631875155
+          },
+          "combine_weight": {
+            "player_seasons": 83,
+            "spearman": 0.07781446996425696,
+            "p_value": 0.48440608240549593
+          },
+          "vertical": {
+            "player_seasons": 73,
+            "spearman": -0.05824776735989661,
+            "p_value": 0.6244909989768299
+          },
+          "broad_jump": {
+            "player_seasons": 75,
+            "spearman": -0.05514757334822177,
+            "p_value": 0.6384062653112906
+          },
+          "three_cone": {
+            "player_seasons": 23,
+            "spearman": -0.03433779366559412,
+            "p_value": 0.8763955329707375
+          },
+          "short_shuttle": {
+            "player_seasons": 31,
+            "spearman": -0.15066661421217697,
+            "p_value": 0.41849380666812297
+          }
+        }
+      },
+      "temporal_2025": {
+        "role_only": {
+          "selected_alpha": 100.0,
+          "train_player_seasons": 57,
+          "test_player_seasons": 51,
+          "test_players_seen_in_training": 31,
+          "rmse": 1.0269531419400195,
+          "rmse_unseen_players_only": 1.1614470560872552,
+          "validation_rmse_by_alpha": {
+            "0.01": 1.0435040915199114,
+            "0.1": 1.0431793716369246,
+            "1.0": 1.0401954547643417,
+            "10.0": 1.0248034484281168,
+            "100.0": 1.017093837138036,
+            "1000.0": 1.022996284361476,
+            "10000.0": 1.0242276407958821
+          }
+        },
+        "role_plus_traits": {
+          "selected_alpha": 100.0,
+          "train_player_seasons": 57,
+          "test_player_seasons": 51,
+          "test_players_seen_in_training": 31,
+          "rmse": 1.068858098477318,
+          "rmse_unseen_players_only": 1.2770253553247137,
+          "validation_rmse_by_alpha": {
+            "0.01": 1.1598178542016848,
+            "0.1": 1.1484549684321286,
+            "1.0": 1.083252600189427,
+            "10.0": 0.9887459855667058,
+            "100.0": 0.9839040133317712,
+            "1000.0": 1.0114078024424438,
+            "10000.0": 1.0227404213304243
+          }
+        },
+        "rmse_improvement_from_traits": -0.04190495653729842,
+        "player_bootstrap_95_percent_interval": [
+          -0.16482756010469787,
+          0.07618857593988161
+        ]
+      }
+    },
+    "lineman_pressure_rate": {
+      "description": "Share of pass-block snaps facing a rusher where pressure was allowed",
+      "player_seasons": 109,
+      "players": 65,
+      "by_season": {
+        "2023": 17,
+        "2024": 36,
+        "2025": 56
+      },
+      "by_position": {
+        "G": 48,
+        "T": 46,
+        "C": 15
+      },
+      "outcome_mean": 0.09064512394728241,
+      "outcome_sd": 0.02726724195754973,
+      "split_half_reliability": {
+        "player_seasons": 109,
+        "odd_even_correlation": 0.33250294006216286,
+        "spearman_brown_full_season": 0.4990652253970279
+      },
+      "grouped_cv": {
+        "role_only": {
+          "rmse": 0.024645640860223805,
+          "alphas_selected": [
+            0.01,
+            0.1,
+            1.0,
+            10.0
+          ]
+        },
+        "role_plus_traits": {
+          "rmse": 0.027328686815636865,
+          "alphas_selected": [
+            1.0,
+            10.0,
+            100.0,
+            1000.0,
+            10000.0
+          ]
+        },
+        "rmse_improvement_from_traits": -0.0026830459554130597,
+        "player_bootstrap_95_percent_interval": [
+          -0.005636783499873199,
+          0.0002636391149868292
+        ],
+        "predict_mean_rmse": 0.027141874663799467
+      },
+      "within_position_spearman": {
+        "C": {
+          "combine_height": {
+            "player_seasons": 15,
+            "spearman": 0.11031625248589938,
+            "p_value": 0.6955125136973658
+          },
+          "combine_weight": {
+            "player_seasons": 15,
+            "spearman": -0.5491816904272474,
+            "p_value": 0.03397489372024208
+          }
+        },
+        "G": {
+          "dash_max_speed": {
+            "player_seasons": 37,
+            "spearman": 0.22096919630034834,
+            "p_value": 0.1887501726381381
+          },
+          "dash_speed_1s": {
+            "player_seasons": 37,
+            "spearman": 0.14212795699705372,
+            "p_value": 0.40139650653453046
+          },
+          "forty": {
+            "player_seasons": 37,
+            "spearman": -0.31022547023611396,
+            "p_value": 0.0616700826321166
+          },
+          "ten_yd_split": {
+            "player_seasons": 37,
+            "spearman": -0.27203257294561034,
+            "p_value": 0.10335567117130769
+          },
+          "combine_height": {
+            "player_seasons": 48,
+            "spearman": -0.1303334877384086,
+            "p_value": 0.37726369729008763
+          },
+          "combine_weight": {
+            "player_seasons": 48,
+            "spearman": -0.011975118978138044,
+            "p_value": 0.9356153763619302
+          },
+          "vertical": {
+            "player_seasons": 46,
+            "spearman": 0.057573818425944105,
+            "p_value": 0.7039054760875957
+          },
+          "broad_jump": {
+            "player_seasons": 47,
+            "spearman": 0.1323672876453296,
+            "p_value": 0.37511110111904494
+          },
+          "three_cone": {
+            "player_seasons": 24,
+            "spearman": 0.08251544450499973,
+            "p_value": 0.7014852152787482
+          },
+          "short_shuttle": {
+            "player_seasons": 28,
+            "spearman": -0.23521437044771515,
+            "p_value": 0.22824727352042107
+          }
+        },
+        "T": {
+          "dash_max_speed": {
+            "player_seasons": 38,
+            "spearman": -0.23606104643650072,
+            "p_value": 0.15363078102843655
+          },
+          "dash_speed_1s": {
+            "player_seasons": 38,
+            "spearman": -0.2390139799393065,
+            "p_value": 0.14840030591965628
+          },
+          "forty": {
+            "player_seasons": 38,
+            "spearman": 0.19133532943877835,
+            "p_value": 0.24983926405316156
+          },
+          "ten_yd_split": {
+            "player_seasons": 38,
+            "spearman": 0.15253607345704948,
+            "p_value": 0.36058511729804915
+          },
+          "combine_height": {
+            "player_seasons": 46,
+            "spearman": -0.2654221355235912,
+            "p_value": 0.07462416745601604
+          },
+          "combine_weight": {
+            "player_seasons": 46,
+            "spearman": -0.24855598177990715,
+            "p_value": 0.09578334481156739
+          },
+          "vertical": {
+            "player_seasons": 36,
+            "spearman": -0.11433143767779835,
+            "p_value": 0.5067150247904109
+          },
+          "broad_jump": {
+            "player_seasons": 38,
+            "spearman": -0.06343518551744196,
+            "p_value": 0.7051635891918658
+          },
+          "three_cone": {
+            "player_seasons": 15,
+            "spearman": 0.2852046613253346,
+            "p_value": 0.30283748079505335
+          },
+          "short_shuttle": {
+            "player_seasons": 15,
+            "spearman": 0.235404476110315,
+            "p_value": 0.39834165565281027
+          }
+        }
+      },
+      "temporal_2025": {
+        "role_only": {
+          "selected_alpha": 1.0,
+          "train_player_seasons": 53,
+          "test_player_seasons": 56,
+          "test_players_seen_in_training": 29,
+          "rmse": 0.02599028392171424,
+          "rmse_unseen_players_only": 0.029749658259822426,
+          "validation_rmse_by_alpha": {
+            "0.01": 0.023998515179250703,
+            "0.1": 0.023994081782572868,
+            "1.0": 0.023976410910922234,
+            "10.0": 0.024413438473038486,
+            "100.0": 0.02568190918716773,
+            "1000.0": 0.026074983524343922,
+            "10000.0": 0.026122444581191027
+          }
+        },
+        "role_plus_traits": {
+          "selected_alpha": 100.0,
+          "train_player_seasons": 53,
+          "test_player_seasons": 56,
+          "test_players_seen_in_training": 29,
+          "rmse": 0.029239890195786118,
+          "rmse_unseen_players_only": 0.03239631101827819,
+          "validation_rmse_by_alpha": {
+            "0.01": 0.04409790235386219,
+            "0.1": 0.04256384665007744,
+            "1.0": 0.035911789940881275,
+            "10.0": 0.02840278632336046,
+            "100.0": 0.02575609836695343,
+            "1000.0": 0.02594464109577114,
+            "10000.0": 0.02610513257873489
+          }
+        },
+        "rmse_improvement_from_traits": -0.0032496062740718784,
+        "player_bootstrap_95_percent_interval": [
+          -0.005676718727292322,
+          -0.0007200797385187453
+        ]
+      }
+    }
+  }
+}

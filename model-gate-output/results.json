@@ -1,0 +1,264 @@
+{
+  "description": "Fair comparison of card baselines against gate candidates; same folds, features and controls.",
+  "layer1_separation": {
+    "receiver_seasons": 164,
+    "players": 90,
+    "grouped_cv_by_player": {
+      "ridge": {
+        "rmse": 0.39519282108285764,
+        "coverage_95": 0.9695121951219512,
+        "coverage_80": 0.8841463414634146
+      },
+      "ridge_identity": {
+        "rmse": 0.39511147912035377,
+        "coverage_95": 0.975609756097561,
+        "coverage_80": 0.8841463414634146
+      },
+      "mixed": {
+        "rmse": 0.3954368214360227,
+        "coverage_95": 0.9573170731707317,
+        "coverage_80": 0.8902439024390244
+      },
+      "mixed_minus_ridge_rmse_ci": {
+        "difference": -0.00024400035316507473,
+        "ci_95": [
+          -0.006805357459669405,
+          0.007342618919176275
+        ]
+      }
+    },
+    "temporal_2023_24_to_2025": {
+      "ridge": {
+        "rmse_all": 0.2890600070710617,
+        "rmse_seen": 0.27579629357512186,
+        "rmse_unseen": 0.31035462428031174,
+        "coverage_95_all": 1.0,
+        "coverage_95_seen": 1.0,
+        "coverage_95_unseen": 1.0,
+        "mean_interval_halfwidth": 0.958550829899587
+      },
+      "ridge_identity": {
+        "rmse_all": 0.272434718701597,
+        "rmse_seen": 0.23916115502151045,
+        "rmse_unseen": 0.32128207713420553,
+        "coverage_95_all": 1.0,
+        "coverage_95_seen": 1.0,
+        "coverage_95_unseen": 1.0,
+        "mean_interval_halfwidth": 0.9474074961813695
+      },
+      "mixed": {
+        "rmse_all": 0.27036030530314786,
+        "rmse_seen": 0.23158818797707925,
+        "rmse_unseen": 0.3259624283405082,
+        "coverage_95_all": 0.9863013698630136,
+        "coverage_95_seen": 1.0,
+        "coverage_95_unseen": 0.9629629629629629,
+        "mean_interval_halfwidth": 0.7057033435828609
+      },
+      "n_test": 73,
+      "n_seen": 46,
+      "n_unseen": 27,
+      "mixed_variance_components": {
+        "var_player": 0.12793103219456878,
+        "var_resid": 0.06403480061993566
+      },
+      "mixed_minus_ridge_rmse_ci_all": {
+        "difference": 0.018699701767913857,
+        "ci_95": [
+          -0.013231500363059878,
+          0.0566149052716347
+        ]
+      },
+      "mixed_minus_ridge_rmse_ci_seen": {
+        "difference": 0.04420810559804261,
+        "ci_95": [
+          -0.003251585932095058,
+          0.09738395986093698
+        ]
+      }
+    }
+  },
+  "layer2_shrinkage_validation": {
+    "cells": 73,
+    "odd_predicts_even": {
+      "mse_raw": 0.08447546857582289,
+      "mse_shrunk": 0.07256158593282731,
+      "mse_predict_zero": 0.08324930548336262,
+      "improvement_over_raw": 0.14103363785785925,
+      "mean_shrink_factor": 0.7027449341885783
+    },
+    "even_predicts_odd": {
+      "mse_raw": 0.08447546857582289,
+      "mse_shrunk": 0.061815538242398396,
+      "mse_predict_zero": 0.06397625870104552,
+      "improvement_over_raw": 0.2682427302914047,
+      "mean_shrink_factor": 0.7691427586743296
+    }
+  },
+  "stage2_completion": {
+    "targets": 7838,
+    "gbdt": "HistGradientBoosting, max_depth 3, 300 iters, lr 0.05, l2 1.0, monotonic +1 on separation; sigmoid calibration fitted in-fold (cv=3)",
+    "grouped_cv_by_game": {
+      "logit_no_sep": {
+        "auc": 0.7232631685116004,
+        "log_loss": 0.5798320102677246,
+        "brier": 0.19789161920244663,
+        "ece": 0.01821268230670934,
+        "ece_by_depth": {
+          "behind": 0.02439118298040705,
+          "short": 0.03903046084678215,
+          "intermediate": 0.03454824556557713,
+          "deep": 0.044082424165954606
+        }
+      },
+      "logit_sep": {
+        "auc": 0.7603314905614199,
+        "log_loss": 0.5522517686748546,
+        "brier": 0.18596552466771418,
+        "ece": 0.017446536967971576,
+        "ece_by_depth": {
+          "behind": 0.030487333928636184,
+          "short": 0.03274637450101239,
+          "intermediate": 0.01956148801932863,
+          "deep": 0.043532703139922524
+        }
+      },
+      "gbdt_no_sep": {
+        "auc": 0.7306457739326627,
+        "log_loss": 0.5761453784520765,
+        "brier": 0.19634332146087666,
+        "ece": 0.02068397078698332,
+        "ece_by_depth": {
+          "behind": 0.022574185503723847,
+          "short": 0.022722252254051126,
+          "intermediate": 0.03892762107825303,
+          "deep": 0.04771321301431089
+        }
+      },
+      "gbdt_sep": {
+        "auc": 0.7657184744351988,
+        "log_loss": 0.5498327510144956,
+        "brier": 0.18467709666547819,
+        "ece": 0.023694501333351107,
+        "ece_by_depth": {
+          "behind": 0.03420609875453351,
+          "short": 0.026016120016393623,
+          "intermediate": 0.03614957172517772,
+          "deep": 0.0440250918101765
+        }
+      },
+      "gbdt_sep_calibrated": {
+        "auc": 0.7677973428616811,
+        "log_loss": 0.5457445555504838,
+        "brier": 0.18347418685069145,
+        "ece": 0.018937545865349015,
+        "ece_by_depth": {
+          "behind": 0.047811402666138834,
+          "short": 0.02450105132225387,
+          "intermediate": 0.02237633131566129,
+          "deep": 0.03545844123739491
+        }
+      },
+      "gbdt_sep_calibrated_vs_logit_sep": {
+        "auc_gain": [
+          0.003028536694935513,
+          0.011935728554389301
+        ],
+        "log_loss_reduction": [
+          0.0028365250638291736,
+          0.01051051190211216
+        ]
+      },
+      "gbdt_sep_vs_logit_sep": {
+        "auc_gain": [
+          0.0006450162840525521,
+          0.010280367798572313
+        ],
+        "log_loss_reduction": [
+          -0.002326063494361554,
+          0.007095847966368374
+        ]
+      }
+    },
+    "placebo_separation_permuted_within_depth": {
+      "logit_sep_auc": 0.7235584840690139,
+      "logit_no_sep_auc": 0.7232631685116004,
+      "gbdt_sep_auc": 0.7294499461570952,
+      "gbdt_no_sep_auc": 0.7306457739326627
+    },
+    "temporal_2023_24_to_2025": {
+      "n_train": 4204,
+      "n_test": 3634,
+      "logit_no_sep": {
+        "auc": 0.70035033946345,
+        "log_loss": 0.5969092302251736,
+        "brier": 0.20508838871452165,
+        "ece": 0.02621780458057277,
+        "ece_by_depth": {
+          "behind": 0.04180091366471793,
+          "short": 0.06181011586405387,
+          "intermediate": 0.0405984648213653,
+          "deep": 0.06906453843652231
+        }
+      },
+      "logit_sep": {
+        "auc": 0.7441744117065454,
+        "log_loss": 0.5682366739068966,
+        "brier": 0.19290705344133494,
+        "ece": 0.030552145475068085,
+        "ece_by_depth": {
+          "behind": 0.05184351527138903,
+          "short": 0.036286990121162765,
+          "intermediate": 0.04377373985858341,
+          "deep": 0.06326516175811736
+        }
+      },
+      "gbdt_no_sep": {
+        "auc": 0.7103984575835476,
+        "log_loss": 0.5951614674886001,
+        "brier": 0.20366625414133627,
+        "ece": 0.039854769759790555,
+        "ece_by_depth": {
+          "behind": 0.035627094883706314,
+          "short": 0.047042199689123466,
+          "intermediate": 0.045869640899316,
+          "deep": 0.07068179715356158
+        }
+      },
+      "gbdt_sep": {
+        "auc": 0.7481930986751039,
+        "log_loss": 0.5681729752642432,
+        "brier": 0.19225724038493433,
+        "ece": 0.03873968991413378,
+        "ece_by_depth": {
+          "behind": 0.03650151091868876,
+          "short": 0.03754412592873856,
+          "intermediate": 0.045994452283445494,
+          "deep": 0.07060299251407806
+        }
+      },
+      "gbdt_sep_calibrated": {
+        "auc": 0.7522043701799486,
+        "log_loss": 0.5579864126120081,
+        "brier": 0.18866050149947614,
+        "ece": 0.023658194610902746,
+        "ece_by_depth": {
+          "behind": 0.04920060912569869,
+          "short": 0.027735948853205107,
+          "intermediate": 0.02238524027429825,
+          "deep": 0.03041018621539967
+        }
+      },
+      "gbdt_sep_calibrated_vs_logit_sep": {
+        "auc_gain": [
+          0.0012927942199017967,
+          0.015049985617103934
+        ],
+        "log_loss_reduction": [
+          0.004264907440841045,
+          0.01675239209905026
+        ]
+      }
+    }
+  }
+}

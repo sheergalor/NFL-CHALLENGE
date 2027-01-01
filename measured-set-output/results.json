@@ -1,0 +1,552 @@
+{
+  "description": "Exploratory set model of measured players only; the outcome reflects all 11. 2025 was previously inspected and is not an untouched holdout.",
+  "selection": "Prior full-lineup sample restricted to plays with at least two players with valid selected WR, TE, G, T or C Combine tracking.",
+  "join_counts": {
+    "candidate_plays": 72822,
+    "unmatched_play": 0,
+    "possession_mismatch": 0,
+    "invalid_lineup": 12,
+    "cohort_players_missing_from_lineup": 51,
+    "incomplete_player_tracking": 538,
+    "valid_plays": 72221,
+    "plays_with_at_least_two_measured_players": 33735
+  },
+  "tracking_quality": {
+    "coverage": {
+      "WR": {
+        "cohort_players": 106,
+        "players_with_valid_attempt": 106,
+        "drill_type": "SKILL_DRILLS_WR",
+        "drill_name": "SLANT_ROUTE_LEFT"
+      },
+      "TE": {
+        "cohort_players": 42,
+        "players_with_valid_attempt": 41,
+        "drill_type": "SKILL_DRILLS_TE",
+        "drill_name": "FLAT_ROUTE_LEFT"
+      },
+      "G": {
+        "cohort_players": 51,
+        "players_with_valid_attempt": 50,
+        "drill_type": "SKILL_DRILLS_OL",
+        "drill_name": "FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE"
+      },
+      "T": {
+        "cohort_players": 50,
+        "players_with_valid_attempt": 50,
+        "drill_type": "SKILL_DRILLS_OL",
+        "drill_name": "FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE"
+      },
+      "C": {
+        "cohort_players": 20,
+        "players_with_valid_attempt": 20,
+        "drill_type": "SKILL_DRILLS_OL",
+        "drill_name": "FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE"
+      }
+    },
+    "valid_attempts": 270,
+    "skipped_attempts": 0
+  },
+  "sample": {
+    "2023": {
+      "plays": 3720,
+      "games": 171,
+      "measured_players_per_play": {
+        "2": 3452,
+        "3": 266,
+        "4": 2
+      }
+    },
+    "2024": {
+      "plays": 12053,
+      "games": 258,
+      "measured_players_per_play": {
+        "2": 7549,
+        "3": 3695,
+        "4": 736,
+        "5": 67,
+        "6": 6
+      }
+    },
+    "2025": {
+      "plays": 17962,
+      "games": 269,
+      "measured_players_per_play": {
+        "2": 9996,
+        "3": 5177,
+        "4": 2242,
+        "5": 504,
+        "6": 40,
+        "7": 2,
+        "8": 1
+      }
+    }
+  },
+  "split": {
+    "train_for_tuning": 2023,
+    "tune": 2024,
+    "refit": [
+      2023,
+      2024
+    ],
+    "test": 2025
+  },
+  "network": {
+    "architecture": "shared player encoder, masked mean pooling, context head",
+    "seeds": [
+      11,
+      42,
+      2027
+    ],
+    "max_epochs": 30,
+    "patience": 5,
+    "id_dropout": 0.2
+  },
+  "models": {
+    "context": {
+      "selected": {
+        "selected_alpha": 1000.0,
+        "validation_rmse_by_alpha": {
+          "1.0": 1.5979228724739463,
+          "10.0": 1.5767462986319196,
+          "100.0": 1.5533703598006643,
+          "1000.0": 1.547758137929732
+        }
+      },
+      "test": {
+        "plays": 17962,
+        "rmse": 1.5259229932622551,
+        "mae": 1.0744139381467592,
+        "mean_prediction": -0.07161869697205825,
+        "mean_outcome": -0.04588806360972366
+      }
+    },
+    "tracked_identity": {
+      "selected": {
+        "selected_alpha": 1000.0,
+        "validation_rmse_by_alpha": {
+          "1.0": 1.5860876071671748,
+          "10.0": 1.5688890670092028,
+          "100.0": 1.5534892533921076,
+          "1000.0": 1.5476594541946391
+        }
+      },
+      "test": {
+        "plays": 17962,
+        "rmse": 1.525353151379223,
+        "mae": 1.073644983738909,
+        "mean_prediction": -0.07148086917634625,
+        "mean_outcome": -0.04588806360972366
+      }
+    },
+    "tracked_identity_traits": {
+      "selected": {
+        "selected_alpha": 1000.0,
+        "validation_rmse_by_alpha": {
+          "1.0": 1.614267659080426,
+          "10.0": 1.6092740279088298,
+          "100.0": 1.5778205123286857,
+          "1000.0": 1.5546810095337693
+        }
+      },
+      "test": {
+        "plays": 17962,
+        "rmse": 1.5250789092141237,
+        "mae": 1.0706926552350033,
+        "mean_prediction": -0.09419331093050302,
+        "mean_outcome": -0.04588806360972366
+      }
+    },
+    "set_no_traits_seed_11": {
+      "selected": {
+        "best_epoch": 2,
+        "validation_rmse": 1.5479030679840584,
+        "epochs_evaluated": 7
+      },
+      "test": {
+        "plays": 17962,
+        "rmse": 1.5260262266831368,
+        "mae": 1.075771613948126,
+        "mean_prediction": -0.06937037408351898,
+        "mean_outcome": -0.04588806360972366
+      }
+    },
+    "set_no_traits_seed_42": {
+      "selected": {
+        "best_epoch": 1,
+        "validation_rmse": 1.551311211130566,
+        "epochs_evaluated": 6
+      },
+      "test": {
+        "plays": 17962,
+        "rmse": 1.5271485475192061,
+        "mae": 1.075002419246772,
+        "mean_prediction": -0.09601175040006638,
+        "mean_outcome": -0.04588806360972366
+      }
+    },
+    "set_no_traits_seed_2027": {
+      "selected": {
+        "best_epoch": 5,
+        "validation_rmse": 1.5491466376553702,
+        "epochs_evaluated": 10
+      },
+      "test": {
+        "plays": 17962,
+        "rmse": 1.527352268823184,
+        "mae": 1.0731410529474028,
+        "mean_prediction": -0.08302565664052963,
+        "mean_outcome": -0.04588806360972366
+      }
+    },
+    "set_with_traits_seed_11": {
+      "selected": {
+        "best_epoch": 2,
+        "validation_rmse": 1.5488557523608009,
+        "epochs_evaluated": 7
+      },
+      "test": {
+        "plays": 17962,
+        "rmse": 1.526231786718922,
+        "mae": 1.0767955201462702,
+        "mean_prediction": -0.07296806573867798,
+        "mean_outcome": -0.04588806360972366
+      }
+    },
+    "set_with_traits_seed_42": {
+      "selected": {
+        "best_epoch": 2,
+        "validation_rmse": 1.549932609974401,
+        "epochs_evaluated": 7
+      },
+      "test": {
+        "plays": 17962,
+        "rmse": 1.5268526636989237,
+        "mae": 1.0734400423938484,
+        "mean_prediction": -0.09769527614116669,
+        "mean_outcome": -0.04588806360972366
+      }
+    },
+    "set_with_traits_seed_2027": {
+      "selected": {
+        "best_epoch": 3,
+        "validation_rmse": 1.5540454816173657,
+        "epochs_evaluated": 8
+      },
+      "test": {
+        "plays": 17962,
+        "rmse": 1.526723323351902,
+        "mae": 1.0761128552421204,
+        "mean_prediction": -0.06173690780997276,
+        "mean_outcome": -0.04588806360972366
+      }
+    }
+  },
+  "comparisons": {
+    "ridge_traits_vs_no_traits": {
+      "baseline": "tracked_identity",
+      "candidate": "tracked_identity_traits",
+      "rmse_improvement": 0.0002742421650991922,
+      "game_bootstrap_95_percent_interval": [
+        -0.0009636374534991943,
+        0.0015658871317676892
+      ]
+    },
+    "traits_vs_no_traits_seed_11": {
+      "baseline": "set_no_traits_seed_11",
+      "candidate": "set_with_traits_seed_11",
+      "rmse_improvement": -0.00020556003578509063,
+      "game_bootstrap_95_percent_interval": [
+        -0.0012022796070242925,
+        0.0008192494104117985
+      ]
+    },
+    "set_vs_context_seed_11": {
+      "baseline": "context",
+      "candidate": "set_with_traits_seed_11",
+      "rmse_improvement": -0.00030879345666678937,
+      "game_bootstrap_95_percent_interval": [
+        -0.001054914284165942,
+        0.0004259224953866764
+      ]
+    },
+    "set_vs_tracked_identity_seed_11": {
+      "baseline": "tracked_identity",
+      "candidate": "set_with_traits_seed_11",
+      "rmse_improvement": -0.0008786353396990076,
+      "game_bootstrap_95_percent_interval": [
+        -0.0016783062466782406,
+        -2.6893355333557207e-05
+      ]
+    },
+    "traits_vs_no_traits_seed_42": {
+      "baseline": "set_no_traits_seed_42",
+      "candidate": "set_with_traits_seed_42",
+      "rmse_improvement": 0.00029588382028244986,
+      "game_bootstrap_95_percent_interval": [
+        -0.0007892613953371985,
+        0.001387676092250578
+      ]
+    },
+    "set_vs_context_seed_42": {
+      "baseline": "context",
+      "candidate": "set_with_traits_seed_42",
+      "rmse_improvement": -0.0009296704366685837,
+      "game_bootstrap_95_percent_interval": [
+        -0.001809419537501905,
+        -9.019448108111293e-05
+      ]
+    },
+    "set_vs_tracked_identity_seed_42": {
+      "baseline": "tracked_identity",
+      "candidate": "set_with_traits_seed_42",
+      "rmse_improvement": -0.001499512319700802,
+      "game_bootstrap_95_percent_interval": [
+        -0.00245701875264791,
+        -0.0006006766165734206
+      ]
+    },
+    "traits_vs_no_traits_seed_2027": {
+      "baseline": "set_no_traits_seed_2027",
+      "candidate": "set_with_traits_seed_2027",
+      "rmse_improvement": 0.0006289454712820053,
+      "game_bootstrap_95_percent_interval": [
+        -0.0005894388594505084,
+        0.001782185654080725
+      ]
+    },
+    "set_vs_context_seed_2027": {
+      "baseline": "context",
+      "candidate": "set_with_traits_seed_2027",
+      "rmse_improvement": -0.0008003300896468613,
+      "game_bootstrap_95_percent_interval": [
+        -0.0016871090503905394,
+        4.4623638421192874e-05
+      ]
+    },
+    "set_vs_tracked_identity_seed_2027": {
+      "baseline": "tracked_identity",
+      "candidate": "set_with_traits_seed_2027",
+      "rmse_improvement": -0.0013701719726790795,
+      "game_bootstrap_95_percent_interval": [
+        -0.002302570337975257,
+        -0.00047815805747640814
+      ]
+    }
+  },
+  "test_by_measured_group": {
+    "known_measured_set": {
+      "plays": 3618,
+      "measured_sets": 65,
+      "models": {
+        "context": {
+          "plays": 3618,
+          "rmse": 1.5340952243957773,
+          "mae": 1.1133798681360287,
+          "mean_prediction": -0.04336302411717544,
+          "mean_outcome": 0.0349356553072296
+        },
+        "tracked_identity": {
+          "plays": 3618,
+          "rmse": 1.532640021890606,
+          "mae": 1.1120124077492954,
+          "mean_prediction": -0.04062571070163333,
+          "mean_outcome": 0.0349356553072296
+        },
+        "tracked_identity_traits": {
+          "plays": 3618,
+          "rmse": 1.5310542806625742,
+          "mae": 1.111622665236515,
+          "mean_prediction": -0.03138632923441879,
+          "mean_outcome": 0.0349356553072296
+        },
+        "set_no_traits_seed_11": {
+          "plays": 3618,
+          "rmse": 1.5330339833456963,
+          "mae": 1.1141511678108358,
+          "mean_prediction": -0.030904719606041908,
+          "mean_outcome": 0.0349356553072296
+        },
+        "set_no_traits_seed_42": {
+          "plays": 3618,
+          "rmse": 1.5338693970876678,
+          "mae": 1.1156818417688843,
+          "mean_prediction": -0.043503254652023315,
+          "mean_outcome": 0.0349356553072296
+        },
+        "set_no_traits_seed_2027": {
+          "plays": 3618,
+          "rmse": 1.5361137710579233,
+          "mae": 1.1107722118951326,
+          "mean_prediction": -0.056393448263406754,
+          "mean_outcome": 0.0349356553072296
+        },
+        "set_with_traits_seed_11": {
+          "plays": 3618,
+          "rmse": 1.5332702419091282,
+          "mae": 1.1147115393021294,
+          "mean_prediction": -0.03661327809095383,
+          "mean_outcome": 0.0349356553072296
+        },
+        "set_with_traits_seed_42": {
+          "plays": 3618,
+          "rmse": 1.5347130275214695,
+          "mae": 1.1128352619425557,
+          "mean_prediction": -0.05908922478556633,
+          "mean_outcome": 0.0349356553072296
+        },
+        "set_with_traits_seed_2027": {
+          "plays": 3618,
+          "rmse": 1.5339204757330882,
+          "mae": 1.1148705213887697,
+          "mean_prediction": -0.028529208153486252,
+          "mean_outcome": 0.0349356553072296
+        }
+      }
+    },
+    "new_measured_player": {
+      "plays": 13139,
+      "measured_sets": 494,
+      "models": {
+        "context": {
+          "plays": 13139,
+          "rmse": 1.5328251841734046,
+          "mae": 1.0720885749830977,
+          "mean_prediction": -0.07656063340371409,
+          "mean_outcome": -0.07201005148512415
+        },
+        "tracked_identity": {
+          "plays": 13139,
+          "rmse": 1.5324318953785507,
+          "mae": 1.0714466745348619,
+          "mean_prediction": -0.07699070126677506,
+          "mean_outcome": -0.07201005148512415
+        },
+        "tracked_identity_traits": {
+          "plays": 13139,
+          "rmse": 1.532535723499581,
+          "mae": 1.067578588774518,
+          "mean_prediction": -0.10932363023496877,
+          "mean_outcome": -0.07201005148512415
+        },
+        "set_no_traits_seed_11": {
+          "plays": 13139,
+          "rmse": 1.5329381235479271,
+          "mae": 1.0737530319645678,
+          "mean_prediction": -0.07288745045661926,
+          "mean_outcome": -0.07201005148512415
+        },
+        "set_no_traits_seed_42": {
+          "plays": 13139,
+          "rmse": 1.53325662553365,
+          "mae": 1.0722119143399602,
+          "mean_prediction": -0.09812027961015701,
+          "mean_outcome": -0.07201005148512415
+        },
+        "set_no_traits_seed_2027": {
+          "plays": 13139,
+          "rmse": 1.5340340835003543,
+          "mae": 1.0706223422378751,
+          "mean_prediction": -0.08852647244930267,
+          "mean_outcome": -0.07201005148512415
+        },
+        "set_with_traits_seed_11": {
+          "plays": 13139,
+          "rmse": 1.5334567589419945,
+          "mae": 1.0750223562418448,
+          "mean_prediction": -0.07836581766605377,
+          "mean_outcome": -0.07201005148512415
+        },
+        "set_with_traits_seed_42": {
+          "plays": 13139,
+          "rmse": 1.5335318244284375,
+          "mae": 1.070911038768519,
+          "mean_prediction": -0.1038646399974823,
+          "mean_outcome": -0.07201005148512415
+        },
+        "set_with_traits_seed_2027": {
+          "plays": 13139,
+          "rmse": 1.5338940916637107,
+          "mae": 1.0738079212027276,
+          "mean_prediction": -0.06705628335475922,
+          "mean_outcome": -0.07201005148512415
+        }
+      }
+    },
+    "new_set_known_players": {
+      "plays": 1205,
+      "measured_sets": 34,
+      "models": {
+        "context": {
+          "plays": 1205,
+          "rmse": 1.4223771850255185,
+          "mae": 0.9827742799776064,
+          "mean_prediction": -0.1025704991408882,
+          "mean_outcome": -0.0037332224036241315
+        },
+        "tracked_identity": {
+          "plays": 1205,
+          "rmse": 1.422597202460394,
+          "mae": 0.9824169709276199,
+          "mean_prediction": -0.10404541650030256,
+          "mean_outcome": -0.0037332224036241315
+        },
+        "tracked_identity_traits": {
+          "plays": 1205,
+          "rmse": 1.4221215748662486,
+          "mae": 0.9817556785037596,
+          "mean_prediction": -0.11779363826250096,
+          "mean_outcome": -0.0037332224036241315
+        },
+        "set_no_traits_seed_11": {
+          "plays": 1205,
+          "rmse": 1.4261314401671048,
+          "mae": 0.9825474834972432,
+          "mean_prediction": -0.14651377499103546,
+          "mean_outcome": -0.0037332224036241315
+        },
+        "set_no_traits_seed_42": {
+          "plays": 1205,
+          "rmse": 1.4375631903564559,
+          "mae": 0.9832897995667691,
+          "mean_prediction": -0.23067709803581238,
+          "mean_outcome": -0.0037332224036241315
+        },
+        "set_no_traits_seed_2027": {
+          "plays": 1205,
+          "rmse": 1.4244907261599467,
+          "mae": 0.9876172412790192,
+          "mean_prediction": -0.10300923138856888,
+          "mean_outcome": -0.0037332224036241315
+        },
+        "set_with_traits_seed_11": {
+          "plays": 1205,
+          "rmse": 1.4225637423325868,
+          "mae": 0.9822871742826593,
+          "mean_prediction": -0.12326721101999283,
+          "mean_outcome": -0.0037332224036241315
+        },
+        "set_with_traits_seed_42": {
+          "plays": 1205,
+          "rmse": 1.4269348371213477,
+          "mae": 0.9827318882909256,
+          "mean_prediction": -0.14634059369564056,
+          "mean_outcome": -0.0037332224036241315
+        },
+        "set_with_traits_seed_2027": {
+          "plays": 1205,
+          "rmse": 1.4231800593755686,
+          "mae": 0.9848757533541556,
+          "mean_prediction": -0.10344161093235016,
+          "mean_outcome": -0.0037332224036241315
+        }
+      }
+    }
+  },
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 2027,
+    "unit": "game",
+    "caveat": "Models are kept fixed. Game resampling does not capture model-selection or training uncertainty, or all player and team dependence."
+  }
+}

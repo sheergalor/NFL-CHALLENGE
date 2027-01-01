@@ -1,0 +1,361 @@
+{
+  "description": "Route-combination synergy on cohort receiver pairs. Outcome is the focal receiver's separation at pass release; grouped 5-fold CV by game. Observational: routes are chosen by the play call.",
+  "sample": {
+    "focal_rows": 13236,
+    "plays": 6618,
+    "receivers": 105,
+    "route_pairs_observed": 126,
+    "by_season": {
+      "2023": 1076,
+      "2024": 5020,
+      "2025": 7140
+    }
+  },
+  "mean_separation_by_partner_vertical": {
+    "0": {
+      "mean": 3.095917895731325,
+      "plays": 8586
+    },
+    "1": {
+      "mean": 3.38213616169909,
+      "plays": 4650
+    }
+  },
+  "real": {
+    "predict_mean_rmse": 2.189158577322122,
+    "models": {
+      "own_only": {
+        "rmse": 1.952317439049213
+      },
+      "plus_partner_route": {
+        "rmse": 1.9505870849688873
+      },
+      "plus_route_combination": {
+        "rmse": 1.9498325726556436
+      },
+      "plus_partner_traits": {
+        "rmse": 1.9501930610243712
+      },
+      "trees_plus_partner_traits": {
+        "rmse": 1.9471006056738813
+      }
+    },
+    "comparisons": {
+      "own_only_to_plus_partner_route": {
+        "rmse_improvement": 0.0017303540803257356,
+        "game_bootstrap_95_percent_interval": [
+          -0.0001958429450959753,
+          0.0037088967103559353
+        ]
+      },
+      "plus_partner_route_to_plus_route_combination": {
+        "rmse_improvement": 0.0007545123132437492,
+        "game_bootstrap_95_percent_interval": [
+          -0.0038252895109728677,
+          0.005387081865205779
+        ]
+      },
+      "plus_route_combination_to_plus_partner_traits": {
+        "rmse_improvement": -0.00036048836872759615,
+        "game_bootstrap_95_percent_interval": [
+          -0.0014635309394097184,
+          0.0006299586313132822
+        ]
+      },
+      "plus_partner_traits_to_trees_plus_partner_traits": {
+        "rmse_improvement": 0.0030924553504898533,
+        "game_bootstrap_95_percent_interval": [
+          -0.0073389415273638955,
+          0.013341677885042858
+        ]
+      },
+      "own_only_to_plus_partner_traits": {
+        "rmse_improvement": 0.0021243780248418886,
+        "game_bootstrap_95_percent_interval": [
+          -0.0032392666120286294,
+          0.007349347603695389
+        ]
+      }
+    }
+  },
+  "shuffle_control": {
+    "predict_mean_rmse": 2.189158577322122,
+    "models": {
+      "own_only": {
+        "rmse": 1.952317439049213
+      },
+      "plus_partner_route": {
+        "rmse": 1.9540661395926804
+      },
+      "plus_route_combination": {
+        "rmse": 1.9593272474657637
+      },
+      "plus_partner_traits": {
+        "rmse": 1.9598570779270148
+      },
+      "trees_plus_partner_traits": {
+        "rmse": 1.95558301422604
+      }
+    },
+    "comparisons": {
+      "own_only_to_plus_partner_route": {
+        "rmse_improvement": -0.0017487005434673186,
+        "game_bootstrap_95_percent_interval": [
+          -0.0026409379131103693,
+          -0.0008474090460281584
+        ]
+      },
+      "plus_partner_route_to_plus_route_combination": {
+        "rmse_improvement": -0.005261107873083315,
+        "game_bootstrap_95_percent_interval": [
+          -0.007809304463142408,
+          -0.0025414872223136547
+        ]
+      },
+      "plus_route_combination_to_plus_partner_traits": {
+        "rmse_improvement": -0.0005298304612511018,
+        "game_bootstrap_95_percent_interval": [
+          -0.001197725515256104,
+          0.00011343906787061279
+        ]
+      },
+      "plus_partner_traits_to_trees_plus_partner_traits": {
+        "rmse_improvement": 0.004274063700974828,
+        "game_bootstrap_95_percent_interval": [
+          -0.005803147618284427,
+          0.014116677001538827
+        ]
+      },
+      "own_only_to_plus_partner_traits": {
+        "rmse_improvement": -0.007539638877801735,
+        "game_bootstrap_95_percent_interval": [
+          -0.010321684243834306,
+          -0.004463233127130463
+        ]
+      }
+    }
+  },
+  "route_pair_matrix_reliability": {
+    "cells": 73,
+    "odd_even_correlation": 0.44840988863967735,
+    "p_value": 6.934638150734187e-05
+  },
+  "route_interaction_reliability": {
+    "cells": 73,
+    "odd_even_correlation": 0.42989928099963237,
+    "p_value": 0.00014717997461580288,
+    "spearman": 0.2804208317906948,
+    "spearman_p_value": 0.016261552683496973,
+    "sign_agreement": 0.5753424657534246,
+    "interaction_sd_yards": 0.23190754774988034,
+    "estimated_true_interaction_sd_yards": 0.1520541378020914
+  },
+  "shuffle_control_interaction_reliability": {
+    "permutations": 200,
+    "null_mean_r": -0.002377323062065326,
+    "null_sd_r": 0.17503517438720118,
+    "null_95th_percentile_r": 0.27019103958513646,
+    "permutation_p_value": 0.009950248756218905
+  },
+  "shuffle_control_matrix_reliability": null,
+  "partner_route_marginal_yards": {
+    "CORNER": {
+      "odd": -0.0442,
+      "even": -0.0566,
+      "all": -0.0567
+    },
+    "CROSS": {
+      "odd": -0.1035,
+      "even": -0.0733,
+      "all": -0.085
+    },
+    "FLAT": {
+      "odd": -0.2298,
+      "even": -0.133,
+      "all": -0.1803
+    },
+    "GO": {
+      "odd": 0.0136,
+      "even": 0.201,
+      "all": 0.1075
+    },
+    "HITCH": {
+      "odd": 0.0216,
+      "even": -0.0858,
+      "all": -0.0318
+    },
+    "IN": {
+      "odd": 0.0619,
+      "even": 0.0084,
+      "all": 0.0427
+    },
+    "OUT": {
+      "odd": -0.1215,
+      "even": 0.0111,
+      "all": -0.0593
+    },
+    "POST": {
+      "odd": 0.1976,
+      "even": 0.1939,
+      "all": 0.1962
+    },
+    "SLANT": {
+      "odd": 0.0069,
+      "even": 0.0774,
+      "all": 0.0438
+    }
+  },
+  "partner_route_marginal_odd_even_correlation": 0.703750015779518,
+  "largest_route_pair_cells": [
+    {
+      "route_ran": "HITCH",
+      "partner_route": "HITCH",
+      "mean_even": -0.13829220555389785,
+      "mean_odd": -0.13648392447920124,
+      "size_even": 274.0,
+      "size_odd": 292.0,
+      "mean_all": -0.13735931143055613,
+      "plays": 566
+    },
+    {
+      "route_ran": "GO",
+      "partner_route": "GO",
+      "mean_even": 0.19933204162823792,
+      "mean_odd": -0.0024768441448817925,
+      "size_even": 264.0,
+      "size_odd": 246.0,
+      "mean_all": 0.10198893202002725,
+      "plays": 510
+    },
+    {
+      "route_ran": "CROSS",
+      "partner_route": "CROSS",
+      "mean_even": 0.036934039877613734,
+      "mean_odd": 0.08466687914058728,
+      "size_even": 168.0,
+      "size_odd": 170.0,
+      "mean_all": 0.06094168092703829,
+      "plays": 338
+    },
+    {
+      "route_ran": "HITCH",
+      "partner_route": "GO",
+      "mean_even": 0.17056805566971267,
+      "mean_odd": 0.12040231549104854,
+      "size_even": 146.0,
+      "size_odd": 186.0,
+      "mean_all": 0.14246315303949722,
+      "plays": 332
+    },
+    {
+      "route_ran": "GO",
+      "partner_route": "HITCH",
+      "mean_even": -0.024323466946421488,
+      "mean_odd": 0.005414918646336767,
+      "size_even": 146.0,
+      "size_odd": 186.0,
+      "mean_all": -0.007662805138430407,
+      "plays": 332
+    },
+    {
+      "route_ran": "GO",
+      "partner_route": "CROSS",
+      "mean_even": -0.22637829116092564,
+      "mean_odd": 0.041951024441456375,
+      "size_even": 142.0,
+      "size_odd": 156.0,
+      "mean_all": -0.08591059574491358,
+      "plays": 298
+    },
+    {
+      "route_ran": "CROSS",
+      "partner_route": "GO",
+      "mean_even": 0.015018839862368832,
+      "mean_odd": 0.20478270365166099,
+      "size_even": 142.0,
+      "size_odd": 156.0,
+      "mean_all": 0.1143583121815956,
+      "plays": 298
+    },
+    {
+      "route_ran": "POST",
+      "partner_route": "GO",
+      "mean_even": 0.14066539005016862,
+      "mean_odd": -0.056539391581685576,
+      "size_even": 141.0,
+      "size_odd": 133.0,
+      "mean_all": 0.04494190115587444,
+      "plays": 274
+    },
+    {
+      "route_ran": "GO",
+      "partner_route": "POST",
+      "mean_even": 0.29715002901749765,
+      "mean_odd": -0.047875507819635725,
+      "size_even": 141.0,
+      "size_odd": 133.0,
+      "mean_all": 0.129674129749838,
+      "plays": 274
+    },
+    {
+      "route_ran": "POST",
+      "partner_route": "HITCH",
+      "mean_even": 0.043411863405615106,
+      "mean_odd": -0.009681518988550967,
+      "size_even": 117.0,
+      "size_odd": 126.0,
+      "mean_all": 0.015881961423454913,
+      "plays": 243
+    },
+    {
+      "route_ran": "HITCH",
+      "partner_route": "POST",
+      "mean_even": 0.07730724524505735,
+      "mean_odd": 0.15214282116002284,
+      "size_even": 117.0,
+      "size_odd": 126.0,
+      "mean_all": 0.11611087720096537,
+      "plays": 243
+    },
+    {
+      "route_ran": "OUT",
+      "partner_route": "GO",
+      "mean_even": 0.20370122277572264,
+      "mean_odd": -0.251216205161804,
+      "size_even": 120.0,
+      "size_odd": 119.0,
+      "mean_all": -0.022805781092752973,
+      "plays": 239
+    },
+    {
+      "route_ran": "GO",
+      "partner_route": "OUT",
+      "mean_even": 0.10294766395702111,
+      "mean_odd": 0.09210489874633292,
+      "size_even": 120.0,
+      "size_odd": 119.0,
+      "mean_all": 0.0975489649609044,
+      "plays": 239
+    },
+    {
+      "route_ran": "IN",
+      "partner_route": "HITCH",
+      "mean_even": -0.18516572108145385,
+      "mean_odd": 0.05907751131987451,
+      "size_even": 116.0,
+      "size_odd": 122.0,
+      "mean_all": -0.05996540867405022,
+      "plays": 238
+    },
+    {
+      "route_ran": "HITCH",
+      "partner_route": "IN",
+      "mean_even": -0.02739823004515855,
+      "mean_odd": 0.26411031234791693,
+      "size_even": 116.0,
+      "size_odd": 122.0,
+      "mean_all": 0.12203051857650198,
+      "plays": 238
+    }
+  ]
+}

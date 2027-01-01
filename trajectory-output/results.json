@@ -1,0 +1,308 @@
+{
+  "description": "Encoders fitted on NFL routes of training-fold players; Combine drills encoded with the same encoder; all player-level models fitted on training players inside that coordinate system.",
+  "sample": {
+    "players_with_both": 115,
+    "combine_attempts": 1801,
+    "game_routes": 37362
+  },
+  "encoders": {
+    "pca": {
+      "mean_reconstruction_mse": 0.2695947468280792,
+      "route_type_accuracy_unseen_players": 0.3450564744928002,
+      "route_type_majority_baseline": 0.18227075638349124,
+      "style_transfer": {
+        "g0": {
+          "split_half_reliability": 0.6642142891884297,
+          "mean_test_r2_position": 0.45423279372873815,
+          "mean_test_r2_combine": 0.4679309888693699,
+          "mean_test_r2_shuffled": 0.3400365685375183
+        },
+        "g1": {
+          "split_half_reliability": 0.4257269650152204,
+          "mean_test_r2_position": -0.08024878457503248,
+          "mean_test_r2_combine": -0.23286710062846544,
+          "mean_test_r2_shuffled": -0.3272436192099938
+        },
+        "g2": {
+          "split_half_reliability": 0.6474092851016796,
+          "mean_test_r2_position": 0.1942876351542463,
+          "mean_test_r2_combine": 0.02988853265466467,
+          "mean_test_r2_shuffled": 0.14562694418389296
+        },
+        "g3": {
+          "split_half_reliability": 0.5305651627744057,
+          "mean_test_r2_position": 0.23423990041862153,
+          "mean_test_r2_combine": 0.21567551793174217,
+          "mean_test_r2_shuffled": 0.16096282617122773
+        },
+        "g4": {
+          "split_half_reliability": 0.5992673576618684,
+          "mean_test_r2_position": 0.11503756523277948,
+          "mean_test_r2_combine": 0.15649555803873366,
+          "mean_test_r2_shuffled": 0.07037896899713622
+        },
+        "g5": {
+          "split_half_reliability": 0.4566894348311925,
+          "mean_test_r2_position": -0.0017279567770704495,
+          "mean_test_r2_combine": -0.001633702247115787,
+          "mean_test_r2_shuffled": 0.005374489184136055
+        },
+        "g6": {
+          "split_half_reliability": 0.3999152938650993,
+          "mean_test_r2_position": 0.23124510510787127,
+          "mean_test_r2_combine": 0.19194458896786815,
+          "mean_test_r2_shuffled": 0.25136811914474205
+        },
+        "g7": {
+          "split_half_reliability": 0.23176611973298775,
+          "mean_test_r2_position": -0.00890117119115803,
+          "mean_test_r2_combine": -0.10482709253716345,
+          "mean_test_r2_shuffled": -0.08274359387559896
+        }
+      },
+      "separation": {
+        "player_seasons": 163,
+        "players": 90,
+        "predict_mean_rmse": 0.45274116101250983,
+        "rmse": {
+          "position": 0.4536634842081456,
+          "position_hand_traits": 0.41759841763387395,
+          "position_combine_embedding": 0.4350019471076496,
+          "position_hand_plus_embedding": 0.4364947246836041,
+          "position_hand_plus_shuffled": 0.4354145137355083
+        },
+        "hand_traits_over_position": {
+          "rmse_improvement": 0.036065066574271665,
+          "player_bootstrap_95_percent_interval": [
+            -0.005040902349735269,
+            0.06923432746999748
+          ]
+        },
+        "embedding_over_hand_traits": {
+          "rmse_improvement": -0.018896307049730166,
+          "player_bootstrap_95_percent_interval": [
+            -0.03552407647090305,
+            -0.0030258153762998904
+          ]
+        },
+        "embedding_alone_over_position": {
+          "rmse_improvement": 0.018661537100496006,
+          "player_bootstrap_95_percent_interval": [
+            -0.02086590744060253,
+            0.0507882273602432
+          ]
+        },
+        "shuffled_over_hand_traits": {
+          "rmse_improvement": -0.01781609610163437
+        }
+      },
+      "matched_drill": {
+        "GO": {
+          "player_seasons": 100,
+          "drills": [
+            "GO_ROUTE_RIGHT"
+          ],
+          "rmse_position": 0.4506019426045777,
+          "rmse_matched_drill": 0.455252375639115,
+          "rmse_overall_combine": 0.42084093227693803
+        },
+        "SLANT": {
+          "player_seasons": 58,
+          "drills": [
+            "SLANT_ROUTE_LEFT"
+          ],
+          "rmse_position": 0.5127767261320344,
+          "rmse_matched_drill": 0.49877753482534426,
+          "rmse_overall_combine": 0.6733924942075062
+        },
+        "HITCH": {
+          "player_seasons": 93,
+          "drills": [
+            "CURL_ROUTE_RIGHT"
+          ],
+          "rmse_position": 0.443529308834671,
+          "rmse_matched_drill": 0.4455917422019188,
+          "rmse_overall_combine": 0.44156556438252537
+        },
+        "OUT": {
+          "player_seasons": 74,
+          "drills": [
+            "SPEED_OUT_ROUTE_LEFT",
+            "SPEED_OUT_LEFT"
+          ],
+          "rmse_position": 0.4085043463541385,
+          "rmse_matched_drill": 0.4123131858229247,
+          "rmse_overall_combine": 0.4159831093461657
+        },
+        "CORNER": {
+          "player_seasons": 68,
+          "drills": [
+            "POST_CORNER_ROUTE_RIGHT",
+            "POST_CORNER_ROUTE_LEFT"
+          ],
+          "rmse_position": 0.40802779222743657,
+          "rmse_matched_drill": 0.44143995553514853,
+          "rmse_overall_combine": 0.4158524837000019
+        },
+        "CROSS": {
+          "player_seasons": 94,
+          "drills": [
+            "DAGGER_ROUTE_LEFT"
+          ],
+          "rmse_position": 0.6214324126639544,
+          "rmse_matched_drill": 0.6246252288386868,
+          "rmse_overall_combine": 0.5768074080605087
+        }
+      }
+    },
+    "ae": {
+      "mean_reconstruction_mse": 0.16221657991409302,
+      "route_type_accuracy_unseen_players": 0.3447085273807612,
+      "route_type_majority_baseline": 0.18227075638349124,
+      "style_transfer": {
+        "g0": {
+          "split_half_reliability": 0.6678218441488968,
+          "mean_test_r2_position": 0.34441967996087974,
+          "mean_test_r2_combine": 0.22685041378250315,
+          "mean_test_r2_shuffled": 0.23282351201870383
+        },
+        "g1": {
+          "split_half_reliability": 0.5571555668697598,
+          "mean_test_r2_position": 0.10447840859386244,
+          "mean_test_r2_combine": 0.039752417026201914,
+          "mean_test_r2_shuffled": 0.07854615141203962
+        },
+        "g2": {
+          "split_half_reliability": 0.5342833716581191,
+          "mean_test_r2_position": 0.11331489597444877,
+          "mean_test_r2_combine": 5.298490724987559e-05,
+          "mean_test_r2_shuffled": 0.04328358019667842
+        },
+        "g3": {
+          "split_half_reliability": 0.5637555446559877,
+          "mean_test_r2_position": 0.07828032679376765,
+          "mean_test_r2_combine": 0.03917971481464801,
+          "mean_test_r2_shuffled": 0.0004146812324756333
+        },
+        "g4": {
+          "split_half_reliability": 0.5852118521160643,
+          "mean_test_r2_position": 0.07788360909295608,
+          "mean_test_r2_combine": 0.2147955198076342,
+          "mean_test_r2_shuffled": -0.020377412529136208
+        },
+        "g5": {
+          "split_half_reliability": 0.6611275367423013,
+          "mean_test_r2_position": 0.334672662477591,
+          "mean_test_r2_combine": 0.3534371292702825,
+          "mean_test_r2_shuffled": 0.2931257039736536
+        },
+        "g6": {
+          "split_half_reliability": 0.5166499721064265,
+          "mean_test_r2_position": 0.06825172284446064,
+          "mean_test_r2_combine": 0.10280807049056875,
+          "mean_test_r2_shuffled": 0.05197602899273897
+        },
+        "g7": {
+          "split_half_reliability": 0.5884491926545727,
+          "mean_test_r2_position": 0.12131895122213295,
+          "mean_test_r2_combine": 0.07554072360935501,
+          "mean_test_r2_shuffled": 0.11730164377900046
+        }
+      },
+      "separation": {
+        "player_seasons": 163,
+        "players": 90,
+        "predict_mean_rmse": 0.45274116101250983,
+        "rmse": {
+          "position": 0.4536634842081456,
+          "position_hand_traits": 0.41759841763387395,
+          "position_combine_embedding": 0.4458007355772673,
+          "position_hand_plus_embedding": 0.4479616195468692,
+          "position_hand_plus_shuffled": 0.4266763270103047
+        },
+        "hand_traits_over_position": {
+          "rmse_improvement": 0.036065066574271665,
+          "player_bootstrap_95_percent_interval": [
+            -0.005040902349735269,
+            0.06923432746999748
+          ]
+        },
+        "embedding_over_hand_traits": {
+          "rmse_improvement": -0.03036320191299524,
+          "player_bootstrap_95_percent_interval": [
+            -0.06744464874371096,
+            -0.00035177776205982627
+          ]
+        },
+        "embedding_alone_over_position": {
+          "rmse_improvement": 0.007862748630878325,
+          "player_bootstrap_95_percent_interval": [
+            -0.05773036992319,
+            0.06239965382614389
+          ]
+        },
+        "shuffled_over_hand_traits": {
+          "rmse_improvement": -0.00907790937643077
+        }
+      },
+      "matched_drill": {
+        "GO": {
+          "player_seasons": 100,
+          "drills": [
+            "GO_ROUTE_RIGHT"
+          ],
+          "rmse_position": 0.4506019426045777,
+          "rmse_matched_drill": 0.4463066489465453,
+          "rmse_overall_combine": 0.42036465500353054
+        },
+        "SLANT": {
+          "player_seasons": 58,
+          "drills": [
+            "SLANT_ROUTE_LEFT"
+          ],
+          "rmse_position": 0.5127767261320344,
+          "rmse_matched_drill": 0.4789713273768581,
+          "rmse_overall_combine": 0.5661962575016191
+        },
+        "HITCH": {
+          "player_seasons": 93,
+          "drills": [
+            "CURL_ROUTE_RIGHT"
+          ],
+          "rmse_position": 0.443529308834671,
+          "rmse_matched_drill": 0.4463359769005999,
+          "rmse_overall_combine": 0.44985177469172927
+        },
+        "OUT": {
+          "player_seasons": 74,
+          "drills": [
+            "SPEED_OUT_ROUTE_LEFT",
+            "SPEED_OUT_LEFT"
+          ],
+          "rmse_position": 0.4085043463541385,
+          "rmse_matched_drill": 0.41207470545278857,
+          "rmse_overall_combine": 0.41013819150589387
+        },
+        "CORNER": {
+          "player_seasons": 68,
+          "drills": [
+            "POST_CORNER_ROUTE_RIGHT",
+            "POST_CORNER_ROUTE_LEFT"
+          ],
+          "rmse_position": 0.40802779222743657,
+          "rmse_matched_drill": 0.4398841822170022,
+          "rmse_overall_combine": 0.41454121675970307
+        },
+        "CROSS": {
+          "player_seasons": 94,
+          "drills": [
+            "DAGGER_ROUTE_LEFT"
+          ],
+          "rmse_position": 0.6214324126639544,
+          "rmse_matched_drill": 0.6178111471399431,
+          "rmse_overall_combine": 0.5741719550782411
+        }
+      }
+    }
+  }
+}

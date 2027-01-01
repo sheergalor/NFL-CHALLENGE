@@ -1,0 +1,62 @@
+{
+  "definition": "Regular-season shotgun plays with exactly two roster-position WRs from the tracked cohort on offense; usable plays also require EPA, a non-nullified penalty status, and at least one Combine PLAYER tracking attempt for both receivers.",
+  "receiver_count": 106,
+  "receivers_with_combine_player_tracking": 106,
+  "combine_drill_coverage": {
+    "FORTY_YARD_DASH": {
+      "receivers": 93,
+      "attempts": 174
+    },
+    "SHORT_SHUTTLE": {
+      "receivers": 29,
+      "attempts": 36
+    },
+    "SKILL_DRILLS_WR": {
+      "receivers": 106,
+      "attempts": 1513
+    },
+    "THREE_CONE_DRILL": {
+      "receivers": 24,
+      "attempts": 30
+    }
+  },
+  "combine_result_missing_by_measure": {
+    "ten_yd_split": 10,
+    "forty": 10,
+    "three_cone": 74,
+    "short_shuttle": 68
+  },
+  "regular_season_plays_with_exactly_two_cohort_receivers": 5041,
+  "missing_formation_on_those_plays": 0,
+  "shotgun_plays": 3877,
+  "shotgun_plays_missing_epa": 0,
+  "shotgun_plays_nullified_by_penalty": 0,
+  "shotgun_plays_with_missing_or_unknown_penalty_status": 0,
+  "shotgun_plays_missing_receiver_tracking": 0,
+  "usable_plays_by_season": {
+    "2023": {
+      "usable_plays": 185,
+      "pairs": 6,
+      "teams": 6,
+      "games": 52,
+      "plays_with_previously_seen_pair": 0,
+      "plays_with_at_least_one_unseen_player": 185
+    },
+    "2024": {
+      "usable_plays": 1322,
+      "pairs": 34,
+      "teams": 16,
+      "games": 125,
+      "plays_with_previously_seen_pair": 460,
+      "plays_with_at_least_one_unseen_player": 862
+    },
+    "2025": {
+      "usable_plays": 2370,
+      "pairs": 42,
+      "teams": 22,
+      "games": 166,
+      "plays_with_previously_seen_pair": 785,
+      "plays_with_at_least_one_unseen_player": 1469
+    }
+  }
+}

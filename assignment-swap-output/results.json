@@ -1,0 +1,783 @@
+{
+  "description": "Assignment optimisation for two-receiver route concepts. Engines differ only in player-by-route interaction terms; validation on observed swapped assignments. Observational; the two assignments of a swap group occur on different plays.",
+  "focal_rows": 13236,
+  "fold_schemes": {
+    "game": "5-fold grouped by game; a receiver's route history may include other games with the same partner",
+    "pair": "5-fold grouped by receiver pair; route history comes only from plays with other partners"
+  },
+  "swap_validation": {
+    "folds_by_game": {
+      "min_3_plays_per_assignment": {
+        "swap_groups": 99,
+        "pairs": 23,
+        "plays": 1123,
+        "observed_advantage_sd_yards": 2.183916372393713,
+        "context_adjusted_advantage_sd_yards": 1.9666427716398729,
+        "raw_engines": {
+          "none": {
+            "weighted_corr_with_observed": 0.4434915121568374,
+            "recommendation": {
+              "gain_yards": 0.6794307149601325,
+              "null_sd": 0.20396867889191955,
+              "null_95th_percentile": 0.338200405414452,
+              "permutation_p_value": 0.0004997501249375312,
+              "oracle_gain_yards": 1.518359443496933,
+              "share_of_oracle": 0.4474768592312608
+            }
+          },
+          "traits": {
+            "weighted_corr_with_observed": 0.4762428479830844,
+            "recommendation": {
+              "gain_yards": 0.7592897674883069,
+              "null_sd": 0.2022132806439916,
+              "null_95th_percentile": 0.334979716511423,
+              "permutation_p_value": 0.0004997501249375312,
+              "oracle_gain_yards": 1.518359443496933,
+              "share_of_oracle": 0.500072476738174
+            }
+          },
+          "history": {
+            "weighted_corr_with_observed": 0.5482301450514651,
+            "recommendation": {
+              "gain_yards": 0.6774065771241183,
+              "null_sd": 0.2066239758488673,
+              "null_95th_percentile": 0.33363109082683,
+              "permutation_p_value": 0.001999000499750125,
+              "oracle_gain_yards": 1.518359443496933,
+              "share_of_oracle": 0.4461437507603493
+            }
+          },
+          "both": {
+            "weighted_corr_with_observed": 0.5408180382776562,
+            "recommendation": {
+              "gain_yards": 0.7857363548174333,
+              "null_sd": 0.2069080583929602,
+              "null_95th_percentile": 0.3565183841883746,
+              "permutation_p_value": 0.0004997501249375312,
+              "oracle_gain_yards": 1.518359443496933,
+              "share_of_oracle": 0.5174903466914291
+            }
+          }
+        },
+        "increment_over_context": {
+          "traits": {
+            "increment_sd_yards": 0.3479704915803607,
+            "weighted_corr_with_adjusted_observed": 0.1848760233160039,
+            "spearman": 0.1550525664811379,
+            "spearman_p_value": 0.12541292345356392,
+            "sign_agreement": 0.5656565656565656,
+            "recommendation": {
+              "gain_yards": 0.2405283315589956,
+              "null_sd": 0.18880135814978147,
+              "null_95th_percentile": 0.29540190456820614,
+              "permutation_p_value": 0.09895052473763119,
+              "oracle_gain_yards": 1.4278721314587592,
+              "share_of_oracle": 0.16845229083171773
+            }
+          },
+          "history": {
+            "increment_sd_yards": 0.5690459828478732,
+            "weighted_corr_with_adjusted_observed": 0.3497210882276781,
+            "spearman": 0.3703030303030303,
+            "spearman_p_value": 0.00016148162895557807,
+            "sign_agreement": 0.7070707070707071,
+            "recommendation": {
+              "gain_yards": 0.7676317960198711,
+              "null_sd": 0.1849834845541732,
+              "null_95th_percentile": 0.2923687933180448,
+              "permutation_p_value": 0.0004997501249375312,
+              "oracle_gain_yards": 1.4278721314587592,
+              "share_of_oracle": 0.5376054193561676
+            }
+          },
+          "both": {
+            "increment_sd_yards": 0.6151339189130647,
+            "weighted_corr_with_adjusted_observed": 0.3372549383583446,
+            "spearman": 0.3529004329004329,
+            "spearman_p_value": 0.0003400447932344235,
+            "sign_agreement": 0.6666666666666666,
+            "recommendation": {
+              "gain_yards": 0.640528482301966,
+              "null_sd": 0.17820371578097086,
+              "null_95th_percentile": 0.30920717737777126,
+              "permutation_p_value": 0.0004997501249375312,
+              "oracle_gain_yards": 1.4278721314587592,
+              "share_of_oracle": 0.4485895257634743
+            }
+          }
+        }
+      },
+      "min_5_plays_per_assignment": {
+        "swap_groups": 26,
+        "pairs": 13,
+        "plays": 392,
+        "observed_advantage_sd_yards": 1.6522867089303965,
+        "context_adjusted_advantage_sd_yards": 1.3263923922990435,
+        "raw_engines": {
+          "none": {
+            "weighted_corr_with_observed": 0.5877099216649541,
+            "recommendation": {
+              "gain_yards": 0.8134390687508937,
+              "null_sd": 0.3166123865357013,
+              "null_95th_percentile": 0.5219715778351111,
+              "permutation_p_value": 0.005497251374312844,
+              "oracle_gain_yards": 1.192766211607071,
+              "share_of_oracle": 0.6819769547754948
+            }
+          },
+          "traits": {
+            "weighted_corr_with_observed": 0.6865088215453421,
+            "recommendation": {
+              "gain_yards": 0.7773751566075162,
+              "null_sd": 0.3126874396716595,
+              "null_95th_percentile": 0.5270869216478972,
+              "permutation_p_value": 0.008995502248875561,
+              "oracle_gain_yards": 1.192766211607071,
+              "share_of_oracle": 0.6517414301668736
+            }
+          },
+          "history": {
+            "weighted_corr_with_observed": 0.7304221627843938,
+            "recommendation": {
+              "gain_yards": 0.9054572908361187,
+              "null_sd": 0.31982284137743283,
+              "null_95th_percentile": 0.5564962346154018,
+              "permutation_p_value": 0.0014992503748125937,
+              "oracle_gain_yards": 1.192766211607071,
+              "share_of_oracle": 0.759123860170513
+            }
+          },
+          "both": {
+            "weighted_corr_with_observed": 0.7281029542923746,
+            "recommendation": {
+              "gain_yards": 0.9054572908361187,
+              "null_sd": 0.31023094500694665,
+              "null_95th_percentile": 0.49035282698972016,
+              "permutation_p_value": 0.0014992503748125937,
+              "oracle_gain_yards": 1.192766211607071,
+              "share_of_oracle": 0.759123860170513
+            }
+          }
+        },
+        "increment_over_context": {
+          "traits": {
+            "increment_sd_yards": 0.23272503808347175,
+            "weighted_corr_with_adjusted_observed": 0.47565343922443526,
+            "spearman": 0.41811965811965807,
+            "spearman_p_value": 0.03353442517562413,
+            "sign_agreement": 0.6538461538461539,
+            "recommendation": {
+              "gain_yards": 0.5195966905206956,
+              "null_sd": 0.2710536616844609,
+              "null_95th_percentile": 0.45312173132825345,
+              "permutation_p_value": 0.026486756621689155,
+              "oracle_gain_yards": 1.0936284981823028,
+              "share_of_oracle": 0.47511261034648095
+            }
+          },
+          "history": {
+            "increment_sd_yards": 0.5718157157679202,
+            "weighted_corr_with_adjusted_observed": 0.535588248988569,
+            "spearman": 0.483076923076923,
+            "spearman_p_value": 0.012424296057368521,
+            "sign_agreement": 0.7307692307692307,
+            "recommendation": {
+              "gain_yards": 0.5651850050909705,
+              "null_sd": 0.27414361071030285,
+              "null_95th_percentile": 0.4462204278992721,
+              "permutation_p_value": 0.017491254372813594,
+              "oracle_gain_yards": 1.0936284981823028,
+              "share_of_oracle": 0.5167979858154325
+            }
+          },
+          "both": {
+            "increment_sd_yards": 0.5958746250070638,
+            "weighted_corr_with_adjusted_observed": 0.5297363774978973,
+            "spearman": 0.483076923076923,
+            "spearman_p_value": 0.012424296057368521,
+            "sign_agreement": 0.7307692307692307,
+            "recommendation": {
+              "gain_yards": 0.5651850050909705,
+              "null_sd": 0.2656798689073914,
+              "null_95th_percentile": 0.44199957547119967,
+              "permutation_p_value": 0.015492253873063468,
+              "oracle_gain_yards": 1.0936284981823028,
+              "share_of_oracle": 0.5167979858154325
+            }
+          }
+        }
+      }
+    },
+    "folds_by_pair": {
+      "min_3_plays_per_assignment": {
+        "swap_groups": 99,
+        "pairs": 23,
+        "plays": 1123,
+        "observed_advantage_sd_yards": 2.183916372393713,
+        "context_adjusted_advantage_sd_yards": 1.9509540569040813,
+        "raw_engines": {
+          "none": {
+            "weighted_corr_with_observed": 0.4528022880777237,
+            "recommendation": {
+              "gain_yards": 0.71443524851922,
+              "null_sd": 0.20396867889191955,
+              "null_95th_percentile": 0.338200405414452,
+              "permutation_p_value": 0.0004997501249375312,
+              "oracle_gain_yards": 1.518359443496933,
+              "share_of_oracle": 0.47053104031401455
+            }
+          },
+          "traits": {
+            "weighted_corr_with_observed": 0.44970615562032235,
+            "recommendation": {
+              "gain_yards": 0.7926578994201255,
+              "null_sd": 0.2022132806439916,
+              "null_95th_percentile": 0.334979716511423,
+              "permutation_p_value": 0.0004997501249375312,
+              "oracle_gain_yards": 1.518359443496933,
+              "share_of_oracle": 0.5220489145801704
+            }
+          },
+          "history": {
+            "weighted_corr_with_observed": 0.4015882629438857,
+            "recommendation": {
+              "gain_yards": 0.5699366828174951,
+              "null_sd": 0.2066239758488673,
+              "null_95th_percentile": 0.33363109082683,
+              "permutation_p_value": 0.00399800099950025,
+              "oracle_gain_yards": 1.518359443496933,
+              "share_of_oracle": 0.3753634788247993
+            }
+          },
+          "both": {
+            "weighted_corr_with_observed": 0.3766909776970155,
+            "recommendation": {
+              "gain_yards": 0.5514848305184911,
+              "null_sd": 0.2069080583929602,
+              "null_95th_percentile": 0.3565183841883746,
+              "permutation_p_value": 0.005497251374312844,
+              "oracle_gain_yards": 1.518359443496933,
+              "share_of_oracle": 0.36321098596282747
+            }
+          }
+        },
+        "increment_over_context": {
+          "traits": {
+            "increment_sd_yards": 0.35201235734869285,
+            "weighted_corr_with_adjusted_observed": 0.08303967120824017,
+            "spearman": 0.04912801484230056,
+            "spearman_p_value": 0.6291658566630364,
+            "sign_agreement": 0.5252525252525253,
+            "recommendation": {
+              "gain_yards": 0.12844689905235052,
+              "null_sd": 0.18792955719213753,
+              "null_95th_percentile": 0.2983927160688561,
+              "permutation_p_value": 0.2478760619690155,
+              "oracle_gain_yards": 1.422406193492534,
+              "share_of_oracle": 0.09030254482860892
+            }
+          },
+          "history": {
+            "increment_sd_yards": 0.5591944571555728,
+            "weighted_corr_with_adjusted_observed": 0.06241065008655095,
+            "spearman": 0.10207792207792207,
+            "spearman_p_value": 0.31470788734879557,
+            "sign_agreement": 0.5858585858585859,
+            "recommendation": {
+              "gain_yards": 0.21251308748637623,
+              "null_sd": 0.18439796138529205,
+              "null_95th_percentile": 0.2905903431549348,
+              "permutation_p_value": 0.13693153423288357,
+              "oracle_gain_yards": 1.422406193492534,
+              "share_of_oracle": 0.14940393852235548
+            }
+          },
+          "both": {
+            "increment_sd_yards": 0.6418061442878399,
+            "weighted_corr_with_adjusted_observed": 0.05540605009275356,
+            "spearman": 0.02002473716759431,
+            "spearman_p_value": 0.8440365684736931,
+            "sign_agreement": 0.5252525252525253,
+            "recommendation": {
+              "gain_yards": 0.004538117977581929,
+              "null_sd": 0.17776893814318048,
+              "null_95th_percentile": 0.31157108058032273,
+              "permutation_p_value": 0.49375312343828087,
+              "oracle_gain_yards": 1.422406193492534,
+              "share_of_oracle": 0.003190451502773036
+            }
+          }
+        }
+      },
+      "min_5_plays_per_assignment": {
+        "swap_groups": 26,
+        "pairs": 13,
+        "plays": 392,
+        "observed_advantage_sd_yards": 1.6522867089303965,
+        "context_adjusted_advantage_sd_yards": 1.3247433826849586,
+        "raw_engines": {
+          "none": {
+            "weighted_corr_with_observed": 0.5913531919552335,
+            "recommendation": {
+              "gain_yards": 0.7899563860301368,
+              "null_sd": 0.3166123865357013,
+              "null_95th_percentile": 0.5219715778351111,
+              "permutation_p_value": 0.0069965017491254375,
+              "oracle_gain_yards": 1.192766211607071,
+              "share_of_oracle": 0.6622893726724458
+            }
+          },
+          "traits": {
+            "weighted_corr_with_observed": 0.6344006637578438,
+            "recommendation": {
+              "gain_yards": 0.6515477587805532,
+              "null_sd": 0.3126874396716595,
+              "null_95th_percentile": 0.5270869216478972,
+              "permutation_p_value": 0.021989005497251374,
+              "oracle_gain_yards": 1.192766211607071,
+              "share_of_oracle": 0.5462493424446453
+            }
+          },
+          "history": {
+            "weighted_corr_with_observed": 0.5419838365184895,
+            "recommendation": {
+              "gain_yards": 0.9415212029794963,
+              "null_sd": 0.31982284137743283,
+              "null_95th_percentile": 0.5564962346154018,
+              "permutation_p_value": 0.0009995002498750624,
+              "oracle_gain_yards": 1.192766211607071,
+              "share_of_oracle": 0.7893593847791343
+            }
+          },
+          "both": {
+            "weighted_corr_with_observed": 0.5273948281605115,
+            "recommendation": {
+              "gain_yards": 0.9289399735568756,
+              "null_sd": 0.31023094500694665,
+              "null_95th_percentile": 0.49035282698972016,
+              "permutation_p_value": 0.0009995002498750624,
+              "oracle_gain_yards": 1.192766211607071,
+              "share_of_oracle": 0.778811442273562
+            }
+          }
+        },
+        "increment_over_context": {
+          "traits": {
+            "increment_sd_yards": 0.26624427065948825,
+            "weighted_corr_with_adjusted_observed": 0.25717265021827607,
+            "spearman": 0.2376068376068376,
+            "spearman_p_value": 0.24248083005077445,
+            "sign_agreement": 0.5769230769230769,
+            "recommendation": {
+              "gain_yards": 0.3537518981713701,
+              "null_sd": 0.26910298180579784,
+              "null_95th_percentile": 0.4540641358092038,
+              "permutation_p_value": 0.09345327336331834,
+              "oracle_gain_yards": 1.092516086062749,
+              "share_of_oracle": 0.32379559686506276
+            }
+          },
+          "history": {
+            "increment_sd_yards": 0.4720800658401204,
+            "weighted_corr_with_adjusted_observed": 0.10813665935970987,
+            "spearman": 0.04068376068376068,
+            "spearman_p_value": 0.8435723369566133,
+            "sign_agreement": 0.5384615384615384,
+            "recommendation": {
+              "gain_yards": 0.15121746047117146,
+              "null_sd": 0.2735052394987876,
+              "null_95th_percentile": 0.4512448773191576,
+              "permutation_p_value": 0.2868565717141429,
+              "oracle_gain_yards": 1.092516086062749,
+              "share_of_oracle": 0.13841211346931714
+            }
+          },
+          "both": {
+            "increment_sd_yards": 0.5342685745792893,
+            "weighted_corr_with_adjusted_observed": 0.11293216965226213,
+            "spearman": 0.015384615384615384,
+            "spearman_p_value": 0.9405389008858271,
+            "sign_agreement": 0.5,
+            "recommendation": {
+              "gain_yards": 0.030015555335274047,
+              "null_sd": 0.26395001061846174,
+              "null_95th_percentile": 0.4423807072547223,
+              "permutation_p_value": 0.46026986506746626,
+              "oracle_gain_yards": 1.092516086062749,
+              "share_of_oracle": 0.027473788000179702
+            }
+          }
+        }
+      }
+    }
+  },
+  "engine_rmse_per_receiver_folds_by_game": {
+    "none": 1.9498324881102282,
+    "traits": 1.9732686399605217,
+    "history": 1.9536432161419643,
+    "both": 1.9787238004835745
+  },
+  "engine_rmse_per_receiver_folds_by_pair": {
+    "none": 1.9554688324318068,
+    "traits": 1.9661006773896033,
+    "history": 1.9608902232081928,
+    "both": 1.9782670347646354
+  },
+  "route_fit_profiles": {
+    "CORNER": {
+      "player_seasons": 83,
+      "plays": 3060,
+      "split_half_reliability": -0.008766240444595785,
+      "traits": {
+        "dash_max_speed": {
+          "n": 70,
+          "spearman": 0.294479502106419,
+          "p_value": 0.01333973632626108
+        },
+        "dash_speed_1s": {
+          "n": 70,
+          "spearman": 0.24908330502470818,
+          "p_value": 0.03758495458030246
+        },
+        "combine_height": {
+          "n": 83,
+          "spearman": -0.16556374988589584,
+          "p_value": 0.13469887809650574
+        },
+        "combine_weight": {
+          "n": 83,
+          "spearman": -0.2380572785629297,
+          "p_value": 0.03022166239166699
+        },
+        "three_cone": {
+          "n": 28,
+          "spearman": -0.4141745707653836,
+          "p_value": 0.028440344155589145
+        },
+        "short_shuttle": {
+          "n": 35,
+          "spearman": -0.3408446007307854,
+          "p_value": 0.045104237436063795
+        }
+      }
+    },
+    "CROSS": {
+      "player_seasons": 120,
+      "plays": 4666,
+      "split_half_reliability": 0.4907085072372362,
+      "traits": {
+        "dash_max_speed": {
+          "n": 104,
+          "spearman": 0.20758593066154588,
+          "p_value": 0.03447478744708193
+        },
+        "dash_speed_1s": {
+          "n": 104,
+          "spearman": 0.1647542838993512,
+          "p_value": 0.09466136067867877
+        },
+        "combine_height": {
+          "n": 120,
+          "spearman": -0.46508103909222304,
+          "p_value": 8.712044509017036e-08
+        },
+        "combine_weight": {
+          "n": 120,
+          "spearman": -0.44032489002279757,
+          "p_value": 4.838996672225222e-07
+        },
+        "three_cone": {
+          "n": 39,
+          "spearman": -0.09746238097527016,
+          "p_value": 0.5550179354469567
+        },
+        "short_shuttle": {
+          "n": 51,
+          "spearman": 0.18345045648493755,
+          "p_value": 0.1975416202583367
+        }
+      }
+    },
+    "FLAT": {
+      "player_seasons": 51,
+      "plays": 2379,
+      "split_half_reliability": 0.18011375664420792,
+      "traits": {
+        "dash_max_speed": {
+          "n": 45,
+          "spearman": 0.30608961931808343,
+          "p_value": 0.040864578622947144
+        },
+        "dash_speed_1s": {
+          "n": 45,
+          "spearman": 0.28314278874447435,
+          "p_value": 0.05947008765608586
+        },
+        "combine_height": {
+          "n": 51,
+          "spearman": -0.33476204041940316,
+          "p_value": 0.016344015775931142
+        },
+        "combine_weight": {
+          "n": 51,
+          "spearman": -0.38485961832729343,
+          "p_value": 0.005293540134958331
+        },
+        "three_cone": {
+          "n": 23,
+          "spearman": 0.14487849007914433,
+          "p_value": 0.5095367213026925
+        },
+        "short_shuttle": {
+          "n": 28,
+          "spearman": 0.1740893795409861,
+          "p_value": 0.37562397385423657
+        }
+      }
+    },
+    "GO": {
+      "player_seasons": 135,
+      "plays": 6837,
+      "split_half_reliability": 0.16926864250193097,
+      "traits": {
+        "dash_max_speed": {
+          "n": 118,
+          "spearman": 0.014548018081593093,
+          "p_value": 0.8757509120534647
+        },
+        "dash_speed_1s": {
+          "n": 118,
+          "spearman": 0.09499910655163037,
+          "p_value": 0.30617287671605015
+        },
+        "combine_height": {
+          "n": 135,
+          "spearman": -0.15809653933513268,
+          "p_value": 0.06704538637824063
+        },
+        "combine_weight": {
+          "n": 135,
+          "spearman": -0.1688907986744249,
+          "p_value": 0.05020928891543673
+        },
+        "three_cone": {
+          "n": 44,
+          "spearman": 0.1719660783511962,
+          "p_value": 0.2643385486453359
+        },
+        "short_shuttle": {
+          "n": 54,
+          "spearman": 0.2999379979320764,
+          "p_value": 0.027558223787279443
+        }
+      }
+    },
+    "HITCH": {
+      "player_seasons": 130,
+      "plays": 6175,
+      "split_half_reliability": 0.16813756494083223,
+      "traits": {
+        "dash_max_speed": {
+          "n": 113,
+          "spearman": -0.0686388077386961,
+          "p_value": 0.470060578562577
+        },
+        "dash_speed_1s": {
+          "n": 113,
+          "spearman": -0.17034002511723328,
+          "p_value": 0.07126057938669098
+        },
+        "combine_height": {
+          "n": 130,
+          "spearman": -0.018906872756662484,
+          "p_value": 0.8309303074107328
+        },
+        "combine_weight": {
+          "n": 130,
+          "spearman": -0.06169535946062285,
+          "p_value": 0.4856112616668284
+        },
+        "three_cone": {
+          "n": 43,
+          "spearman": -0.01580820787081551,
+          "p_value": 0.9198577162607339
+        },
+        "short_shuttle": {
+          "n": 53,
+          "spearman": 0.31022739211610284,
+          "p_value": 0.02377594916050637
+        }
+      }
+    },
+    "IN": {
+      "player_seasons": 96,
+      "plays": 3913,
+      "split_half_reliability": 0.16958571318960403,
+      "traits": {
+        "dash_max_speed": {
+          "n": 82,
+          "spearman": 0.20645323314018466,
+          "p_value": 0.06275615305390043
+        },
+        "dash_speed_1s": {
+          "n": 82,
+          "spearman": 0.008731295333801488,
+          "p_value": 0.9379450619279852
+        },
+        "combine_height": {
+          "n": 96,
+          "spearman": -0.4543796038027362,
+          "p_value": 3.3156618839888735e-06
+        },
+        "combine_weight": {
+          "n": 96,
+          "spearman": -0.4541846104036209,
+          "p_value": 3.351948458190873e-06
+        },
+        "three_cone": {
+          "n": 29,
+          "spearman": -0.39466425000643035,
+          "p_value": 0.034115097099741164
+        },
+        "short_shuttle": {
+          "n": 38,
+          "spearman": -0.08922339433049217,
+          "p_value": 0.5942404172629155
+        }
+      }
+    },
+    "OUT": {
+      "player_seasons": 89,
+      "plays": 3631,
+      "split_half_reliability": 0.15959382625801455,
+      "traits": {
+        "dash_max_speed": {
+          "n": 74,
+          "spearman": 0.12797191857290002,
+          "p_value": 0.2772183345011809
+        },
+        "dash_speed_1s": {
+          "n": 74,
+          "spearman": 0.013540842009529073,
+          "p_value": 0.9088375913596184
+        },
+        "combine_height": {
+          "n": 89,
+          "spearman": -0.1695420883852276,
+          "p_value": 0.11220309621605255
+        },
+        "combine_weight": {
+          "n": 89,
+          "spearman": -0.2225382966040671,
+          "p_value": 0.03607287405195483
+        },
+        "three_cone": {
+          "n": 26,
+          "spearman": -0.28958273865216344,
+          "p_value": 0.1513083862844684
+        },
+        "short_shuttle": {
+          "n": 37,
+          "spearman": 0.005835131287257578,
+          "p_value": 0.9726572803570376
+        }
+      }
+    },
+    "POST": {
+      "player_seasons": 91,
+      "plays": 3456,
+      "split_half_reliability": 0.08025832176450684,
+      "traits": {
+        "dash_max_speed": {
+          "n": 79,
+          "spearman": 0.014232319732049362,
+          "p_value": 0.9009276357380568
+        },
+        "dash_speed_1s": {
+          "n": 79,
+          "spearman": -0.08538954314330002,
+          "p_value": 0.4543215839863847
+        },
+        "combine_height": {
+          "n": 91,
+          "spearman": -0.35654130452912003,
+          "p_value": 0.0005225718940064313
+        },
+        "combine_weight": {
+          "n": 91,
+          "spearman": -0.35234735185719207,
+          "p_value": 0.0006142192865335246
+        },
+        "three_cone": {
+          "n": 26,
+          "spearman": -0.1365695255447487,
+          "p_value": 0.5058904752744848
+        },
+        "short_shuttle": {
+          "n": 34,
+          "spearman": 0.13466578436266108,
+          "p_value": 0.4476566546059182
+        }
+      }
+    },
+    "SCREEN": {
+      "player_seasons": 22,
+      "plays": 1057,
+      "split_half_reliability": 0.6351903582679568,
+      "traits": {
+        "dash_max_speed": {
+          "n": 17,
+          "spearman": 0.45936517954774914,
+          "p_value": 0.06359676739531446
+        },
+        "dash_speed_1s": {
+          "n": 17,
+          "spearman": -0.08743948457879407,
+          "p_value": 0.7386049903585268
+        },
+        "combine_height": {
+          "n": 22,
+          "spearman": -0.6304893633440569,
+          "p_value": 0.0016577769262306537
+        },
+        "combine_weight": {
+          "n": 22,
+          "spearman": -0.6324512079435956,
+          "p_value": 0.0015867899975303373
+        }
+      }
+    },
+    "SLANT": {
+      "player_seasons": 68,
+      "plays": 2518,
+      "split_half_reliability": 0.049679011956509686,
+      "traits": {
+        "dash_max_speed": {
+          "n": 57,
+          "spearman": -0.36564650672865906,
+          "p_value": 0.005158321684456555
+        },
+        "dash_speed_1s": {
+          "n": 57,
+          "spearman": -0.09353673340975399,
+          "p_value": 0.4888989479650718
+        },
+        "combine_height": {
+          "n": 68,
+          "spearman": 0.14672262254807034,
+          "p_value": 0.23249808150144755
+        },
+        "combine_weight": {
+          "n": 68,
+          "spearman": 0.04785433766809401,
+          "p_value": 0.6983690650165574
+        },
+        "short_shuttle": {
+          "n": 25,
+          "spearman": 0.14280459519335967,
+          "p_value": 0.4958899830019871
+        }
+      }
+    }
+  }
+}

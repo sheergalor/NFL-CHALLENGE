@@ -1,0 +1,219 @@
+{
+  "description": "Exploratory observational QB-WR analysis, not a causal or deployment-ready ranking. 2025 data were previously inspected and are not an untouched holdout.",
+  "selection": "Regular-season, non-nullified shotgun plays with exactly one competition-cohort receiver on offense, one QB in nflverse participation, valid receiver Combine tracking, and nonmissing EPA.",
+  "join_counts": {
+    "cohort_players_mapped": 510,
+    "candidate_plays": 17160,
+    "unmatched_play": 0,
+    "possession_mismatch": 0,
+    "missing_or_misaligned_lineup": 0,
+    "receiver_not_in_offense": 1,
+    "not_exactly_one_qb": 46,
+    "valid_plays": 17113
+  },
+  "plays_missing_selected_receiver_tracking": 0,
+  "tracking_quality": {
+    "selected_frames": 11741,
+    "valid_attempts": 223,
+    "skipped_attempts": 0,
+    "players_with_each_trait": {
+      "dagger_speed_p90": 106,
+      "dagger_accel_p90": 106,
+      "dagger_initial_speed_change": 106,
+      "dagger_turn_rate_p90": 106,
+      "slant_speed_p90": 106,
+      "slant_accel_p90": 106,
+      "slant_initial_speed_change": 106,
+      "slant_turn_rate_p90": 106
+    }
+  },
+  "sample": {
+    "2023": {
+      "plays": 5017,
+      "games": 226,
+      "pairs": 66,
+      "quarterbacks": 56,
+      "receivers": 29
+    },
+    "2024": {
+      "plays": 6001,
+      "games": 260,
+      "pairs": 103,
+      "quarterbacks": 64,
+      "receivers": 53
+    },
+    "2025": {
+      "plays": 6095,
+      "games": 263,
+      "pairs": 129,
+      "quarterbacks": 68,
+      "receivers": 65
+    }
+  },
+  "split": {
+    "train_for_tuning": 2023,
+    "tune": 2024,
+    "refit": [
+      2023,
+      2024
+    ],
+    "test": 2025
+  },
+  "models": {
+    "context": {
+      "selected_alpha": 1000.0,
+      "validation_rmse_by_alpha": {
+        "1.0": 1.6667420851717403,
+        "10.0": 1.6618094545170117,
+        "100.0": 1.6524989185060728,
+        "1000.0": 1.6492417389461271
+      },
+      "test": {
+        "plays": 6095,
+        "rmse": 1.6526280427609235,
+        "mae": 1.2119562025779071,
+        "mean_prediction": -0.07218701435957553,
+        "mean_outcome": -0.003709649291023969
+      }
+    },
+    "individual": {
+      "selected_alpha": 1000.0,
+      "validation_rmse_by_alpha": {
+        "1.0": 1.683625205722571,
+        "10.0": 1.6766728468476815,
+        "100.0": 1.6574944901738538,
+        "1000.0": 1.6505162504713162
+      },
+      "test": {
+        "plays": 6095,
+        "rmse": 1.6515904523979987,
+        "mae": 1.2122159625817315,
+        "mean_prediction": -0.061835738161866,
+        "mean_outcome": -0.003709649291023969
+      }
+    },
+    "pair": {
+      "selected_alpha": 1000.0,
+      "validation_rmse_by_alpha": {
+        "1.0": 1.684134656190312,
+        "10.0": 1.678042323272386,
+        "100.0": 1.6591601559437106,
+        "1000.0": 1.6506904011669874
+      },
+      "test": {
+        "plays": 6095,
+        "rmse": 1.6514973202583916,
+        "mae": 1.2120068159252018,
+        "mean_prediction": -0.06347561742723623,
+        "mean_outcome": -0.003709649291023969
+      }
+    }
+  },
+  "test_by_pair_group": {
+    "known_pair": {
+      "plays": 2847,
+      "pairs": 37,
+      "games": 185,
+      "models": {
+        "context": {
+          "plays": 2847,
+          "rmse": 1.661499916157847,
+          "mae": 1.2353180271991557,
+          "mean_prediction": -0.05912620959946959,
+          "mean_outcome": 0.09343185518654165
+        },
+        "individual": {
+          "plays": 2847,
+          "rmse": 1.6585780796964351,
+          "mae": 1.2357969832375901,
+          "mean_prediction": -0.03801443930699287,
+          "mean_outcome": 0.09343185518654165
+        },
+        "pair": {
+          "plays": 2847,
+          "rmse": 1.6584347271793256,
+          "mae": 1.2359998113340316,
+          "mean_prediction": -0.035337025052993486,
+          "mean_outcome": 0.09343185518654165
+        }
+      }
+    },
+    "new_pair_known_players": {
+      "plays": 1253,
+      "pairs": 33,
+      "games": 100,
+      "models": {
+        "context": {
+          "plays": 1253,
+          "rmse": 1.647093789507237,
+          "mae": 1.18469994446835,
+          "mean_prediction": -0.07158657818428588,
+          "mean_outcome": -0.02703559044755046
+        },
+        "individual": {
+          "plays": 1253,
+          "rmse": 1.6492603878263825,
+          "mae": 1.186441561612877,
+          "mean_prediction": -0.06382219517380329,
+          "mean_outcome": -0.02703559044755046
+        },
+        "pair": {
+          "plays": 1253,
+          "rmse": 1.6494858738914295,
+          "mae": 1.1865311920003774,
+          "mean_prediction": -0.06833179231869228,
+          "mean_outcome": -0.02703559044755046
+        }
+      }
+    },
+    "new_player": {
+      "plays": 1995,
+      "pairs": 59,
+      "games": 189,
+      "models": {
+        "context": {
+          "plays": 1995,
+          "rmse": 1.6433774849287615,
+          "mae": 1.1957361407807041,
+          "mean_prediction": -0.0912027826200565,
+          "mean_outcome": -0.12768682171132553
+        },
+        "individual": {
+          "plays": 1995,
+          "rmse": 1.643037807895534,
+          "mae": 1.1947523829359903,
+          "mean_prediction": -0.09458270919137296,
+          "mean_outcome": -0.12768682171132553
+        },
+        "pair": {
+          "plays": 1995,
+          "rmse": 1.642816120969069,
+          "mae": 1.1937676674785185,
+          "mean_prediction": -0.10058127424451674,
+          "mean_outcome": -0.12768682171132553
+        }
+      }
+    }
+  },
+  "comparison": {
+    "rmse_improvement": 9.313213960715494e-05,
+    "game_bootstrap_95_percent_interval": [
+      -9.203171547682576e-05,
+      0.0002663150998253094
+    ],
+    "pair_bootstrap_95_percent_interval": [
+      -0.00013790767468726539,
+      0.00030511878230352594
+    ],
+    "positive_favors": "pair"
+  },
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 2027,
+    "units": [
+      "game",
+      "QB-WR pair"
+    ],
+    "caveat": "Each interval resamples one type of cluster, not all dependencies among teams, players and games; model fitting is not repeated."
+  }
+}

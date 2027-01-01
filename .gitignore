@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Staging folders (rebuilt by prepare_kaggle_dataset.py / prepare_submission.py)
+kaggle-dataset/
+kaggle-submission/
+
+# Per-play derivatives of competition data and raw-tracking extracts: not redistributed.
+# Regenerate with the study scripts or the notebook with FULL_RUN=1.
+*-output/test_predictions.csv
+*-output/pair_plays*.csv
+*-output/*.npy
+*-output/game_trajectories.csv
+*-output/combine_trajectories.csv
+*-output/lineman_snap_positions.csv
+*-output/combine_tracking_features.csv
+*-output/tracking_features.csv
+*-output/calibration.csv
+*-output/pair_counts.csv
+*-output/model_comparison.png
+
+# External data copies (download per README; nflverse has its own licence)
+nflverse/
+*.parquet
+*-output/stage2_oof_predictions.csv

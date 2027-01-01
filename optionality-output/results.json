@@ -1,0 +1,867 @@
+{
+  "description": "Cross-fitted route x route interaction per play; tests whether own/partner parameters scale its magnitude; scores receivers by accessible replicated positive combinations. Observational.",
+  "cells": {
+    "total": 73,
+    "replicated": 24,
+    "replication_rule": {
+      "same_sign_both_halves": true,
+      "min_abs_effect_yards": 0.15,
+      "min_plays_per_half": 30
+    },
+    "replicated_list": [
+      {
+        "route_ran": "FLAT",
+        "partner_route": "CORNER",
+        "gamma_odd": -0.663,
+        "gamma_even": -1.158,
+        "gamma_mean": -0.91,
+        "plays": 112.0
+      },
+      {
+        "route_ran": "FLAT",
+        "partner_route": "OUT",
+        "gamma_odd": -0.24,
+        "gamma_even": -0.829,
+        "gamma_mean": -0.535,
+        "plays": 71.0
+      },
+      {
+        "route_ran": "FLAT",
+        "partner_route": "CROSS",
+        "gamma_odd": -0.663,
+        "gamma_even": -0.331,
+        "gamma_mean": -0.497,
+        "plays": 153.0
+      },
+      {
+        "route_ran": "CROSS",
+        "partner_route": "OUT",
+        "gamma_odd": -0.524,
+        "gamma_even": -0.333,
+        "gamma_mean": -0.428,
+        "plays": 118.0
+      },
+      {
+        "route_ran": "GO",
+        "partner_route": "CORNER",
+        "gamma_odd": -0.204,
+        "gamma_even": -0.605,
+        "gamma_mean": -0.404,
+        "plays": 86.0
+      },
+      {
+        "route_ran": "SLANT",
+        "partner_route": "HITCH",
+        "gamma_odd": -0.43,
+        "gamma_even": -0.354,
+        "gamma_mean": -0.392,
+        "plays": 114.0
+      },
+      {
+        "route_ran": "OUT",
+        "partner_route": "FLAT",
+        "gamma_odd": -0.266,
+        "gamma_even": -0.364,
+        "gamma_mean": -0.315,
+        "plays": 71.0
+      },
+      {
+        "route_ran": "CORNER",
+        "partner_route": "IN",
+        "gamma_odd": -0.154,
+        "gamma_even": -0.326,
+        "gamma_mean": -0.24,
+        "plays": 120.0
+      },
+      {
+        "route_ran": "CORNER",
+        "partner_route": "POST",
+        "gamma_odd": -0.214,
+        "gamma_even": -0.205,
+        "gamma_mean": -0.209,
+        "plays": 88.0
+      },
+      {
+        "route_ran": "OUT",
+        "partner_route": "SLANT",
+        "gamma_odd": -0.143,
+        "gamma_even": -0.251,
+        "gamma_mean": -0.197,
+        "plays": 78.0
+      },
+      {
+        "route_ran": "HITCH",
+        "partner_route": "FLAT",
+        "gamma_odd": -0.351,
+        "gamma_even": -0.017,
+        "gamma_mean": -0.184,
+        "plays": 185.0
+      },
+      {
+        "route_ran": "IN",
+        "partner_route": "GO",
+        "gamma_odd": -0.25,
+        "gamma_even": -0.065,
+        "gamma_mean": -0.157,
+        "plays": 206.0
+      },
+      {
+        "route_ran": "GO",
+        "partner_route": "IN",
+        "gamma_odd": -0.133,
+        "gamma_even": -0.171,
+        "gamma_mean": -0.152,
+        "plays": 206.0
+      },
+      {
+        "route_ran": "CROSS",
+        "partner_route": "CROSS",
+        "gamma_odd": 0.115,
+        "gamma_even": 0.19,
+        "gamma_mean": 0.153,
+        "plays": 338.0
+      },
+      {
+        "route_ran": "SLANT",
+        "partner_route": "CORNER",
+        "gamma_odd": 0.077,
+        "gamma_even": 0.247,
+        "gamma_mean": 0.162,
+        "plays": 65.0
+      },
+      {
+        "route_ran": "GO",
+        "partner_route": "OUT",
+        "gamma_odd": 0.249,
+        "gamma_even": 0.104,
+        "gamma_mean": 0.176,
+        "plays": 239.0
+      },
+      {
+        "route_ran": "HITCH",
+        "partner_route": "OUT",
+        "gamma_odd": 0.362,
+        "gamma_even": 0.068,
+        "gamma_mean": 0.215,
+        "plays": 195.0
+      },
+      {
+        "route_ran": "FLAT",
+        "partner_route": "HITCH",
+        "gamma_odd": 0.116,
+        "gamma_even": 0.315,
+        "gamma_mean": 0.216,
+        "plays": 185.0
+      },
+      {
+        "route_ran": "CORNER",
+        "partner_route": "FLAT",
+        "gamma_odd": 0.125,
+        "gamma_even": 0.338,
+        "gamma_mean": 0.232,
+        "plays": 112.0
+      },
+      {
+        "route_ran": "HITCH",
+        "partner_route": "CORNER",
+        "gamma_odd": 0.38,
+        "gamma_even": 0.197,
+        "gamma_mean": 0.289,
+        "plays": 153.0
+      },
+      {
+        "route_ran": "FLAT",
+        "partner_route": "GO",
+        "gamma_odd": 0.242,
+        "gamma_even": 0.635,
+        "gamma_mean": 0.438,
+        "plays": 146.0
+      },
+      {
+        "route_ran": "OUT",
+        "partner_route": "CORNER",
+        "gamma_odd": 0.21,
+        "gamma_even": 0.723,
+        "gamma_mean": 0.466,
+        "plays": 131.0
+      },
+      {
+        "route_ran": "FLAT",
+        "partner_route": "IN",
+        "gamma_odd": 0.301,
+        "gamma_even": 0.698,
+        "gamma_mean": 0.5,
+        "plays": 98.0
+      },
+      {
+        "route_ran": "FLAT",
+        "partner_route": "POST",
+        "gamma_odd": 0.985,
+        "gamma_even": 0.183,
+        "gamma_mean": 0.584,
+        "plays": 108.0
+      }
+    ]
+  },
+  "plays": {
+    "in_any_cell": 12346,
+    "in_replicated_cells": 3378,
+    "receivers": 105
+  },
+  "modulation_all_cells": {
+    "gamma_slope_sanity_check": {
+      "slope": 0.38653230283997236,
+      "expected_if_cells_replicate": 1.0
+    },
+    "regression": {
+      "intercept": {
+        "estimate": 0.004697932080464966,
+        "game_bootstrap_95_percent_interval": [
+          -0.03713936904697658,
+          0.04753981934293698
+        ],
+        "excludes_zero": false
+      },
+      "gamma": {
+        "estimate": 0.33060719799675975,
+        "game_bootstrap_95_percent_interval": [
+          -0.03836999163318133,
+          0.6876174774104672
+        ],
+        "excludes_zero": false
+      },
+      "gamma_x_own_dash_max_speed": {
+        "estimate": 0.027486965004479214,
+        "game_bootstrap_95_percent_interval": [
+          -0.23167017305571833,
+          0.2895947162340343
+        ],
+        "excludes_zero": false
+      },
+      "gamma_x_own_dash_max_speed_missing": {
+        "estimate": -0.33690344514791215,
+        "game_bootstrap_95_percent_interval": [
+          -0.6042213573842267,
+          -0.060648735540861635
+        ],
+        "excludes_zero": true
+      },
+      "gamma_x_own_dash_speed_1s": {
+        "estimate": 0.07631255055802759,
+        "game_bootstrap_95_percent_interval": [
+          -0.17804844279492607,
+          0.3246212251515431
+        ],
+        "excludes_zero": false
+      },
+      "gamma_x_own_dash_speed_1s_missing": {
+        "estimate": -0.33690345204730116,
+        "game_bootstrap_95_percent_interval": [
+          -0.6042213607194917,
+          -0.06064873524246507
+        ],
+        "excludes_zero": true
+      },
+      "gamma_x_own_combine_height": {
+        "estimate": 0.33911720048968663,
+        "game_bootstrap_95_percent_interval": [
+          -0.024074547416896148,
+          0.685217369115637
+        ],
+        "excludes_zero": false
+      },
+      "gamma_x_own_combine_weight": {
+        "estimate": -0.03496842144876763,
+        "game_bootstrap_95_percent_interval": [
+          -0.3897254012847361,
+          0.34519966695873633
+        ],
+        "excludes_zero": false
+      },
+      "gamma_x_own_three_cone": {
+        "estimate": 0.31819135237592183,
+        "game_bootstrap_95_percent_interval": [
+          -0.12383871177619987,
+          0.7197589186733002
+        ],
+        "excludes_zero": false
+      },
+      "gamma_x_own_three_cone_missing": {
+        "estimate": 0.05277930611758969,
+        "game_bootstrap_95_percent_interval": [
+          -0.454271396692479,
+          0.5375497176765021
+        ],
+        "excludes_zero": false
+      },
+      "gamma_x_own_short_shuttle": {
+        "estimate": -0.17518659802320574,
+        "game_bootstrap_95_percent_interval": [
+          -0.5310440976694822,
+          0.17490789947478133
+        ],
+        "excludes_zero": false
+      },
+      "gamma_x_own_short_shuttle_missing": {
+        "estimate": 0.06078339249625143,
+        "game_bootstrap_95_percent_interval": [
+          -0.3831208886028047,
+          0.5087153645199823
+        ],
+        "excludes_zero": false
+      },
+      "gamma_x_own_slot_share": {
+        "estimate": -0.04981319888869715,
+        "game_bootstrap_95_percent_interval": [
+          -0.2342914629937184,
+          0.15343381683234725
+        ],
+        "excludes_zero": false
+      },
+      "gamma_x_partner_dash_max_speed": {
+        "estimate": -0.0017192133830102204,
+        "game_bootstrap_95_percent_interval": [
+          -0.2974739107970289,
+          0.2876581546759239
+        ],
+        "excludes_zero": false
+      },
+      "gamma_x_partner_dash_max_speed_missing": {
+        "estimate": 0.2236589578256339,
+        "game_bootstrap_95_percent_interval": [
+          -0.032028227469306655,
+          0.4696268281474817
+        ],
+        "excludes_zero": false
+      },
+      "gamma_x_partner_dash_speed_1s": {
+        "estimate": -0.03226506407036292,
+        "game_bootstrap_95_percent_interval": [
+          -0.24897735966711443,
+          0.18936922642601758
+        ],
+        "excludes_zero": false
+      },
+      "gamma_x_partner_dash_speed_1s_missing": {
+        "estimate": 0.22365899459880126,
+        "game_bootstrap_95_percent_interval": [
+          -0.03202820063529693,
+          0.46962678499612
+        ],
+        "excludes_zero": false
+      },
+      "gamma_x_partner_combine_height": {
+        "estimate": 0.3189026116403669,
+        "game_bootstrap_95_percent_interval": [
+          -0.023059778923178315,
+          0.6729024604938905
+        ],
+        "excludes_zero": false
+      },
+      "gamma_x_partner_combine_weight": {
+        "estimate": -0.2745465991466587,
+        "game_bootstrap_95_percent_interval": [
+          -0.6498459405065771,
+          0.09059741708604696
+        ],
+        "excludes_zero": false
+      }
+    },
+    "prediction_check": {
+      "rmse_no_cell_effect": 1.935512898227826,
+      "rmse_gamma_only": 1.9336109790221556,
+      "rmse_gamma_plus_modulation": 1.9346212047129179,
+      "gamma_only_vs_nothing": {
+        "rmse_improvement": 0.0019019192056703993,
+        "game_bootstrap_95_percent_interval": [
+          1.1175603467439291e-05,
+          0.0038853152376893
+        ]
+      },
+      "modulation_vs_gamma_only": {
+        "rmse_improvement": -0.0010102256907622564,
+        "game_bootstrap_95_percent_interval": [
+          -0.0033598157763985725,
+          0.001192499768763503
+        ]
+      }
+    },
+    "shuffle_control_prediction_check": {
+      "rmse_no_cell_effect": 1.935512898227826,
+      "rmse_gamma_only": 1.9336109790221556,
+      "rmse_gamma_plus_modulation": 1.936009570309881,
+      "gamma_only_vs_nothing": {
+        "rmse_improvement": 0.0019019192056703993,
+        "game_bootstrap_95_percent_interval": [
+          1.1175603467439291e-05,
+          0.0038853152376893
+        ]
+      },
+      "modulation_vs_gamma_only": {
+        "rmse_improvement": -0.002398591287725349,
+        "game_bootstrap_95_percent_interval": [
+          -0.0037461581651155817,
+          -0.0011167985228956012
+        ]
+      }
+    }
+  },
+  "modulation_replicated_cells": {
+    "gamma_slope_sanity_check": {
+      "slope": 0.7308410568899677,
+      "expected_if_cells_replicate": 1.0
+    },
+    "regression": {
+      "intercept": {
+        "estimate": -0.008360698538483539,
+        "game_bootstrap_95_percent_interval": [
+          -0.08065438608974936,
+          0.07211360649664876
+        ],
+        "excludes_zero": false
+      },
+      "gamma": {
+        "estimate": 0.6377538552765633,
+        "game_bootstrap_95_percent_interval": [
+          0.24030224069630465,
+          1.0480722467358652
+        ],
+        "excludes_zero": true
+      },
+      "gamma_x_own_dash_max_speed": {
+        "estimate": 0.06476427384171433,
+        "game_bootstrap_95_percent_interval": [
+          -0.2733862916604778,
+          0.4272203566618878
+        ],
+        "excludes_zero": false
+      },
+      "gamma_x_own_dash_max_speed_missing": {
+        "estimate": -0.45013383627493303,
+        "game_bootstrap_95_percent_interval": [
+          -0.7954913467512144,
+          -0.0740931750545385
+        ],
+        "excludes_zero": true
+      },
+      "gamma_x_own_dash_speed_1s": {
+        "estimate": 0.06867901932947566,
+        "game_bootstrap_95_percent_interval": [
+          -0.24215318300074085,
+          0.3426213437811293
+        ],
+        "excludes_zero": false
+      },
+      "gamma_x_own_dash_speed_1s_missing": {
+        "estimate": -0.45013383817569935,
+        "game_bootstrap_95_percent_interval": [
+          -0.7954913521759224,
+          -0.07409317942237491
+        ],
+        "excludes_zero": true
+      },
+      "gamma_x_own_combine_height": {
+        "estimate": 0.29570070087483213,
+        "game_bootstrap_95_percent_interval": [
+          -0.21726423784352525,
+          0.7564296253860823
+        ],
+        "excludes_zero": false
+      },
+      "gamma_x_own_combine_weight": {
+        "estimate": -0.06977619951293007,
+        "game_bootstrap_95_percent_interval": [
+          -0.5356184242814639,
+          0.4463308773491371
+        ],
+        "excludes_zero": false
+      },
+      "gamma_x_own_three_cone": {
+        "estimate": 0.49913222329735196,
+        "game_bootstrap_95_percent_interval": [
+          -0.026113940692830174,
+          1.0058230277305478
+        ],
+        "excludes_zero": false
+      },
+      "gamma_x_own_three_cone_missing": {
+        "estimate": 0.12120568282587207,
+        "game_bootstrap_95_percent_interval": [
+          -0.4393763360392349,
+          0.627429657287412
+        ],
+        "excludes_zero": false
+      },
+      "gamma_x_own_short_shuttle": {
+        "estimate": -0.2877696271860111,
+        "game_bootstrap_95_percent_interval": [
+          -0.7208364323056448,
+          0.1535347298227326
+        ],
+        "excludes_zero": false
+      },
+      "gamma_x_own_short_shuttle_missing": {
+        "estimate": -0.007111091698561109,
+        "game_bootstrap_95_percent_interval": [
+          -0.49052744426501094,
+          0.5915069249980783
+        ],
+        "excludes_zero": false
+      },
+      "gamma_x_own_slot_share": {
+        "estimate": 0.010690522456574132,
+        "game_bootstrap_95_percent_interval": [
+          -0.2201722649893749,
+          0.2484443006163543
+        ],
+        "excludes_zero": false
+      },
+      "gamma_x_partner_dash_max_speed": {
+        "estimate": -0.0756380233628849,
+        "game_bootstrap_95_percent_interval": [
+          -0.43202849271641725,
+          0.28535403337886794
+        ],
+        "excludes_zero": false
+      },
+      "gamma_x_partner_dash_max_speed_missing": {
+        "estimate": 0.37356141416957694,
+        "game_bootstrap_95_percent_interval": [
+          0.03836095327522908,
+          0.6983886006174764
+        ],
+        "excludes_zero": true
+      },
+      "gamma_x_partner_dash_speed_1s": {
+        "estimate": -0.13726056251405294,
+        "game_bootstrap_95_percent_interval": [
+          -0.4050882230237431,
+          0.1118942782403221
+        ],
+        "excludes_zero": false
+      },
+      "gamma_x_partner_dash_speed_1s_missing": {
+        "estimate": 0.3735614316448449,
+        "game_bootstrap_95_percent_interval": [
+          0.03836094178913261,
+          0.6983886013327345
+        ],
+        "excludes_zero": true
+      },
+      "gamma_x_partner_combine_height": {
+        "estimate": 0.21442485688396734,
+        "game_bootstrap_95_percent_interval": [
+          -0.2631650986056564,
+          0.6560534549986922
+        ],
+        "excludes_zero": false
+      },
+      "gamma_x_partner_combine_weight": {
+        "estimate": -0.2568308683504398,
+        "game_bootstrap_95_percent_interval": [
+          -0.7608188828530136,
+          0.22860867878329405
+        ],
+        "excludes_zero": false
+      }
+    },
+    "prediction_check": {
+      "rmse_no_cell_effect": 2.137851182717268,
+      "rmse_gamma_only": 2.1205602724698944,
+      "rmse_gamma_plus_modulation": 2.1230760745665207,
+      "gamma_only_vs_nothing": {
+        "rmse_improvement": 0.017290910247373503,
+        "game_bootstrap_95_percent_interval": [
+          0.006691488799958689,
+          0.027701449123846842
+        ]
+      },
+      "modulation_vs_gamma_only": {
+        "rmse_improvement": -0.002515802096626274,
+        "game_bootstrap_95_percent_interval": [
+          -0.009858243177275261,
+          0.004864427298251782
+        ]
+      }
+    },
+    "shuffle_control_prediction_check": {
+      "rmse_no_cell_effect": 2.137851182717268,
+      "rmse_gamma_only": 2.1205602724698944,
+      "rmse_gamma_plus_modulation": 2.130577653790044,
+      "gamma_only_vs_nothing": {
+        "rmse_improvement": 0.017290910247373503,
+        "game_bootstrap_95_percent_interval": [
+          0.006691488799958689,
+          0.027701449123846842
+        ]
+      },
+      "modulation_vs_gamma_only": {
+        "rmse_improvement": -0.010017381320149621,
+        "game_bootstrap_95_percent_interval": [
+          -0.014855666401937983,
+          -0.0051428977126496975
+        ]
+      }
+    }
+  },
+  "optionality": {
+    "receivers_scored": 92,
+    "repertoire_size_split_half_reliability": 0.70385589766083,
+    "repertoire_size": {
+      "mean": 7.184782608695652,
+      "sd": 1.6302723282659262,
+      "parameters": {
+        "dash_max_speed": {
+          "n": 83,
+          "spearman": 0.001335553082817362,
+          "p_value": 0.9904392239702734
+        },
+        "dash_speed_1s": {
+          "n": 83,
+          "spearman": -0.02369944581919292,
+          "p_value": 0.8315862216029315
+        },
+        "combine_height": {
+          "n": 92,
+          "spearman": 0.044375786800187646,
+          "p_value": 0.6744671828665674
+        },
+        "combine_weight": {
+          "n": 92,
+          "spearman": 0.09365078576481557,
+          "p_value": 0.37457375114239394
+        },
+        "three_cone": {
+          "n": 31,
+          "spearman": -0.20942685707084255,
+          "p_value": 0.2581743489108573
+        },
+        "short_shuttle": {
+          "n": 38,
+          "spearman": -0.20541928623320876,
+          "p_value": 0.2160000114333862
+        },
+        "slot_share": {
+          "n": 92,
+          "spearman": 0.4194685546130948,
+          "p_value": 3.154041985141973e-05
+        }
+      }
+    },
+    "accessible_replicated_positive_cells": {
+      "mean": 7.423913043478261,
+      "sd": 2.27858494574875,
+      "parameters": {
+        "dash_max_speed": {
+          "n": 83,
+          "spearman": -0.4389802540737227,
+          "p_value": 3.303940010347071e-05
+        },
+        "dash_speed_1s": {
+          "n": 83,
+          "spearman": -0.18191619336400022,
+          "p_value": 0.09977072537609011
+        },
+        "combine_height": {
+          "n": 92,
+          "spearman": 0.44119220544046966,
+          "p_value": 1.0728444453036437e-05
+        },
+        "combine_weight": {
+          "n": 92,
+          "spearman": 0.5235285910990725,
+          "p_value": 8.56803823532126e-08
+        },
+        "three_cone": {
+          "n": 31,
+          "spearman": 0.2339670537086818,
+          "p_value": 0.20522274053413428
+        },
+        "short_shuttle": {
+          "n": 38,
+          "spearman": 0.14283882034459316,
+          "p_value": 0.39227278901698925
+        },
+        "slot_share": {
+          "n": 92,
+          "spearman": 0.3318203906138166,
+          "p_value": 0.0012324565835648107
+        }
+      }
+    },
+    "accessible_positive_magnitude_yards": {
+      "mean": 2.0641490714413484,
+      "sd": 0.8972235231292812,
+      "parameters": {
+        "dash_max_speed": {
+          "n": 83,
+          "spearman": -0.4305077982161332,
+          "p_value": 4.8572782222303866e-05
+        },
+        "dash_speed_1s": {
+          "n": 83,
+          "spearman": -0.17687135619109556,
+          "p_value": 0.10969266795014244
+        },
+        "combine_height": {
+          "n": 92,
+          "spearman": 0.444803761557113,
+          "p_value": 8.902634476763033e-06
+        },
+        "combine_weight": {
+          "n": 92,
+          "spearman": 0.5179473248121701,
+          "p_value": 1.2390130308852533e-07
+        },
+        "three_cone": {
+          "n": 31,
+          "spearman": 0.20140603063235335,
+          "p_value": 0.27726644326031014
+        },
+        "short_shuttle": {
+          "n": 38,
+          "spearman": 0.1214183363071751,
+          "p_value": 0.4677386404387577
+        },
+        "slot_share": {
+          "n": 92,
+          "spearman": 0.3224006657523377,
+          "p_value": 0.001723138530540744
+        }
+      }
+    },
+    "trait_modulated_magnitude_yards": {
+      "mean": 2.2044150999906815,
+      "sd": 1.554225989563185,
+      "parameters": {
+        "dash_max_speed": {
+          "n": 83,
+          "spearman": -0.45623848830698416,
+          "p_value": 1.4590366874675216e-05
+        },
+        "dash_speed_1s": {
+          "n": 83,
+          "spearman": -0.024075774673043452,
+          "p_value": 0.8289522082052664
+        },
+        "combine_height": {
+          "n": 92,
+          "spearman": 0.7451565480739086,
+          "p_value": 1.6312298474058633e-17
+        },
+        "combine_weight": {
+          "n": 92,
+          "spearman": 0.6953143841281508,
+          "p_value": 1.4659598572611078e-14
+        },
+        "three_cone": {
+          "n": 31,
+          "spearman": 0.6721885474890308,
+          "p_value": 3.45164062921978e-05
+        },
+        "short_shuttle": {
+          "n": 38,
+          "spearman": -0.02146534609859652,
+          "p_value": 0.8982157093979704
+        },
+        "slot_share": {
+          "n": 92,
+          "spearman": 0.2106869287794954,
+          "p_value": 0.04381083965252109
+        }
+      }
+    },
+    "top_10_by_accessible_magnitude": [
+      {
+        "nfl_id": "56040",
+        "nfl_position": "TE",
+        "route_plays": 377,
+        "repertoire_size": 8,
+        "accessible_replicated_positive_cells": 11,
+        "accessible_positive_magnitude_yards": 3.431,
+        "trait_modulated_magnitude_yards": 3.811
+      },
+      {
+        "nfl_id": "55958",
+        "nfl_position": "TE",
+        "route_plays": 466,
+        "repertoire_size": 9,
+        "accessible_replicated_positive_cells": 11,
+        "accessible_positive_magnitude_yards": 3.431,
+        "trait_modulated_magnitude_yards": 5.89
+      },
+      {
+        "nfl_id": "58284",
+        "nfl_position": "WR",
+        "route_plays": 197,
+        "repertoire_size": 9,
+        "accessible_replicated_positive_cells": 11,
+        "accessible_positive_magnitude_yards": 3.431,
+        "trait_modulated_magnitude_yards": 2.564
+      },
+      {
+        "nfl_id": "57174",
+        "nfl_position": "TE",
+        "route_plays": 193,
+        "repertoire_size": 8,
+        "accessible_replicated_positive_cells": 11,
+        "accessible_positive_magnitude_yards": 3.431,
+        "trait_modulated_magnitude_yards": 3.235
+      },
+      {
+        "nfl_id": "58251",
+        "nfl_position": "TE",
+        "route_plays": 166,
+        "repertoire_size": 9,
+        "accessible_replicated_positive_cells": 11,
+        "accessible_positive_magnitude_yards": 3.431,
+        "trait_modulated_magnitude_yards": 3.824
+      },
+      {
+        "nfl_id": "57221",
+        "nfl_position": "WR",
+        "route_plays": 323,
+        "repertoire_size": 9,
+        "accessible_replicated_positive_cells": 11,
+        "accessible_positive_magnitude_yards": 3.431,
+        "trait_modulated_magnitude_yards": 2.605
+      },
+      {
+        "nfl_id": "57222",
+        "nfl_position": "TE",
+        "route_plays": 520,
+        "repertoire_size": 9,
+        "accessible_replicated_positive_cells": 11,
+        "accessible_positive_magnitude_yards": 3.431,
+        "trait_modulated_magnitude_yards": 3.157
+      },
+      {
+        "nfl_id": "56062",
+        "nfl_position": "TE",
+        "route_plays": 538,
+        "repertoire_size": 8,
+        "accessible_replicated_positive_cells": 11,
+        "accessible_positive_magnitude_yards": 3.431,
+        "trait_modulated_magnitude_yards": 4.88
+      },
+      {
+        "nfl_id": "57228",
+        "nfl_position": "TE",
+        "route_plays": 745,
+        "repertoire_size": 9,
+        "accessible_replicated_positive_cells": 11,
+        "accessible_positive_magnitude_yards": 3.431,
+        "trait_modulated_magnitude_yards": 7.598
+      },
+      {
+        "nfl_id": "57242",
+        "nfl_position": "TE",
+        "route_plays": 525,
+        "repertoire_size": 8,
+        "accessible_replicated_positive_cells": 11,
+        "accessible_positive_magnitude_yards": 3.431,
+        "trait_modulated_magnitude_yards": 4.589
+      }
+    ]
+  }
+}

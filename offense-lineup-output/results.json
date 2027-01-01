@@ -1,0 +1,913 @@
+{
+  "description": "Exploratory observational 11-player offense study; not a causal or deployment-ready lineup recommender. 2025 data were previously inspected.",
+  "selection": "Regular-season, non-nullified offensive plays with valid EPA and formation, at least one competition-cohort WR, TE, guard, tackle or center with Combine tracking, and 11 distinct nflverse offensive participants.",
+  "join_counts": {
+    "candidate_plays": 72822,
+    "unmatched_play": 0,
+    "possession_mismatch": 0,
+    "invalid_lineup": 12,
+    "cohort_players_missing_from_lineup": 51,
+    "incomplete_player_tracking": 538,
+    "valid_plays": 72221
+  },
+  "tracking_quality": {
+    "coverage": {
+      "WR": {
+        "cohort_players": 106,
+        "players_with_valid_attempt": 106,
+        "drill_type": "SKILL_DRILLS_WR",
+        "drill_name": "SLANT_ROUTE_LEFT"
+      },
+      "TE": {
+        "cohort_players": 42,
+        "players_with_valid_attempt": 41,
+        "drill_type": "SKILL_DRILLS_TE",
+        "drill_name": "FLAT_ROUTE_LEFT"
+      },
+      "G": {
+        "cohort_players": 51,
+        "players_with_valid_attempt": 50,
+        "drill_type": "SKILL_DRILLS_OL",
+        "drill_name": "FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE"
+      },
+      "T": {
+        "cohort_players": 50,
+        "players_with_valid_attempt": 50,
+        "drill_type": "SKILL_DRILLS_OL",
+        "drill_name": "FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE"
+      },
+      "C": {
+        "cohort_players": 20,
+        "players_with_valid_attempt": 20,
+        "drill_type": "SKILL_DRILLS_OL",
+        "drill_name": "FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE"
+      }
+    },
+    "valid_attempts": 270,
+    "skipped_attempts": 0
+  },
+  "sample": {
+    "2023": {
+      "plays": 18273,
+      "games": 264,
+      "teams": 30,
+      "lineups": 5843,
+      "lineup_formations": 8119,
+      "formations": {
+        "SHOTGUN": 11029,
+        "SINGLEBACK": 3579,
+        "EMPTY": 1585,
+        "PISTOL": 1083,
+        "I_FORM": 768,
+        "JUMBO": 162,
+        "WILDCAT": 67
+      },
+      "plays_with_tracked_group": {
+        "WR": 7104,
+        "TE": 932,
+        "OL": 13861
+      },
+      "missing_group_traits_when_group_present": {
+        "WR_speed_p90": 0,
+        "WR_accel_p90": 0,
+        "WR_initial_speed_change": 0,
+        "WR_turn_rate_p90": 0,
+        "WR_forty": 1482,
+        "WR_ten_yd_split": 1482,
+        "WR_combine_height": 0,
+        "WR_combine_weight": 0,
+        "TE_speed_p90": 0,
+        "TE_accel_p90": 0,
+        "TE_initial_speed_change": 0,
+        "TE_turn_rate_p90": 0,
+        "TE_forty": 12,
+        "TE_ten_yd_split": 12,
+        "TE_combine_height": 0,
+        "TE_combine_weight": 0,
+        "OL_speed_p90": 0,
+        "OL_accel_p90": 0,
+        "OL_initial_speed_change": 0,
+        "OL_turn_rate_p90": 0,
+        "OL_forty": 2136,
+        "OL_ten_yd_split": 2136,
+        "OL_combine_height": 0,
+        "OL_combine_weight": 0
+      }
+    },
+    "2024": {
+      "plays": 24217,
+      "games": 272,
+      "teams": 31,
+      "lineups": 7749,
+      "lineup_formations": 10810,
+      "formations": {
+        "SHOTGUN": 13837,
+        "SINGLEBACK": 5261,
+        "EMPTY": 2010,
+        "PISTOL": 1556,
+        "I_FORM": 1236,
+        "JUMBO": 257,
+        "WILDCAT": 60
+      },
+      "plays_with_tracked_group": {
+        "WR": 10238,
+        "TE": 2652,
+        "OL": 20096
+      },
+      "missing_group_traits_when_group_present": {
+        "WR_speed_p90": 0,
+        "WR_accel_p90": 0,
+        "WR_initial_speed_change": 0,
+        "WR_turn_rate_p90": 0,
+        "WR_forty": 945,
+        "WR_ten_yd_split": 945,
+        "WR_combine_height": 0,
+        "WR_combine_weight": 0,
+        "TE_speed_p90": 0,
+        "TE_accel_p90": 0,
+        "TE_initial_speed_change": 0,
+        "TE_turn_rate_p90": 0,
+        "TE_forty": 202,
+        "TE_ten_yd_split": 202,
+        "TE_combine_height": 0,
+        "TE_combine_weight": 0,
+        "OL_speed_p90": 0,
+        "OL_accel_p90": 0,
+        "OL_initial_speed_change": 0,
+        "OL_turn_rate_p90": 0,
+        "OL_forty": 2720,
+        "OL_ten_yd_split": 2720,
+        "OL_combine_height": 0,
+        "OL_combine_weight": 0
+      }
+    },
+    "2025": {
+      "plays": 29731,
+      "games": 272,
+      "teams": 32,
+      "lineups": 9813,
+      "lineup_formations": 13503,
+      "formations": {
+        "SHOTGUN": 16694,
+        "SINGLEBACK": 7153,
+        "I_FORM": 1979,
+        "EMPTY": 1945,
+        "PISTOL": 1471,
+        "JUMBO": 380,
+        "WILDCAT": 109
+      },
+      "plays_with_tracked_group": {
+        "WR": 11643,
+        "TE": 3906,
+        "OL": 26907
+      },
+      "missing_group_traits_when_group_present": {
+        "WR_speed_p90": 0,
+        "WR_accel_p90": 0,
+        "WR_initial_speed_change": 0,
+        "WR_turn_rate_p90": 0,
+        "WR_forty": 887,
+        "WR_ten_yd_split": 887,
+        "WR_combine_height": 0,
+        "WR_combine_weight": 0,
+        "TE_speed_p90": 0,
+        "TE_accel_p90": 0,
+        "TE_initial_speed_change": 0,
+        "TE_turn_rate_p90": 0,
+        "TE_forty": 1064,
+        "TE_ten_yd_split": 1064,
+        "TE_combine_height": 0,
+        "TE_combine_weight": 0,
+        "OL_speed_p90": 0,
+        "OL_accel_p90": 0,
+        "OL_initial_speed_change": 0,
+        "OL_turn_rate_p90": 0,
+        "OL_forty": 3817,
+        "OL_ten_yd_split": 3817,
+        "OL_combine_height": 0,
+        "OL_combine_weight": 0
+      }
+    }
+  },
+  "split": {
+    "train_for_tuning": 2023,
+    "tune": 2024,
+    "refit": [
+      2023,
+      2024
+    ],
+    "test": 2025
+  },
+  "models": {
+    "context": {
+      "selected_alpha": 1000.0,
+      "validation_rmse_by_alpha": {
+        "1.0": 1.4689220107678176,
+        "10.0": 1.468412031814144,
+        "100.0": 1.4667177568849792,
+        "1000.0": 1.4654439106949004
+      },
+      "test": {
+        "plays": 29731,
+        "rmse": 1.4546494641675025,
+        "mae": 1.0066989060068414,
+        "mean_prediction": -0.06720969700648585,
+        "mean_outcome": -0.03827805154628327
+      }
+    },
+    "individual": {
+      "selected_alpha": 1000.0,
+      "validation_rmse_by_alpha": {
+        "1.0": 1.6739189106792722,
+        "10.0": 1.535683799016566,
+        "100.0": 1.477686811748109,
+        "1000.0": 1.4658779018866348
+      },
+      "test": {
+        "plays": 29731,
+        "rmse": 1.4553737557585935,
+        "mae": 1.0087694232866995,
+        "mean_prediction": -0.054981116353391826,
+        "mean_outcome": -0.03827805154628327
+      }
+    },
+    "individual_traits": {
+      "selected_alpha": 1000.0,
+      "validation_rmse_by_alpha": {
+        "1.0": 1.7357082803442838,
+        "10.0": 1.5716999045191915,
+        "100.0": 1.4998604194379814,
+        "1000.0": 1.4733811398057153
+      },
+      "test": {
+        "plays": 29731,
+        "rmse": 1.4556551694173911,
+        "mae": 1.0082143883218324,
+        "mean_prediction": -0.06184637989169428,
+        "mean_outcome": -0.03827805154628327
+      }
+    },
+    "strategy": {
+      "selected_alpha": 1000.0,
+      "validation_rmse_by_alpha": {
+        "1.0": 1.8386078637574792,
+        "10.0": 1.6108932300411514,
+        "100.0": 1.5041769480122023,
+        "1000.0": 1.473297436451391
+      },
+      "test": {
+        "plays": 29731,
+        "rmse": 1.4562430910258786,
+        "mae": 1.0087316514333549,
+        "mean_prediction": -0.06231139607278486,
+        "mean_outcome": -0.03827805154628327
+      }
+    },
+    "traits_interaction": {
+      "selected_alpha": 1000.0,
+      "validation_rmse_by_alpha": {
+        "1.0": 1.9152247265747278,
+        "10.0": 1.6312952702583259,
+        "100.0": 1.5057237310761433,
+        "1000.0": 1.4736977888890335
+      },
+      "test": {
+        "plays": 29731,
+        "rmse": 1.4574791119026294,
+        "mae": 1.0091640415834402,
+        "mean_prediction": -0.06250142573041947,
+        "mean_outcome": -0.03827805154628327
+      }
+    },
+    "lineup": {
+      "selected_alpha": 1000.0,
+      "validation_rmse_by_alpha": {
+        "1.0": 1.8143030080424087,
+        "10.0": 1.6228190696536346,
+        "100.0": 1.5052384709978985,
+        "1000.0": 1.4736923611577208
+      },
+      "test": {
+        "plays": 29731,
+        "rmse": 1.4574799722460672,
+        "mae": 1.0091424541058769,
+        "mean_prediction": -0.06264861437606226,
+        "mean_outcome": -0.03827805154628327
+      }
+    }
+  },
+  "test_by_lineup_group": {
+    "known_lineup_formation": {
+      "plays": 194,
+      "lineups": 26,
+      "games": 18,
+      "models": {
+        "context": {
+          "plays": 194,
+          "rmse": 1.399409150632247,
+          "mae": 0.9688014577085158,
+          "mean_prediction": -0.01796241371520532,
+          "mean_outcome": -0.03782079123217392
+        },
+        "individual": {
+          "plays": 194,
+          "rmse": 1.3994892114893982,
+          "mae": 0.9728491730142129,
+          "mean_prediction": 0.04033433061906008,
+          "mean_outcome": -0.03782079123217392
+        },
+        "individual_traits": {
+          "plays": 194,
+          "rmse": 1.401104368463308,
+          "mae": 0.9744704194919771,
+          "mean_prediction": 0.05858237358053704,
+          "mean_outcome": -0.03782079123217392
+        },
+        "strategy": {
+          "plays": 194,
+          "rmse": 1.399460829491644,
+          "mae": 0.9744925739873032,
+          "mean_prediction": 0.060977653370654715,
+          "mean_outcome": -0.03782079123217392
+        },
+        "traits_interaction": {
+          "plays": 194,
+          "rmse": 1.398527250860511,
+          "mae": 0.9739349062826038,
+          "mean_prediction": 0.05837679131784206,
+          "mean_outcome": -0.03782079123217392
+        },
+        "lineup": {
+          "plays": 194,
+          "rmse": 1.3988747392251715,
+          "mae": 0.974128884413603,
+          "mean_prediction": 0.05792396481278279,
+          "mean_outcome": -0.03782079123217392
+        }
+      }
+    },
+    "known_lineup_new_formation": {
+      "plays": 58,
+      "lineups": 23,
+      "games": 17,
+      "models": {
+        "context": {
+          "plays": 58,
+          "rmse": 1.674148835709573,
+          "mae": 1.1395763109885295,
+          "mean_prediction": 0.03284521978333941,
+          "mean_outcome": 0.19166960620400808
+        },
+        "individual": {
+          "plays": 58,
+          "rmse": 1.6715472349714335,
+          "mae": 1.148076053176634,
+          "mean_prediction": 0.10510338074759111,
+          "mean_outcome": 0.19166960620400808
+        },
+        "individual_traits": {
+          "plays": 58,
+          "rmse": 1.6712631668225302,
+          "mae": 1.1497162770782408,
+          "mean_prediction": 0.11902837585805087,
+          "mean_outcome": 0.19166960620400808
+        },
+        "strategy": {
+          "plays": 58,
+          "rmse": 1.6762099432164312,
+          "mae": 1.1509695672878946,
+          "mean_prediction": 0.12236663899917383,
+          "mean_outcome": 0.19166960620400808
+        },
+        "traits_interaction": {
+          "plays": 58,
+          "rmse": 1.6569479615942164,
+          "mae": 1.1386886160634433,
+          "mean_prediction": 0.1385364535124743,
+          "mean_outcome": 0.19166960620400808
+        },
+        "lineup": {
+          "plays": 58,
+          "rmse": 1.6569135462984663,
+          "mae": 1.1386480884922965,
+          "mean_prediction": 0.1384375237622376,
+          "mean_outcome": 0.19166960620400808
+        }
+      }
+    },
+    "new_lineup_known_players": {
+      "plays": 5346,
+      "lineups": 1591,
+      "games": 184,
+      "models": {
+        "context": {
+          "plays": 5346,
+          "rmse": 1.4270714609925663,
+          "mae": 1.0127060258400187,
+          "mean_prediction": -0.029218382338878458,
+          "mean_outcome": 0.044507606376915324
+        },
+        "individual": {
+          "plays": 5346,
+          "rmse": 1.4277004837618985,
+          "mae": 1.0191919378790493,
+          "mean_prediction": 0.020461119875533795,
+          "mean_outcome": 0.044507606376915324
+        },
+        "individual_traits": {
+          "plays": 5346,
+          "rmse": 1.4280431011364418,
+          "mae": 1.0213866888758947,
+          "mean_prediction": 0.036685642510039564,
+          "mean_outcome": 0.044507606376915324
+        },
+        "strategy": {
+          "plays": 5346,
+          "rmse": 1.4298980651350905,
+          "mae": 1.0239751349986466,
+          "mean_prediction": 0.04490267958286641,
+          "mean_outcome": 0.044507606376915324
+        },
+        "traits_interaction": {
+          "plays": 5346,
+          "rmse": 1.4299783904279042,
+          "mae": 1.0235184506068848,
+          "mean_prediction": 0.04530634576834732,
+          "mean_outcome": 0.044507606376915324
+        },
+        "lineup": {
+          "plays": 5346,
+          "rmse": 1.4299593711549567,
+          "mae": 1.023446650745955,
+          "mean_prediction": 0.04479596559120623,
+          "mean_outcome": 0.044507606376915324
+        }
+      }
+    },
+    "new_lineup_new_player": {
+      "plays": 24133,
+      "lineups": 8186,
+      "games": 272,
+      "models": {
+        "context": {
+          "plays": 24133,
+          "rmse": 1.4605570025082142,
+          "mae": 1.005353493204984,
+          "mean_prediction": -0.07626197920701407,
+          "mean_outcome": -0.0571732489899444
+        },
+        "individual": {
+          "plays": 24133,
+          "rmse": 1.4613160856432963,
+          "mae": 1.006414555719822,
+          "mean_prediction": -0.07284422050224812,
+          "mean_outcome": -0.0571732489899444
+        },
+        "individual_traits": {
+          "plays": 24133,
+          "rmse": 1.4615755565664434,
+          "mae": 1.0052276109482403,
+          "mean_prediction": -0.0850762355153949,
+          "mean_outcome": -0.0571732489899444
+        },
+        "strategy": {
+          "plays": 24133,
+          "rmse": 1.4618943262217985,
+          "mae": 1.0052882717774863,
+          "mean_prediction": -0.08749665485044668,
+          "mean_outcome": -0.0571732489899444
+        },
+        "traits_interaction": {
+          "plays": 24133,
+          "rmse": 1.4634535378628653,
+          "mae": 1.005956125298237,
+          "mean_prediction": -0.08783813967132435,
+          "mean_outcome": -0.0571732489899444
+        },
+        "lineup": {
+          "plays": 24133,
+          "rmse": 1.4634561341009273,
+          "mae": 1.0059439736222247,
+          "mean_prediction": -0.08790253228430717,
+          "mean_outcome": -0.0571732489899444
+        }
+      }
+    }
+  },
+  "test_by_formation": {
+    "EMPTY": {
+      "plays": 1945,
+      "lineups": 1298,
+      "games": 269,
+      "models": {
+        "context": {
+          "plays": 1945,
+          "rmse": 1.7423312370115795,
+          "mae": 1.2695040897640923,
+          "mean_prediction": -0.06848892745950264,
+          "mean_outcome": 0.014820487294976472
+        },
+        "individual": {
+          "plays": 1945,
+          "rmse": 1.7402374097184752,
+          "mae": 1.2707175967023132,
+          "mean_prediction": -0.04496457704623809,
+          "mean_outcome": 0.014820487294976472
+        },
+        "individual_traits": {
+          "plays": 1945,
+          "rmse": 1.7390455311620245,
+          "mae": 1.2689258092918527,
+          "mean_prediction": -0.054509622695342125,
+          "mean_outcome": 0.014820487294976472
+        },
+        "strategy": {
+          "plays": 1945,
+          "rmse": 1.7398403906618964,
+          "mae": 1.2688930650940786,
+          "mean_prediction": -0.06078689522114891,
+          "mean_outcome": 0.014820487294976472
+        },
+        "traits_interaction": {
+          "plays": 1945,
+          "rmse": 1.7433388319087522,
+          "mae": 1.2719130302977573,
+          "mean_prediction": -0.06597496034246284,
+          "mean_outcome": 0.014820487294976472
+        },
+        "lineup": {
+          "plays": 1945,
+          "rmse": 1.7433295206563952,
+          "mae": 1.271887067421263,
+          "mean_prediction": -0.06609173966915503,
+          "mean_outcome": 0.014820487294976472
+        }
+      }
+    },
+    "I_FORM": {
+      "plays": 1979,
+      "lineups": 1290,
+      "games": 258,
+      "models": {
+        "context": {
+          "plays": 1979,
+          "rmse": 1.2801835193129598,
+          "mae": 0.8540566941904792,
+          "mean_prediction": -0.06532221471272931,
+          "mean_outcome": -0.04177133584316328
+        },
+        "individual": {
+          "plays": 1979,
+          "rmse": 1.2815851427788616,
+          "mae": 0.8570480857866357,
+          "mean_prediction": -0.06365665464433404,
+          "mean_outcome": -0.04177133584316328
+        },
+        "individual_traits": {
+          "plays": 1979,
+          "rmse": 1.2834039441460876,
+          "mae": 0.8580203523267342,
+          "mean_prediction": -0.06795551707554146,
+          "mean_outcome": -0.04177133584316328
+        },
+        "strategy": {
+          "plays": 1979,
+          "rmse": 1.2825023502714674,
+          "mae": 0.8555145655180285,
+          "mean_prediction": -0.07367914320966967,
+          "mean_outcome": -0.04177133584316328
+        },
+        "traits_interaction": {
+          "plays": 1979,
+          "rmse": 1.2804098558699175,
+          "mae": 0.8548724322119163,
+          "mean_prediction": -0.07953448181720518,
+          "mean_outcome": -0.04177133584316328
+        },
+        "lineup": {
+          "plays": 1979,
+          "rmse": 1.2804147589335357,
+          "mae": 0.8548563880979196,
+          "mean_prediction": -0.07953287191549087,
+          "mean_outcome": -0.04177133584316328
+        }
+      }
+    },
+    "JUMBO": {
+      "plays": 380,
+      "lineups": 294,
+      "games": 173,
+      "models": {
+        "context": {
+          "plays": 380,
+          "rmse": 1.4559378495059425,
+          "mae": 0.9810767975947023,
+          "mean_prediction": -0.01798717464855782,
+          "mean_outcome": -0.017969601090358965
+        },
+        "individual": {
+          "plays": 380,
+          "rmse": 1.4533972654899092,
+          "mae": 0.9764648473749398,
+          "mean_prediction": -0.004997808440938132,
+          "mean_outcome": -0.017969601090358965
+        },
+        "individual_traits": {
+          "plays": 380,
+          "rmse": 1.4558939772301225,
+          "mae": 0.9768716552702262,
+          "mean_prediction": -0.009343989875290757,
+          "mean_outcome": -0.017969601090358965
+        },
+        "strategy": {
+          "plays": 380,
+          "rmse": 1.4525394284629007,
+          "mae": 0.9733451823878145,
+          "mean_prediction": -0.015675622924143432,
+          "mean_outcome": -0.017969601090358965
+        },
+        "traits_interaction": {
+          "plays": 380,
+          "rmse": 1.4795273584148987,
+          "mae": 0.9792343024762948,
+          "mean_prediction": 0.0486812775504982,
+          "mean_outcome": -0.017969601090358965
+        },
+        "lineup": {
+          "plays": 380,
+          "rmse": 1.4795358913766106,
+          "mae": 0.9792468733947912,
+          "mean_prediction": 0.04852639533357625,
+          "mean_outcome": -0.017969601090358965
+        }
+      }
+    },
+    "PISTOL": {
+      "plays": 1471,
+      "lineups": 986,
+      "games": 241,
+      "models": {
+        "context": {
+          "plays": 1471,
+          "rmse": 1.28067428151331,
+          "mae": 0.8245980884931277,
+          "mean_prediction": -0.07017528552454529,
+          "mean_outcome": -0.07379841168634158
+        },
+        "individual": {
+          "plays": 1471,
+          "rmse": 1.2820361904035589,
+          "mae": 0.8262250987384875,
+          "mean_prediction": -0.06488540410007777,
+          "mean_outcome": -0.07379841168634158
+        },
+        "individual_traits": {
+          "plays": 1471,
+          "rmse": 1.2826653279259093,
+          "mae": 0.8287890216501068,
+          "mean_prediction": -0.06254118056166111,
+          "mean_outcome": -0.07379841168634158
+        },
+        "strategy": {
+          "plays": 1471,
+          "rmse": 1.2831036992822153,
+          "mae": 0.8292477583241309,
+          "mean_prediction": -0.07725551612868772,
+          "mean_outcome": -0.07379841168634158
+        },
+        "traits_interaction": {
+          "plays": 1471,
+          "rmse": 1.285048243566571,
+          "mae": 0.8282984907801308,
+          "mean_prediction": -0.08097177813208037,
+          "mean_outcome": -0.07379841168634158
+        },
+        "lineup": {
+          "plays": 1471,
+          "rmse": 1.285041160203574,
+          "mae": 0.8282469419877581,
+          "mean_prediction": -0.08123065507376129,
+          "mean_outcome": -0.07379841168634158
+        }
+      }
+    },
+    "SHOTGUN": {
+      "plays": 16694,
+      "lineups": 5850,
+      "games": 272,
+      "models": {
+        "context": {
+          "plays": 16694,
+          "rmse": 1.5517818200611893,
+          "mae": 1.102140217596149,
+          "mean_prediction": -0.07539755575555088,
+          "mean_outcome": -0.05316849617642942
+        },
+        "individual": {
+          "plays": 16694,
+          "rmse": 1.5527941147929136,
+          "mae": 1.104813188269933,
+          "mean_prediction": -0.06012824244722586,
+          "mean_outcome": -0.05316849617642942
+        },
+        "individual_traits": {
+          "plays": 16694,
+          "rmse": 1.5527284056769108,
+          "mae": 1.1035370791962045,
+          "mean_prediction": -0.06869082597547337,
+          "mean_outcome": -0.05316849617642942
+        },
+        "strategy": {
+          "plays": 16694,
+          "rmse": 1.5538252113090671,
+          "mae": 1.1047915535344017,
+          "mean_prediction": -0.06841078778075875,
+          "mean_outcome": -0.05316849617642942
+        },
+        "traits_interaction": {
+          "plays": 16694,
+          "rmse": 1.5544250212135244,
+          "mae": 1.1051746411047247,
+          "mean_prediction": -0.06767729127328014,
+          "mean_outcome": -0.05316849617642942
+        },
+        "lineup": {
+          "plays": 16694,
+          "rmse": 1.5544263956510986,
+          "mae": 1.1051522764487542,
+          "mean_prediction": -0.06788066818434968,
+          "mean_outcome": -0.05316849617642942
+        }
+      }
+    },
+    "SINGLEBACK": {
+      "plays": 7153,
+      "lineups": 3698,
+      "games": 272,
+      "models": {
+        "context": {
+          "plays": 7153,
+          "rmse": 1.1846220137439594,
+          "mae": 0.7908759863281917,
+          "mean_prediction": -0.0508414162486554,
+          "mean_outcome": -0.012371129296137385
+        },
+        "individual": {
+          "plays": 7153,
+          "rmse": 1.1855586576967934,
+          "mae": 0.7919702246244217,
+          "mean_prediction": -0.044091491989738,
+          "mean_outcome": -0.012371129296137385
+        },
+        "individual_traits": {
+          "plays": 7153,
+          "rmse": 1.186700354685295,
+          "mae": 0.7922328773916402,
+          "mean_prediction": -0.04913472975088723,
+          "mean_outcome": -0.012371129296137385
+        },
+        "strategy": {
+          "plays": 7153,
+          "rmse": 1.1863281989858179,
+          "mae": 0.792179266035586,
+          "mean_prediction": -0.04492979588057602,
+          "mean_outcome": -0.012371129296137385
+        },
+        "traits_interaction": {
+          "plays": 7153,
+          "rmse": 1.187550571106215,
+          "mae": 0.7920607969675959,
+          "mean_prediction": -0.04909825436361829,
+          "mean_outcome": -0.012371129296137385
+        },
+        "lineup": {
+          "plays": 7153,
+          "rmse": 1.1875555948054273,
+          "mae": 0.7920461203817772,
+          "mean_prediction": -0.04914189245730165,
+          "mean_outcome": -0.012371129296137385
+        }
+      }
+    },
+    "WILDCAT": {
+      "plays": 109,
+      "lineups": 87,
+      "games": 81,
+      "models": {
+        "context": {
+          "plays": 109,
+          "rmse": 1.6793508690562757,
+          "mae": 1.1811360374334317,
+          "mean_prediction": -0.0303619935022964,
+          "mean_outcome": 0.06666376469606607
+        },
+        "individual": {
+          "plays": 109,
+          "rmse": 1.6768113131111462,
+          "mae": 1.1828595634455974,
+          "mean_prediction": -0.04310119404832035,
+          "mean_outcome": 0.06666376469606607
+        },
+        "individual_traits": {
+          "plays": 109,
+          "rmse": 1.6825154359851104,
+          "mae": 1.1879756966541697,
+          "mean_prediction": -0.041425436913421446,
+          "mean_outcome": 0.06666376469606607
+        },
+        "strategy": {
+          "plays": 109,
+          "rmse": 1.686837104431286,
+          "mae": 1.1926356471458226,
+          "mean_prediction": -0.05051797193279978,
+          "mean_outcome": 0.06666376469606607
+        },
+        "traits_interaction": {
+          "plays": 109,
+          "rmse": 1.6995440460878024,
+          "mae": 1.209727328905421,
+          "mean_prediction": 0.08353452415999277,
+          "mean_outcome": 0.06666376469606607
+        },
+        "lineup": {
+          "plays": 109,
+          "rmse": 1.6994721479039143,
+          "mae": 1.209633937259761,
+          "mean_prediction": 0.08348741253130533,
+          "mean_outcome": 0.06666376469606607
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "physical_traits_vs_individual": {
+      "rmse_improvement": -0.0002814136587976357,
+      "game_bootstrap_95_percent_interval": [
+        -0.0011535202622714735,
+        0.0006199431760918247
+      ],
+      "lineup_bootstrap_95_percent_interval": [
+        -0.0010488685044142132,
+        0.0005097172841150962
+      ],
+      "positive_favors": "individual_traits"
+    },
+    "strategy_vs_individual_traits": {
+      "rmse_improvement": -0.0005879216084874184,
+      "game_bootstrap_95_percent_interval": [
+        -0.0010547524354969306,
+        -0.00012823517937553635
+      ],
+      "lineup_bootstrap_95_percent_interval": [
+        -0.0010428499576773166,
+        -0.00013962640249346502
+      ],
+      "positive_favors": "strategy"
+    },
+    "physical_interactions_vs_strategy": {
+      "rmse_improvement": -0.0012360208767507874,
+      "game_bootstrap_95_percent_interval": [
+        -0.002011144214638788,
+        -0.00044659083782450646
+      ],
+      "lineup_bootstrap_95_percent_interval": [
+        -0.0019772886999983087,
+        -0.00046179744693509756
+      ],
+      "positive_favors": "traits_interaction"
+    },
+    "lineup_vs_physical_interactions": {
+      "rmse_improvement": -8.603434378251507e-07,
+      "game_bootstrap_95_percent_interval": [
+        -1.4181527379725223e-05,
+        1.256553687506434e-05
+      ],
+      "lineup_bootstrap_95_percent_interval": [
+        -1.2402753346751894e-05,
+        1.083239936243707e-05
+      ],
+      "positive_favors": "lineup"
+    },
+    "lineup_vs_individual_traits": {
+      "rmse_improvement": -0.001824802828676031,
+      "game_bootstrap_95_percent_interval": [
+        -0.0027884384667594742,
+        -0.0008741599636261428
+      ],
+      "lineup_bootstrap_95_percent_interval": [
+        -0.0027167714643070496,
+        -0.000907883966464574
+      ],
+      "positive_favors": "lineup"
+    }
+  },
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 2027,
+    "units": [
+      "game",
+      "11-player lineup"
+    ],
+    "caveat": "Each interval resamples one type of cluster, not all dependencies among teams, players and games; model fitting is not repeated."
+  }
+}

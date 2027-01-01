@@ -1,0 +1,151 @@
+{
+  "description": "Adjacent offensive-line pairs identified from snap positions. Synergy via the corrected pair method; partner-trait test via grouped CV by game. Observational.",
+  "adjacency_rule": {
+    "max_lateral_gap_yards": 2.4,
+    "max_depth_gap_yards": 1.5
+  },
+  "spacing": {
+    "lineman_pairs_on_same_line": 33267,
+    "share_adjacent": 0.40974539333273213,
+    "histogram_half_yard_bins": {
+      "0.0": 3,
+      "0.5": 72,
+      "1.0": 3933,
+      "1.5": 9205,
+      "2.0": 476,
+      "2.5": 2837,
+      "3.0": 7378,
+      "3.5": 717,
+      "4.0": 1372,
+      "4.5": 3307,
+      "5.0": 670,
+      "5.5": 908
+    }
+  },
+  "adjacent_pair_plays": 13631,
+  "pair_synergy": {
+    "adjacent_pair_seasons_any": 80,
+    "identifiable_pair_seasons": 12,
+    "effect_sd": 0.1100438173443284,
+    "reliability": {
+      "pair_seasons_with_both_halves": 7,
+      "odd_even_correlation": null
+    },
+    "trait_associations": {
+      "dash_max_speed_abs_difference": {
+        "pairs": 11,
+        "spearman": 0.2277910237891026,
+        "p_value": 0.5005338307078095
+      },
+      "dash_max_speed_mean": {
+        "pairs": 11,
+        "spearman": -0.4282471247235129,
+        "p_value": 0.18882538124851936
+      },
+      "dash_speed_1s_abs_difference": {
+        "pairs": 11,
+        "spearman": -0.009111640951564104,
+        "p_value": 0.9787882460225
+      },
+      "dash_speed_1s_mean": {
+        "pairs": 11,
+        "spearman": -0.692484712318872,
+        "p_value": 0.018189172060845447
+      },
+      "combine_height_abs_difference": {
+        "pairs": 12,
+        "spearman": 0.09426479189556485,
+        "p_value": 0.7707468015755512
+      },
+      "combine_height_mean": {
+        "pairs": 12,
+        "spearman": -0.03502632341691732,
+        "p_value": 0.9139432528752414
+      },
+      "combine_weight_abs_difference": {
+        "pairs": 12,
+        "spearman": -0.11308055883843512,
+        "p_value": 0.7264061790931748
+      },
+      "combine_weight_mean": {
+        "pairs": 12,
+        "spearman": -0.21716320518488735,
+        "p_value": 0.4977849019272634
+      },
+      "forty_abs_difference": {
+        "pairs": 11,
+        "spearman": 0.178493908603242,
+        "p_value": 0.5995106971403852
+      },
+      "forty_mean": {
+        "pairs": 11,
+        "spearman": 0.4009122018688206,
+        "p_value": 0.22171641053483765
+      }
+    },
+    "position_mix": {
+      "T-G": 4,
+      "G-C": 4,
+      "G-T": 2,
+      "C-G": 1,
+      "C-T": 1
+    }
+  },
+  "partner_trait_test": {
+    "pass_block_snaps": 46492,
+    "linemen": 89,
+    "snaps_with_adjacent_cohort_partner": 9197,
+    "real": {
+      "predict_mean_rmse": 0.2836918828850285,
+      "own_identity_and_situation": {
+        "rmse": 0.2824944820487591
+      },
+      "plus_adjacent_partner_presence": {
+        "rmse": 0.2824956385270335
+      },
+      "plus_adjacent_partner_traits": {
+        "rmse": 0.2825033198358132
+      },
+      "presence_improvement": {
+        "rmse_improvement": -1.1564782744222235e-06,
+        "game_bootstrap_95_percent_interval": [
+          -2.0232454202794013e-05,
+          1.8600675346353013e-05
+        ]
+      },
+      "traits_improvement": {
+        "rmse_improvement": -7.681308779705631e-06,
+        "game_bootstrap_95_percent_interval": [
+          -4.6892121092961814e-05,
+          3.340628679794896e-05
+        ]
+      }
+    },
+    "shuffle_control": {
+      "predict_mean_rmse": 0.2836918828850285,
+      "own_identity_and_situation": {
+        "rmse": 0.2824944820487591
+      },
+      "plus_adjacent_partner_presence": {
+        "rmse": 0.28246895837583647
+      },
+      "plus_adjacent_partner_traits": {
+        "rmse": 0.2825049846419077
+      },
+      "presence_improvement": {
+        "rmse_improvement": 2.55236729226338e-05,
+        "game_bootstrap_95_percent_interval": [
+          -1.5165092781919964e-05,
+          6.442566255575454e-05
+        ]
+      },
+      "traits_improvement": {
+        "rmse_improvement": -3.602626607124293e-05,
+        "game_bootstrap_95_percent_interval": [
+          -5.68390866898319e-05,
+          -1.6296699479072253e-05
+        ]
+      }
+    }
+  }
+}

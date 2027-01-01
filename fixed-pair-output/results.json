@@ -1,0 +1,295 @@
+{
+  "description": "Corrected pair design: pair effect = shared-play mean standardised player outcome minus apart-play means; odd/even-week reliability tests whether pair effects are stable. Observational; apart-play baselines are not randomised.",
+  "thresholds": {
+    "min_shared_plays": 30,
+    "min_apart_plays": 30,
+    "min_per_half": 15
+  },
+  "pairs": {
+    "WR-WR": {
+      "candidate_plays": 5041,
+      "pair_seasons_evaluated": 34,
+      "effect_sd": 0.17580967868933248,
+      "effect_mean": 0.0003111230390909182,
+      "reliability": {
+        "pair_seasons_with_both_halves": 25,
+        "odd_even_correlation": 0.39339358220294224,
+        "p_value": 0.05171083623105121
+      },
+      "trait_associations": {
+        "dash_max_speed_abs_difference": {
+          "pairs": 29,
+          "spearman": -0.015276581060639997,
+          "p_value": 0.9373089396448163
+        },
+        "dash_max_speed_mean": {
+          "pairs": 29,
+          "spearman": 0.03153874799616,
+          "p_value": 0.8709825197616264
+        },
+        "dash_speed_1s_abs_difference": {
+          "pairs": 29,
+          "spearman": 0.6421091974843199,
+          "p_value": 0.00017332587034848138
+        },
+        "dash_speed_1s_mean": {
+          "pairs": 29,
+          "spearman": -0.28779107546496,
+          "p_value": 0.1300597431917388
+        },
+        "combine_height_abs_difference": {
+          "pairs": 34,
+          "spearman": 0.019751997609272192,
+          "p_value": 0.9117149674469834
+        },
+        "combine_height_mean": {
+          "pairs": 34,
+          "spearman": -0.09088165297334536,
+          "p_value": 0.6092355519517999
+        },
+        "combine_weight_abs_difference": {
+          "pairs": 34,
+          "spearman": -0.04618091701359157,
+          "p_value": 0.7953692187032377
+        },
+        "combine_weight_mean": {
+          "pairs": 34,
+          "spearman": 0.15462269627053998,
+          "p_value": 0.3825857301833103
+        },
+        "forty_abs_difference": {
+          "pairs": 29,
+          "spearman": 0.168743278503479,
+          "p_value": 0.3815533900078868
+        },
+        "forty_mean": {
+          "pairs": 29,
+          "spearman": 0.15677120022901453,
+          "p_value": 0.4167095883800171
+        }
+      }
+    },
+    "WR-TE": {
+      "candidate_plays": 3566,
+      "pair_seasons_evaluated": 33,
+      "effect_sd": 0.12927777950199695,
+      "effect_mean": -0.015957693202509997,
+      "reliability": {
+        "pair_seasons_with_both_halves": 23,
+        "odd_even_correlation": 0.2265145477325613,
+        "p_value": 0.2986502231137465
+      },
+      "trait_associations": {
+        "dash_max_speed_abs_difference": {
+          "pairs": 26,
+          "spearman": 0.13152960486850881,
+          "p_value": 0.5218608843807291
+        },
+        "dash_max_speed_mean": {
+          "pairs": 26,
+          "spearman": 0.31306786158806527,
+          "p_value": 0.11940576856527475
+        },
+        "dash_speed_1s_abs_difference": {
+          "pairs": 26,
+          "spearman": -0.3274539121205584,
+          "p_value": 0.10247779916350556
+        },
+        "dash_speed_1s_mean": {
+          "pairs": 26,
+          "spearman": -0.10892295403173385,
+          "p_value": 0.59634396039433
+        },
+        "combine_height_abs_difference": {
+          "pairs": 33,
+          "spearman": 0.3124849850520806,
+          "p_value": 0.07664177596681553
+        },
+        "combine_height_mean": {
+          "pairs": 33,
+          "spearman": -0.022801697850808787,
+          "p_value": 0.8997704224455142
+        },
+        "combine_weight_abs_difference": {
+          "pairs": 33,
+          "spearman": 0.2349204153010423,
+          "p_value": 0.18817890097649365
+        },
+        "combine_weight_mean": {
+          "pairs": 33,
+          "spearman": -0.22832305171983922,
+          "p_value": 0.20124850415318138
+        },
+        "forty_abs_difference": {
+          "pairs": 26,
+          "spearman": 0.07401080545267137,
+          "p_value": 0.7193588313887945
+        },
+        "forty_mean": {
+          "pairs": 26,
+          "spearman": -0.3427711385183185,
+          "p_value": 0.08648993729980083
+        }
+      }
+    },
+    "G-T": {
+      "candidate_plays": 8038,
+      "pair_seasons_evaluated": 11,
+      "effect_sd": 0.08302995133508378,
+      "effect_mean": 0.05276228834147811,
+      "reliability": {
+        "pair_seasons_with_both_halves": 5,
+        "odd_even_correlation": null
+      },
+      "trait_associations": {
+        "combine_height_abs_difference": {
+          "pairs": 11,
+          "spearman": 0.09111640951564104,
+          "p_value": 0.7899039060352314
+        },
+        "combine_height_mean": {
+          "pairs": 11,
+          "spearman": 0.30979579235317956,
+          "p_value": 0.3538746137442306
+        },
+        "combine_weight_abs_difference": {
+          "pairs": 11,
+          "spearman": -0.1830706754905046,
+          "p_value": 0.5900249699282619
+        },
+        "combine_weight_mean": {
+          "pairs": 11,
+          "spearman": 0.13242147184339473,
+          "p_value": 0.6979199533984655
+        }
+      }
+    },
+    "T-TE": {
+      "candidate_plays": 2793,
+      "pair_seasons_evaluated": 14,
+      "effect_sd": 0.09144635844076825,
+      "effect_mean": 0.05408344755386473,
+      "reliability": {
+        "pair_seasons_with_both_halves": 11,
+        "odd_even_correlation": -0.4288013853950446,
+        "p_value": 0.18819102226898407
+      },
+      "trait_associations": {
+        "combine_height_abs_difference": {
+          "pairs": 14,
+          "spearman": -0.17699504897844487,
+          "p_value": 0.5449656571649502
+        },
+        "combine_height_mean": {
+          "pairs": 14,
+          "spearman": 0.32599198022563897,
+          "p_value": 0.25535014077925683
+        },
+        "combine_weight_abs_difference": {
+          "pairs": 14,
+          "spearman": -0.27152582515531326,
+          "p_value": 0.3477076277709594
+        },
+        "combine_weight_mean": {
+          "pairs": 14,
+          "spearman": 0.4994502472224331,
+          "p_value": 0.0690088179446437
+        }
+      }
+    },
+    "G-TE": {
+      "candidate_plays": 2127,
+      "pair_seasons_evaluated": 10,
+      "effect_sd": 0.10892201777760635,
+      "effect_mean": 0.022779459371907614,
+      "reliability": {
+        "pair_seasons_with_both_halves": 6,
+        "odd_even_correlation": null
+      },
+      "trait_associations": {
+        "combine_height_abs_difference": {
+          "pairs": 10,
+          "spearman": 0.20184335693983274,
+          "p_value": 0.5760205613999425
+        },
+        "combine_height_mean": {
+          "pairs": 10,
+          "spearman": -0.09146511499786562,
+          "p_value": 0.801585518004463
+        },
+        "combine_weight_abs_difference": {
+          "pairs": 10,
+          "spearman": 0.054879068998719374,
+          "p_value": 0.8803129336209681
+        },
+        "combine_weight_mean": {
+          "pairs": 10,
+          "spearman": -0.35557950110937975,
+          "p_value": 0.3132800248482539
+        }
+      }
+    },
+    "QB-WR": {
+      "targets_joined": 6425,
+      "wr_seasons_with_multiple_qbs": 95,
+      "pair_seasons_evaluated": 39,
+      "outcome": "completion rate on targets, difference from WR's other QBs",
+      "effect_sd": 0.1507194637186775,
+      "reliability_wr_baseline_only": {
+        "pair_seasons_with_both_halves": 25,
+        "odd_even_correlation": 0.5479240037092853,
+        "p_value": 0.004576670637162656
+      },
+      "reliability_two_way": {
+        "pair_seasons_with_qb_baseline": 14,
+        "pair_seasons_with_both_halves": 7,
+        "odd_even_correlation": 0.7784566948399696,
+        "p_value": 0.03922018774485574,
+        "same_pairs_one_way_correlation": 0.28357819822140434
+      },
+      "caveat": "A receiver's other QBs are often backups; the one-way effect mixes QB quality with chemistry."
+    }
+  },
+  "pooled_cohort_pairs": {
+    "pair_seasons": 102,
+    "reliability": {
+      "pair_seasons_with_both_halves": 70,
+      "odd_even_correlation": 0.15279933304249488,
+      "p_value": 0.20665286655108012
+    }
+  },
+  "teammate_context": {
+    "route_plays": 37790,
+    "receivers": 115,
+    "plays_with_other_cohort_receiver": 17203,
+    "outcome": "separation_at_pass_forward",
+    "grouped_cv": "5-fold by game",
+    "ridge_own_traits": {
+      "rmse": 2.1480484432850884
+    },
+    "ridge_own_plus_teammates": {
+      "rmse": 2.147862287520389
+    },
+    "trees_own_traits": {
+      "rmse": 2.1438751700772336
+    },
+    "trees_own_plus_teammates": {
+      "rmse": 2.1448158193752813
+    },
+    "predict_mean_rmse": 2.159140861438549,
+    "ridge_teammate_improvement": {
+      "rmse_improvement": 0.0001861557646991585,
+      "game_bootstrap_95_percent_interval": [
+        -0.00030797233126765854,
+        0.0006915455329024706
+      ]
+    },
+    "trees_teammate_improvement": {
+      "rmse_improvement": -0.0009406492980477132,
+      "game_bootstrap_95_percent_interval": [
+        -0.002697484050254251,
+        0.0009410915749459067
+      ]
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "description": "League-wide QB-receiver pair effects from nflverse play-by-play. Leave-pair-out additive baselines; identifiable pairs only. Observational: target selection is not random.",
+  "thresholds": {
+    "min_pair_targets": 15,
+    "min_other_partner_targets": 15,
+    "min_half_targets": 8,
+    "ridge_alpha": 1.0
+  },
+  "sample": {
+    "2023": {
+      "targets": 17483,
+      "qbs": 102,
+      "receivers": 482,
+      "pairs_any": 918
+    },
+    "2024": {
+      "targets": 17013,
+      "qbs": 99,
+      "receivers": 494,
+      "pairs_any": 883
+    },
+    "2025": {
+      "targets": 16609,
+      "qbs": 92,
+      "receivers": 502,
+      "pairs_any": 914
+    }
+  },
+  "outcomes": {
+    "cpoe": {
+      "description": "completion percentage over expected (points)",
+      "identifiable_pair_seasons": 387,
+      "by_season": {
+        "2023": 145,
+        "2024": 126,
+        "2025": 116
+      },
+      "pair_seasons_with_cohort_receiver": 50,
+      "median_targets_per_pair": 30.0,
+      "split_half": {
+        "pairs_with_both_halves": 267,
+        "odd_even_correlation": 0.03757494529139842,
+        "p_value": 0.540991097978935,
+        "spearman_brown_full_season": 0.07242839750885784
+      },
+      "cross_season": {
+        "pairs_in_consecutive_seasons": 19,
+        "correlation": -0.3805709562716294,
+        "p_value": 0.10796288207913869
+      },
+      "signal_variance": {
+        "pairs": 387,
+        "observed_sd": 11.779848007314051,
+        "mean_sampling_sd": 8.177297434383862,
+        "estimated_true_synergy_sd": 8.47918779984498,
+        "share_of_between_pair_variance_that_is_signal": 0.5181185420345125
+      },
+      "shuffle_control": {
+        "split_half": {
+          "pairs_with_both_halves": 276,
+          "odd_even_correlation": 0.06409643658915809,
+          "p_value": 0.28864050553191906,
+          "spearman_brown_full_season": 0.12047110465779218
+        },
+        "signal_variance": {
+          "pairs": 387,
+          "observed_sd": 12.237138299149851,
+          "mean_sampling_sd": 8.167003098472556,
+          "estimated_true_synergy_sd": 9.11304637001589,
+          "share_of_between_pair_variance_that_is_signal": 0.5545841121338664
+        }
+      }
+    },
+    "epa": {
+      "description": "expected points added per target",
+      "identifiable_pair_seasons": 387,
+      "by_season": {
+        "2023": 145,
+        "2024": 126,
+        "2025": 116
+      },
+      "pair_seasons_with_cohort_receiver": 50,
+      "median_targets_per_pair": 30.0,
+      "split_half": {
+        "pairs_with_both_halves": 267,
+        "odd_even_correlation": 0.13454093346392543,
+        "p_value": 0.027941566990878266,
+        "spearman_brown_full_season": 0.23717246243932613
+      },
+      "cross_season": {
+        "pairs_in_consecutive_seasons": 19,
+        "correlation": 0.00038187609240793174,
+        "p_value": 0.9987620479643574
+      },
+      "signal_variance": {
+        "pairs": 387,
+        "observed_sd": 0.3534107419841853,
+        "mean_sampling_sd": 0.24607836332206146,
+        "estimated_true_synergy_sd": 0.25366235758296485,
+        "share_of_between_pair_variance_that_is_signal": 0.5151723637907467
+      },
+      "shuffle_control": {
+        "split_half": {
+          "pairs_with_both_halves": 276,
+          "odd_even_correlation": -0.04479149453199322,
+          "p_value": 0.45861641525577085,
+          "spearman_brown_full_season": -0.09378370120363934
+        },
+        "signal_variance": {
+          "pairs": 387,
+          "observed_sd": 0.36029431826468067,
+          "mean_sampling_sd": 0.23663699061925586,
+          "estimated_true_synergy_sd": 0.27168903261720595,
+          "share_of_between_pair_variance_that_is_signal": 0.5686295014914565
+        }
+      }
+    }
+  }
+}
